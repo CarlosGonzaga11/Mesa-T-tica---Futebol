@@ -1,0 +1,2360 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#0a0f18">
+  <title>Mesa Tática IA - Análise xG (Visão Completa)</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #0a0f18;
+      color: #f8fafc;
+      padding: 16px;
+      min-height: 100vh;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      background: #111827;
+      border: 1px solid #1f2937;
+      border-radius: 14px;
+      padding: 12px 18px;
+      margin-bottom: 16px;
+    }
+
+    h1 { font-size: 18px; font-weight: 800; color: #22c55e; }
+
+    .header-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .header-btn {
+      background: #1e293b;
+      color: #f8fafc;
+      border: 1px solid #334155;
+      font-weight: 700;
+      font-size: 13px;
+      padding: 8px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .header-btn:hover { border-color: #22c55e; }
+
+    .file-btn {
+      background: #22c55e;
+      color: #052e16;
+      font-weight: 800;
+      font-size: 13px;
+      padding: 8px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 1.85fr 1fr;
+      gap: 16px;
+      align-items: start;
+    }
+
+    @media (max-width: 900px) {
+      .layout { grid-template-columns: 1fr; }
+    }
+
+    .card {
+      background: #111827;
+      border: 1px solid #1f2937;
+      border-radius: 14px;
+      padding: 14px;
+    }
+
+    #pitch-wrap {
+      width: 100%;
+      aspect-ratio: 3 / 2;
+      position: relative;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 2px solid #1f2937;
+    }
+
+    canvas { width: 100%; height: 100%; display: block; }
+
+    .legend-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 12px;
+      color: #cbd5e1;
+    }
+    .legend span { display: inline-flex; align-items: center; gap: 6px; }
+    .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      margin-bottom: 10px;
+      padding: 8px 10px;
+      background: #0f172a;
+      border: 1px solid #1e293b;
+      border-radius: 10px;
+    }
+
+    .filter-bar select {
+      background: #1e293b;
+      color: #f8fafc;
+      border: 1px solid #334155;
+      border-radius: 8px;
+      padding: 7px 10px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      flex: 1 1 150px;
+      min-width: 0;
+    }
+    .filter-bar select:focus { outline: none; border-color: #22c55e; }
+
+    .filter-check {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 8px;
+      padding: 7px 12px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #e2e8f0;
+      cursor: pointer;
+      user-select: none;
+      white-space: nowrap;
+    }
+    .filter-check:has(input:checked) {
+      background: rgba(34, 197, 94, 0.18);
+      border-color: #22c55e;
+      color: #4ade80;
+    }
+    .filter-check input { accent-color: #22c55e; cursor: pointer; }
+
+    button.toggle-btn {
+      padding: 6px 12px;
+      font-size: 12px;
+    }
+    button.toggle-btn.active {
+      background: rgba(34, 197, 94, 0.18);
+      border-color: #22c55e;
+      color: #4ade80;
+    }
+
+    .slider-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 10px;
+      padding: 8px 10px;
+      background: #0f172a;
+      border: 1px solid #1e293b;
+      border-radius: 10px;
+      font-size: 12.5px;
+      color: #cbd5e1;
+    }
+    .slider-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex: 1 1 190px;
+      min-width: 0;
+    }
+    .slider-item span { white-space: nowrap; }
+    .slider-item strong { color: #4ade80; font-variant-numeric: tabular-nums; }
+    .slider-item input[type="range"] {
+      flex: 1;
+      accent-color: #22c55e;
+      cursor: pointer;
+      min-width: 70px;
+    }
+    button.reset-btn {
+      padding: 5px 11px;
+      font-size: 12px;
+      white-space: nowrap;
+    }
+
+    .nav-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 12px;
+      gap: 10px;
+    }
+
+    .btn-group { display: flex; gap: 8px; align-items: center; }
+
+    button {
+      background: #1e293b;
+      color: #f8fafc;
+      border: 1px solid #334155;
+      padding: 9px 15px;
+      border-radius: 8px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    button:hover { border-color: #22c55e; }
+    button.play-btn { background: #22c55e; color: #052e16; border-color: #22c55e; }
+
+    .info-title {
+      font-size: 12px;
+      text-transform: uppercase;
+      color: #94a3b8;
+      letter-spacing: 0.6px;
+      margin-bottom: 10px;
+    }
+
+    .stat-box {
+      background: #0f172a;
+      border: 1px solid #1e293b;
+      border-radius: 10px;
+      padding: 12px;
+      margin-bottom: 10px;
+    }
+
+    .big-prob { font-size: 38px; font-weight: 900; color: #22c55e; line-height: 1.1; }
+
+    .prob-bar-bg {
+      width: 100%;
+      height: 10px;
+      background: #1e293b;
+      border-radius: 999px;
+      overflow: hidden;
+      margin-top: 8px;
+    }
+    .prob-bar-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #facc15, #22c55e);
+      border-radius: 999px;
+      transition: width 0.45s ease;
+    }
+
+    .row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      padding: 6px 0;
+      border-bottom: 1px solid #1e293b88;
+    }
+    .row:last-child { border-bottom: none; }
+    .label { color: #94a3b8; }
+    .val { font-weight: 700; text-align: right; }
+
+    .badge-gol {
+      display: inline-block;
+      background: rgba(34, 197, 94, 0.2);
+      color: #4ade80;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 800;
+    }
+    .badge-miss {
+      display: inline-block;
+      background: rgba(239, 68, 68, 0.2);
+      color: #f87171;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 800;
+    }
+    .badge-comp {
+      display: inline-block;
+      background: rgba(148, 163, 184, 0.16);
+      color: #cbd5e1;
+      border: 1px solid #334155;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+    }
+    .badge-sim-xg {
+      display: inline-block;
+      background: rgba(250, 204, 21, 0.16);
+      color: #fde047;
+      border: 1px solid rgba(250, 204, 21, 0.45);
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 800;
+    }
+    .badges-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .decision-box {
+      margin-top: 10px;
+      padding: 10px;
+      background: #111827;
+      border: 1px solid #1e293b;
+      border-radius: 8px;
+    }
+    .decision-title {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #94a3b8;
+      margin-bottom: 6px;
+    }
+    .decision-rec {
+      font-size: 13px;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 6px;
+      display: inline-block;
+      margin-bottom: 8px;
+    }
+    .decision-rec.rec-chute {
+      background: rgba(56, 189, 248, 0.16);
+      color: #38bdf8;
+      border: 1px solid rgba(56, 189, 248, 0.35);
+    }
+    .decision-rec.rec-passe {
+      background: rgba(34, 197, 94, 0.2);
+      color: #4ade80;
+      border: 1px solid rgba(34, 197, 94, 0.45);
+    }
+    .decision-compare {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12.5px;
+      color: #cbd5e1;
+    }
+    .decision-compare strong { color: #f8fafc; }
+    .decision-meta {
+      margin-top: 6px;
+      font-size: 12px;
+      color: #94a3b8;
+    }
+
+    .explain-box {
+      margin-top: 10px;
+      padding: 10px;
+      background: #111827;
+      border: 1px solid #1e293b;
+      border-radius: 8px;
+    }
+    .explain-list {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      margin-top: 6px;
+    }
+    .explain-item {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      font-size: 12px;
+      color: #e2e8f0;
+    }
+    .explain-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    .explain-bar-bg {
+      width: 100%;
+      height: 5px;
+      background: #1e293b;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .explain-bar-fill {
+      height: 100%;
+      border-radius: 999px;
+    }
+
+    .whatif-hint {
+      font-size: 12px;
+      color: #94a3b8;
+      background: #0f172a;
+      border: 1px dashed #334155;
+      border-radius: 10px;
+      padding: 8px 10px;
+      margin-bottom: 10px;
+    }
+    .whatif-box {
+      background: rgba(14, 165, 233, 0.08);
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      border-radius: 10px;
+      padding: 11px 12px;
+      margin-bottom: 10px;
+      display: none;
+    }
+    .whatif-box.active { display: block; }
+    .whatif-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .whatif-title {
+      font-size: 11.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      color: #38bdf8;
+    }
+    .whatif-reset {
+      padding: 4px 9px;
+      font-size: 11px;
+      background: #1e293b;
+      border-color: #38bdf8;
+      color: #e0f2fe;
+    }
+    .whatif-sub {
+      font-size: 12px;
+      color: #cbd5e1;
+      margin-bottom: 6px;
+    }
+    .whatif-sub strong { color: #f8fafc; }
+
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 6, 23, 0.8);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 1000;
+    }
+    .modal-overlay.open { display: flex; }
+
+    .modal-card {
+      background: #111827;
+      border: 1px solid #334155;
+      border-radius: 16px;
+      width: 100%;
+      max-width: 680px;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 18px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+    }
+    .modal-card.wide { max-width: 820px; }
+    #shotmap-wrap {
+      width: 100%;
+      aspect-ratio: 760 / 520;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 2px solid #1f2937;
+      background: #176030;
+    }
+    .shotmap-legend {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-top: 10px;
+      font-size: 12px;
+      color: #cbd5e1;
+    }
+    .shotmap-legend-items {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    .shotmap-legend-items span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+      gap: 12px;
+    }
+    .modal-header h2 {
+      font-size: 17px;
+      font-weight: 800;
+      color: #22c55e;
+    }
+    .modal-close {
+      background: #1e293b;
+      color: #cbd5e1;
+      border: 1px solid #334155;
+      width: 34px;
+      height: 34px;
+      padding: 0;
+      border-radius: 8px;
+      font-size: 16px;
+      line-height: 1;
+    }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .kpi-card {
+      background: #0f172a;
+      border: 1px solid #1e293b;
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+    .kpi-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      color: #94a3b8;
+      letter-spacing: 0.4px;
+      margin-bottom: 4px;
+    }
+    .kpi-val {
+      font-size: 20px;
+      font-weight: 800;
+      color: #f8fafc;
+    }
+    .kpi-sub {
+      font-size: 11.5px;
+      color: #94a3b8;
+      margin-top: 2px;
+    }
+    .stats-table-wrap {
+      overflow-x: auto;
+      border: 1px solid #1e293b;
+      border-radius: 10px;
+      background: #0f172a;
+    }
+    .stats-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+    .stats-table th, .stats-table td {
+      padding: 9px 12px;
+      text-align: left;
+      border-bottom: 1px solid #1e293b;
+      white-space: nowrap;
+    }
+    .stats-table th {
+      font-size: 11px;
+      text-transform: uppercase;
+      color: #94a3b8;
+      letter-spacing: 0.4px;
+      background: #111827;
+    }
+    .stats-table tr:last-child td { border-bottom: none; }
+    .num { text-align: right !important; font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Mesa Tática IA • Análise xG</h1>
+    <div class="header-actions">
+      <button id="btn-shotmap" class="header-btn" type="button">🗺️ Shot Map</button>
+      <button id="btn-stats" class="header-btn" type="button">📊 Estatísticas</button>
+      <button id="btn-fullscreen" class="header-btn" type="button">⛶ Tela cheia</button>
+      <label class="file-btn">
+        Carregar lances_ia.json
+        <input type="file" id="file-input" accept=".json" style="display:none;">
+      </label>
+    </div>
+  </header>
+
+  <div class="layout">
+    <section class="card">
+      <div class="filter-bar">
+        <select id="filter-comp" aria-label="Filtrar por competição">
+          <option value="">Todas as competições</option>
+        </select>
+        <select id="filter-team" aria-label="Filtrar por seleção ou time">
+          <option value="">Todas as seleções</option>
+        </select>
+        <label class="filter-check">
+          <input type="checkbox" id="filter-goals">
+          Apenas gols
+        </label>
+        <select id="filter-rec" aria-label="Filtrar por recomendação da IA">
+          <option value="">Decisão IA: Todas</option>
+          <option value="PASSE">Apenas PASSE</option>
+          <option value="CHUTE">Apenas CHUTE</option>
+        </select>
+        <select id="sort-by" aria-label="Ordenar lances">
+          <option value="xg">Padrão (maior IA xG)</option>
+          <option value="diff">Maior erro / diferença (|IA - StatsBomb|)</option>
+          <option value="passes">Mais opções de passe livres</option>
+        </select>
+      </div>
+      <div class="slider-bar">
+        <label class="slider-item">
+          <span>Raio livre: <strong id="val-ally-radius">5.0 m</strong></span>
+          <input type="range" id="slider-ally-radius" min="2.0" max="8.0" step="0.5" value="5.0">
+        </label>
+        <label class="slider-item">
+          <span>Margem passe: <strong id="val-lane-margin">2.0 m</strong></span>
+          <input type="range" id="slider-lane-margin" min="0.5" max="4.0" step="0.5" value="2.0">
+        </label>
+        <button id="btn-reset-pass" class="reset-btn" type="button">Resetar</button>
+      </div>
+      <div id="pitch-wrap">
+        <canvas id="pitch" width="900" height="600"></canvas>
+      </div>
+      <div class="legend-bar">
+        <div class="legend">
+          <span><i class="dot" style="background:#3b82f6;border:2px solid #fff;"></i>Chutador</span>
+          <span><i class="dot" style="background:#38bdf8;"></i>Aliados</span>
+          <span><i class="dot" style="background:#ef4444;"></i>Adversários</span>
+          <span><i class="dot" style="background:#facc15;"></i>Goleiro</span>
+        </div>
+        <div class="btn-group">
+          <button id="btn-restore-pos" class="reset-btn" type="button" style="display:none;border-color:#facc15;color:#fde047;">↺ Restaurar posições</button>
+          <button id="btn-pass-lines" class="toggle-btn active" type="button">Linhas de passe: ON</button>
+        </div>
+      </div>
+      <div class="nav-row">
+        <button id="btn-prev">◀ Anterior</button>
+        <div class="btn-group">
+          <button id="btn-play" class="play-btn">▶ Replay do Lance</button>
+          <span id="counter" style="font-size:13px; color:#94a3b8; font-weight:700;">0 / 0</span>
+        </div>
+        <button id="btn-next">Próximo ▶</button>
+      </div>
+    </section>
+
+    <aside class="card">
+      <div class="info-title">Análise da IA</div>
+      <div class="stat-box">
+        <div class="label" style="font-size:12px;">Probabilidade de Gol (IA)</div>
+        <div class="big-prob" id="prob-val">--%</div>
+        <div class="prob-bar-bg"><div class="prob-bar-fill" id="prob-bar"></div></div>
+        <div class="badges-row">
+          <span id="result-badge"></span>
+          <span id="comp-badge" class="badge-comp" style="display:none;"></span>
+          <span id="sim-xg-badge" class="badge-sim-xg" style="display:none;"></span>
+        </div>
+        <div style="margin-top:10px; border-top:1px solid #1e293b88; padding-top:6px;">
+          <div class="row"><span class="label">StatsBomb xG oficial</span><span class="val" id="sb-xg-val">-</span></div>
+          <div class="row"><span class="label">Diferença (IA - SB)</span><span class="val" id="diff-xg-val">-</span></div>
+          <div class="row"><span class="label">Opções de passe livres</span><span class="val" id="pass-opts-val">-</span></div>
+        </div>
+        <div class="decision-box">
+          <div class="decision-title">Decisão Tática</div>
+          <div id="decision-rec" class="decision-rec rec-chute">-</div>
+          <div class="decision-compare">
+            <span>Chute atual: <strong id="dec-chute-val">-</strong></span>
+            <span>Se passasse: <strong id="dec-passe-val">-</strong></span>
+          </div>
+          <div class="decision-meta" id="dec-passe-meta">Passe: -</div>
+        </div>
+        <div class="explain-box">
+          <div class="decision-title">Por que a IA recomendou isso?</div>
+          <div class="explain-list" id="explain-list"></div>
+        </div>
+      </div>
+
+      <div id="whatif-hint" class="whatif-hint">💡 Modo E se?: clique em qualquer <strong>aliado azul</strong> no campo para simular o passe e o novo cone de chute.</div>
+      <div id="whatif-box" class="whatif-box">
+        <div class="whatif-header">
+          <span class="whatif-title">Modo E se? — Simulação</span>
+          <button id="btn-reset-whatif" class="whatif-reset" type="button">Voltar ao lance original</button>
+        </div>
+        <div class="whatif-sub" id="whatif-ally-name">-</div>
+        <div class="row"><span class="label">Distância ao gol</span><span class="val" id="whatif-dist-val">-</span></div>
+        <div class="row"><span class="label">Defensores no cone</span><span class="val" id="whatif-cone-val">-</span></div>
+        <div class="row"><span class="label">Ângulo livre de gol</span><span class="val" id="whatif-ang-val">-</span></div>
+        <div class="row" id="whatif-prob-row" style="display:none;"><span class="label">Prob. de gol (IA)</span><span class="val" id="whatif-prob-val">-</span></div>
+      </div>
+
+      <div class="info-title">Visão Tática do Freeze Frame</div>
+      <div class="stat-box">
+        <div class="row"><span class="label">Defensor mais próximo</span><span class="val" id="def-prox-val">-</span></div>
+        <div class="row"><span class="label">Adversários no cone</span><span class="val" id="def-cone-val">-</span></div>
+        <div class="row"><span class="label">Goleiro da linha</span><span class="val" id="gk-dist-val">-</span></div>
+        <div class="row"><span class="label">Aliados à frente</span><span class="val" id="aliados-val">-</span></div>
+      </div>
+
+      <div class="info-title">Dados do Lance</div>
+      <div class="stat-box">
+        <div class="row"><span class="label">Jogo</span><span class="val" id="jogo-val">-</span></div>
+        <div class="row"><span class="label">Jogador</span><span class="val" id="jogador-val">-</span></div>
+        <div class="row"><span class="label">Time / Min</span><span class="val" id="time-val">-</span></div>
+        <div class="row"><span class="label">Pé usado</span><span class="val" id="pe-val">-</span></div>
+        <div class="row"><span class="label">Distância do gol</span><span class="val" id="dist-val">-</span></div>
+        <div class="row"><span class="label">Ângulo</span><span class="val" id="ang-val">-</span></div>
+      </div>
+    </aside>
+  </div>
+
+  <div id="stats-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="stats-modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="stats-modal-title">📊 Estatísticas da IA</h2>
+        <button id="btn-close-stats" class="modal-close" type="button" aria-label="Fechar">✕</button>
+      </div>
+      <div id="stats-summary" class="stats-grid"></div>
+      <div class="info-title" style="margin-bottom:8px;">Resumo por Competição</div>
+      <div class="stats-table-wrap">
+        <table class="stats-table">
+          <thead>
+            <tr>
+              <th>Competição</th>
+              <th class="num">CHUTE</th>
+              <th class="num">PASSE</th>
+              <th class="num">Maior ganho passe</th>
+            </tr>
+          </thead>
+          <tbody id="stats-comp-body"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div id="shotmap-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="shotmap-modal-title">
+    <div class="modal-card wide">
+      <div class="modal-header">
+        <h2 id="shotmap-modal-title">🗺️ Mapa de Chutes (Shot Map)</h2>
+        <button id="btn-close-shotmap" class="modal-close" type="button" aria-label="Fechar">✕</button>
+      </div>
+      <div id="shotmap-summary" class="stats-grid"></div>
+      <div id="shotmap-wrap">
+        <canvas id="shotmap-canvas" width="760" height="520"></canvas>
+      </div>
+      <div class="shotmap-legend">
+        <div class="shotmap-legend-items">
+          <span><i class="dot" style="background:#22c55e;border:2px solid #fff;"></i>Gol real</span>
+          <span><i class="dot" style="background:rgba(148,163,184,0.35);border:2px solid #38bdf8;"></i>Não gol</span>
+          <span><i class="dot" style="background:transparent;border:2px solid #facc15;"></i>Recomendação PASSE</span>
+        </div>
+        <span style="color:#94a3b8;">Tamanho = IA xG • Clique em um ponto para abrir o lance</span>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const canvas = document.getElementById('pitch');
+    const ctx = canvas.getContext('2d');
+
+    let allLances = [];
+    let lances = [];
+    let idx = 0;
+    let animProgress = 0;
+    let isPlaying = false;
+    let lastTime = 0;
+    let pulseTime = 0;
+    let particles = [];
+    let burstDone = false;
+    let hoveredPlayer = null;
+    let simulatedAlly = null;
+    let workingFreezeFrame = null;
+    let draggedPlayer = null;
+    let hasDraggedMoved = false;
+    let showPassLines = true;
+    let apiOnline = false;
+    let whatIfReqId = 0;
+    let dragXgReqId = 0;
+    const API_BASE = 'http://localhost:8001';
+
+    async function checkApiHealth() {
+      try {
+        const ctrl = new AbortController();
+        const timer = setTimeout(() => ctrl.abort(), 1200);
+        const r = await fetch(`${API_BASE}/health`, { signal: ctrl.signal });
+        clearTimeout(timer);
+        apiOnline = r.ok;
+      } catch {
+        apiOnline = false;
+      }
+    }
+    checkApiHealth();
+
+    const DEFAULT_FREE_ALLY_RADIUS = 5.0;
+    const DEFAULT_PASS_LANE_MARGIN = 2.0;
+    let FREE_ALLY_RADIUS = DEFAULT_FREE_ALLY_RADIUS;
+    let PASS_LANE_MARGIN = DEFAULT_PASS_LANE_MARGIN;
+
+    const filterCompEl = document.getElementById('filter-comp');
+    const filterTeamEl = document.getElementById('filter-team');
+    const filterGoalsEl = document.getElementById('filter-goals');
+    const filterRecEl = document.getElementById('filter-rec');
+    const sortByEl = document.getElementById('sort-by');
+    const btnPassLines = document.getElementById('btn-pass-lines');
+    const btnRestorePos = document.getElementById('btn-restore-pos');
+    const simXgBadge = document.getElementById('sim-xg-badge');
+    const sliderAllyRadius = document.getElementById('slider-ally-radius');
+    const sliderLaneMargin = document.getElementById('slider-lane-margin');
+    const valAllyRadius = document.getElementById('val-ally-radius');
+    const valLaneMargin = document.getElementById('val-lane-margin');
+    const btnResetPass = document.getElementById('btn-reset-pass');
+
+    function pointToSegmentDistance(px, py, ax, ay, bx, by) {
+      const dx = bx - ax;
+      const dy = by - ay;
+      const lenSq = dx * dx + dy * dy;
+      if (lenSq === 0) return Math.hypot(px - ax, py - ay);
+      const t = Math.max(0, Math.min(1, ((px - ax) * dx + (py - ay) * dy) / lenSq));
+      return Math.hypot(px - (ax + t * dx), py - (ay + t * dy));
+    }
+
+    function pointInTriangle(px, py, ax, ay, bx, by, cx, cy) {
+      const sign = (x1, y1, x2, y2, x3, y3) => (x1 - x3) * (y2 - y3) - (x2 - x3) * (y1 - y3);
+      const d1 = sign(px, py, ax, ay, bx, by);
+      const d2 = sign(px, py, bx, by, cx, cy);
+      const d3 = sign(px, py, cx, cy, ax, ay);
+      const hasNeg = (d1 < 0) || (d2 < 0) || (d3 < 0);
+      const hasPos = (d1 > 0) || (d2 > 0) || (d3 > 0);
+      return !(hasNeg && hasPos);
+    }
+
+    function goalOpeningAngleDeg(x, y) {
+      const dx = Math.max(120 - x, 0.1);
+      const a1 = Math.atan2(36 - y, dx);
+      const a2 = Math.atan2(44 - y, dx);
+      return Math.abs(a2 - a1) * (180 / Math.PI);
+    }
+
+    function getActiveFreezeFrame(lance) {
+      if (lances.length && lance === lances[idx] && workingFreezeFrame) {
+        return workingFreezeFrame;
+      }
+      return Array.isArray(lance?.freeze_frame) ? lance.freeze_frame : [];
+    }
+
+    function computeLiveShooterMetrics(lance) {
+      const ff = getActiveFreezeFrame(lance);
+      let defNoCone = 0;
+      let gkDist = lance.gk_dist_gol ?? 3.0;
+      let minDef = null;
+      for (const p of ff) {
+        if (p.aliado === false) {
+          if (p.goleiro) {
+            gkDist = Math.hypot(120 - p.x, 40 - p.y);
+          } else {
+            const d = Math.hypot(p.x - lance.x, p.y - lance.y);
+            if (minDef === null || d < minDef) minDef = d;
+          }
+          if (pointInTriangle(p.x, p.y, lance.x, lance.y, 120, 36, 120, 44)) {
+            defNoCone += 1;
+          }
+        }
+      }
+      return {
+        def_mais_proximo: minDef !== null ? Number(minDef.toFixed(2)) : (lance.def_mais_proximo ?? 25.0),
+        def_no_cone: defNoCone,
+        gk_dist_gol: Number(gkDist.toFixed(2))
+      };
+    }
+
+    function computeWhatIfMetrics(lance, ally) {
+      const distGoal = Math.hypot(120 - ally.x, 40 - ally.y);
+      const angleDeg = goalOpeningAngleDeg(ally.x, ally.y);
+      const origAngleDeg = goalOpeningAngleDeg(lance.x, lance.y);
+      const opponents = getActiveFreezeFrame(lance).filter(p => p.aliado === false);
+      const coneDefenders = opponents.filter(o =>
+        pointInTriangle(o.x, o.y, ally.x, ally.y, 120, 36, 120, 44)
+      );
+      const oppXs = opponents.map(o => o.x).sort((a, b) => b - a);
+      const offsideLine = oppXs.length >= 2 ? oppXs[1] : (oppXs.length === 1 ? oppXs[0] : 120);
+      const isOffside = ally.x > 60 && ally.x > lance.x && ally.x > offsideLine + 0.3;
+      const isBestAlly = Boolean(
+        lance.melhor_aliado_nome &&
+        ally.nome === lance.melhor_aliado_nome &&
+        lance.prob_gol_se_passe != null
+      );
+      return {
+        distGoal,
+        angleDeg,
+        origAngleDeg,
+        defInCone: coneDefenders.length,
+        coneDefenders,
+        isOffside,
+        isBestAlly
+      };
+    }
+
+    function updateWhatIfPanel() {
+      const box = document.getElementById('whatif-box');
+      const hint = document.getElementById('whatif-hint');
+      if (!lances.length || !simulatedAlly) {
+        box.classList.remove('active');
+        hint.style.display = lances.length ? 'block' : 'none';
+        return;
+      }
+
+      const l = lances[idx];
+      const m = computeWhatIfMetrics(l, simulatedAlly);
+      box.classList.add('active');
+      hint.style.display = 'none';
+
+      const offsideTag = m.isOffside ? ' <span style="color:#f87171;font-weight:700;">(⚠️ Impedido)</span>' : '';
+      document.getElementById('whatif-ally-name').innerHTML =
+        `Original vs. <strong>${simulatedAlly.nome || 'Aliado'}</strong>${offsideTag}`;
+      document.getElementById('whatif-dist-val').textContent =
+        `${l.dist_gol} m → ${m.distGoal.toFixed(1)} m`;
+      document.getElementById('whatif-cone-val').textContent =
+        `${l.def_no_cone ?? 0} → ${m.defInCone}`;
+      document.getElementById('whatif-ang-val').textContent =
+        `${m.origAngleDeg.toFixed(1)}° → ${m.angleDeg.toFixed(1)}°`;
+
+      const probRow = document.getElementById('whatif-prob-row');
+      const probValEl = document.getElementById('whatif-prob-val');
+      if (m.isBestAlly) {
+        probRow.style.display = 'flex';
+        const dOrig = l.delta_passe_chute != null ? ` (${l.delta_passe_chute >= 0 ? '+' : ''}${l.delta_passe_chute} pp)` : '';
+        probValEl.innerHTML = `${l.prob_gol_ia}% → <span style="color:#4ade80;">${l.prob_gol_se_passe}%${dOrig}</span>`;
+      } else {
+        probRow.style.display = 'none';
+      }
+
+      if (apiOnline) {
+        const reqId = ++whatIfReqId;
+        const allyRef = simulatedAlly;
+        if (!m.isBestAlly) {
+          probRow.style.display = 'flex';
+          probValEl.innerHTML = '<span style="color:#94a3b8;">Calculando IA...</span>';
+        }
+        fetch(`${API_BASE}/prever_xg`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            x: allyRef.x,
+            y: allyRef.y,
+            shooter_x: l.x,
+            shooter_y: l.y,
+            ally_nome: allyRef.nome || '',
+            freeze_frame: getActiveFreezeFrame(l)
+          })
+        })
+          .then(r => (r.ok ? r.json() : null))
+          .then(data => {
+            if (!data || reqId !== whatIfReqId || simulatedAlly !== allyRef) return;
+            const probLive = data.prob_gol_ajustado != null ? data.prob_gol_ajustado : data.prob_gol;
+            const deltaLive = Number((probLive - Number(l.prob_gol_ia || 0)).toFixed(1));
+            const sinal = deltaLive >= 0 ? '+' : '';
+            const cor = deltaLive >= 3 ? '#4ade80' : (deltaLive >= 0 ? '#38bdf8' : '#facc15');
+            probRow.style.display = 'flex';
+            probValEl.innerHTML =
+              `${l.prob_gol_ia}% → <span style="color:${cor};">${probLive}% (${sinal}${deltaLive} pp)</span> <span title="${data.modelo || 'API local'}" style="font-size:10px;color:#4ade80;">⚡</span>`;
+          })
+          .catch(() => {
+            if (reqId !== whatIfReqId) return;
+            if (!m.isBestAlly) probRow.style.display = 'none';
+          });
+      }
+    }
+
+    function renderExplainability(l) {
+      const listEl = document.getElementById('explain-list');
+      if (!l) {
+        listEl.innerHTML = '';
+        return;
+      }
+
+      const factors = [];
+      const cone = l.def_no_cone ?? 0;
+      if (cone === 0) {
+        factors.push({ label: '✅ Corredor limpo (0 no cone)', pct: 95, color: '#22c55e' });
+      } else if (cone === 1) {
+        factors.push({ label: '🟡 1 defensor no cone', pct: 58, color: '#facc15' });
+      } else {
+        factors.push({ label: `⚠️ Cone congestionado (${cone} no cone)`, pct: 24, color: '#ef4444' });
+      }
+
+      const openDeg = goalOpeningAngleDeg(l.x, l.y);
+      const dist = Number(l.dist_gol ?? 20);
+      if (dist <= 10 && openDeg >= 28) {
+        factors.push({ label: `✅ Perto e ângulo aberto (${dist}m • ${openDeg.toFixed(0)}°)`, pct: 92, color: '#22c55e' });
+      } else if (dist <= 16 && openDeg >= 16) {
+        factors.push({ label: `🟡 Boa zona de chute (${dist}m • ${openDeg.toFixed(0)}°)`, pct: 60, color: '#facc15' });
+      } else {
+        factors.push({ label: `⚠️ Longe ou ângulo fechado (${dist}m • ${openDeg.toFixed(0)}°)`, pct: 26, color: '#ef4444' });
+      }
+
+      const gkDist = Number(l.gk_dist_gol ?? 3);
+      if (gkDist >= 5.5) {
+        factors.push({ label: `✅ Goleiro adiantado (${gkDist}m da linha)`, pct: 82, color: '#22c55e' });
+      } else if (gkDist <= 2.2) {
+        factors.push({ label: `🟡 Goleiro recuado (${gkDist}m da linha)`, pct: 48, color: '#facc15' });
+      } else {
+        factors.push({ label: `🔵 Goleiro posicionado (${gkDist}m da linha)`, pct: 62, color: '#38bdf8' });
+      }
+
+      if (l.recomendacao_ia === 'PASSE' && l.delta_passe_chute != null) {
+        const ok = l.prob_passe_ok ?? 75;
+        if (ok >= 75) {
+          factors.push({ label: `✅ Passe limpo (+${l.delta_passe_chute} pp • ${ok}% ok)`, pct: Math.min(98, ok), color: '#22c55e' });
+        } else {
+          factors.push({ label: `🟡 Passe arriscado mas superior (+${l.delta_passe_chute} pp • ${ok}% ok)`, pct: Math.max(35, ok), color: '#facc15' });
+        }
+      } else if (l.melhor_aliado_nome && l.delta_passe_chute != null) {
+        factors.push({ label: `🔵 Chute supera o passe (${l.delta_passe_chute >= 0 ? '+' : ''}${l.delta_passe_chute} pp)`, pct: 74, color: '#38bdf8' });
+      } else {
+        factors.push({ label: '🔵 Sem aliado livre em posição legal', pct: 68, color: '#38bdf8' });
+      }
+
+      listEl.innerHTML = factors.map(f => `
+        <div class="explain-item">
+          <div class="explain-top"><span>${f.label}</span></div>
+          <div class="explain-bar-bg"><div class="explain-bar-fill" style="width:${f.pct}%;background:${f.color};"></div></div>
+        </div>
+      `).join('');
+    }
+
+    function getFreePassOptions(lance) {
+      const ff = getActiveFreezeFrame(lance);
+      if (!lance || !ff.length) {
+        return { options: [], best: null };
+      }
+
+      const allies = ff.filter(p => p.aliado === true);
+      const opponents = ff.filter(p => p.aliado === false);
+      const oppXs = opponents.map(o => o.x).sort((a, b) => b - a);
+      const offsideLine = oppXs.length >= 2 ? oppXs[1] : (oppXs.length === 1 ? oppXs[0] : 120);
+      const freeAllies = [];
+
+      for (const ally of allies) {
+        if (ally.x > 60 && ally.x > lance.x && ally.x > offsideLine + 0.3) {
+          continue;
+        }
+        let isFree = true;
+        for (const opp of opponents) {
+          const distOppToAlly = Math.hypot(opp.x - ally.x, opp.y - ally.y);
+          if (distOppToAlly < FREE_ALLY_RADIUS) {
+            isFree = false;
+            break;
+          }
+          const distOppToLane = pointToSegmentDistance(opp.x, opp.y, lance.x, lance.y, ally.x, ally.y);
+          if (distOppToLane < PASS_LANE_MARGIN) {
+            isFree = false;
+            break;
+          }
+        }
+
+        if (isFree) {
+          const distGoal = Math.hypot(120 - ally.x, 40 - ally.y);
+          const centralPenalty = Math.abs(ally.y - 40) * 0.25;
+          freeAllies.push({
+            player: ally,
+            score: distGoal + centralPenalty
+          });
+        }
+      }
+
+      freeAllies.sort((a, b) => a.score - b.score);
+      const options = freeAllies.map(item => item.player);
+      return { options, best: options[0] || null };
+    }
+
+    function populateFilters(data) {
+      const comps = [...new Set(data.map(l => l.competicao || 'Copa 2022'))];
+      filterCompEl.innerHTML = '<option value="">Todas as competições</option>';
+      comps.forEach(comp => {
+        const opt = document.createElement('option');
+        opt.value = comp;
+        opt.textContent = comp;
+        filterCompEl.appendChild(opt);
+      });
+
+      const teams = [...new Set(data.map(l => l.time).filter(Boolean))].sort((a, b) => a.localeCompare(b));
+      filterTeamEl.innerHTML = '<option value="">Todas as seleções</option>';
+      teams.forEach(team => {
+        const opt = document.createElement('option');
+        opt.value = team;
+        opt.textContent = team;
+        filterTeamEl.appendChild(opt);
+      });
+    }
+
+    function setDataset(data) {
+      if (!Array.isArray(data)) return;
+      allLances = data;
+      populateFilters(allLances);
+      filterCompEl.value = '';
+      filterTeamEl.value = '';
+      filterGoalsEl.checked = false;
+      filterRecEl.value = '';
+      sortByEl.value = 'xg';
+      applyFilters();
+    }
+
+    function applyFilters() {
+      const comp = filterCompEl.value;
+      const team = filterTeamEl.value;
+      const onlyGoals = filterGoalsEl.checked;
+      const rec = filterRecEl.value;
+      const sortBy = sortByEl.value;
+
+      let filtered = allLances.filter(l => {
+        if (comp && (l.competicao || 'Copa 2022') !== comp) return false;
+        if (team && l.time !== team) return false;
+        if (onlyGoals && l.resultado !== 'Goal') return false;
+        if (rec && (l.recomendacao_ia || 'CHUTE') !== rec) return false;
+        return true;
+      });
+
+      filtered = filtered.slice();
+      if (sortBy === 'diff') {
+        filtered.sort((a, b) => Math.abs(b.diff_xg ?? 0) - Math.abs(a.diff_xg ?? 0));
+      } else if (sortBy === 'passes') {
+        filtered.sort((a, b) => {
+          const diffPasses = getFreePassOptions(b).options.length - getFreePassOptions(a).options.length;
+          return diffPasses !== 0 ? diffPasses : ((b.prob_gol_ia ?? 0) - (a.prob_gol_ia ?? 0));
+        });
+      } else {
+        filtered.sort((a, b) => (b.prob_gol_ia ?? 0) - (a.prob_gol_ia ?? 0));
+      }
+
+      lances = filtered;
+      idx = 0;
+      hoveredPlayer = null;
+      simulatedAlly = null;
+      workingFreezeFrame = null;
+      draggedPlayer = null;
+      btnRestorePos.style.display = 'none';
+      simXgBadge.style.display = 'none';
+      canvas.style.cursor = 'default';
+
+      if (!lances.length) {
+        isPlaying = false;
+        animProgress = 0;
+        particles = [];
+        resetPanelEmpty();
+      } else {
+        loadLance();
+      }
+    }
+
+    function resetPanelEmpty() {
+      document.getElementById('counter').textContent = '0 / 0';
+      document.getElementById('prob-val').textContent = '--%';
+      document.getElementById('prob-bar').style.width = '0%';
+      document.getElementById('result-badge').innerHTML = '';
+      const compBadgeEmpty = document.getElementById('comp-badge');
+      compBadgeEmpty.textContent = '';
+      compBadgeEmpty.style.display = 'none';
+      simXgBadge.textContent = '';
+      simXgBadge.style.display = 'none';
+      btnRestorePos.style.display = 'none';
+      document.getElementById('sb-xg-val').textContent = '-';
+      const diffEl = document.getElementById('diff-xg-val');
+      diffEl.textContent = '-';
+      diffEl.style.color = '';
+      const passEl = document.getElementById('pass-opts-val');
+      passEl.textContent = '-';
+      passEl.style.color = '';
+      const recEl = document.getElementById('decision-rec');
+      recEl.textContent = '-';
+      recEl.className = 'decision-rec rec-chute';
+      document.getElementById('dec-chute-val').textContent = '-';
+      document.getElementById('dec-passe-val').textContent = '-';
+      document.getElementById('dec-passe-meta').textContent = 'Passe: -';
+      document.getElementById('explain-list').innerHTML = '';
+      updateWhatIfPanel();
+      document.getElementById('def-prox-val').textContent = '-';
+      document.getElementById('def-cone-val').textContent = '-';
+      document.getElementById('gk-dist-val').textContent = '-';
+      document.getElementById('aliados-val').textContent = '-';
+      document.getElementById('jogo-val').textContent = '-';
+      document.getElementById('jogador-val').textContent = '-';
+      document.getElementById('time-val').textContent = '-';
+      document.getElementById('pe-val').textContent = '-';
+      document.getElementById('dist-val').textContent = '-';
+      document.getElementById('ang-val').textContent = '-';
+    }
+
+    fetch('lances_ia.json')
+      .then(r => r.json())
+      .then(data => {
+        if (Array.isArray(data) && data.length) {
+          setDataset(data);
+        }
+      })
+      .catch(() => {});
+
+    document.getElementById('file-input').addEventListener('change', (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        setDataset(JSON.parse(ev.target.result));
+      };
+      reader.readAsText(file);
+    });
+
+    filterCompEl.addEventListener('change', applyFilters);
+    filterTeamEl.addEventListener('change', applyFilters);
+    filterGoalsEl.addEventListener('change', applyFilters);
+    filterRecEl.addEventListener('change', applyFilters);
+    sortByEl.addEventListener('change', applyFilters);
+
+    btnPassLines.addEventListener('click', () => {
+      showPassLines = !showPassLines;
+      btnPassLines.classList.toggle('active', showPassLines);
+      btnPassLines.textContent = `Linhas de passe: ${showPassLines ? 'ON' : 'OFF'}`;
+    });
+
+    function refreshPassOptionsPanel() {
+      if (!lances.length) return;
+      const l = lances[idx];
+      const passInfo = getFreePassOptions(l);
+      const passEl = document.getElementById('pass-opts-val');
+      passEl.textContent = Array.isArray(l.freeze_frame) && l.freeze_frame.length
+        ? `${passInfo.options.length}`
+        : '-';
+      passEl.style.color = passInfo.options.length > 0 ? '#4ade80' : '';
+    }
+
+    function syncPassSliders() {
+      FREE_ALLY_RADIUS = parseFloat(sliderAllyRadius.value);
+      PASS_LANE_MARGIN = parseFloat(sliderLaneMargin.value);
+      valAllyRadius.textContent = `${FREE_ALLY_RADIUS.toFixed(1)} m`;
+      valLaneMargin.textContent = `${PASS_LANE_MARGIN.toFixed(1)} m`;
+      refreshPassOptionsPanel();
+    }
+
+    sliderAllyRadius.addEventListener('input', syncPassSliders);
+    sliderLaneMargin.addEventListener('input', syncPassSliders);
+    btnResetPass.addEventListener('click', () => {
+      sliderAllyRadius.value = DEFAULT_FREE_ALLY_RADIUS.toFixed(1);
+      sliderLaneMargin.value = DEFAULT_PASS_LANE_MARGIN.toFixed(1);
+      syncPassSliders();
+    });
+
+    document.getElementById('btn-prev').addEventListener('click', () => {
+      if (!lances.length) return;
+      idx = (idx - 1 + lances.length) % lances.length;
+      loadLance();
+    });
+
+    document.getElementById('btn-next').addEventListener('click', () => {
+      if (!lances.length) return;
+      idx = (idx + 1) % lances.length;
+      loadLance();
+    });
+
+    document.getElementById('btn-play').addEventListener('click', () => {
+      if (!lances.length) return;
+      startReplay();
+    });
+
+    function startReplay() {
+      animProgress = 0;
+      isPlaying = true;
+      burstDone = false;
+      particles = [];
+    }
+
+    function loadLance() {
+      hoveredPlayer = null;
+      simulatedAlly = null;
+      workingFreezeFrame = null;
+      draggedPlayer = null;
+      btnRestorePos.style.display = 'none';
+      simXgBadge.style.display = 'none';
+      updatePanel();
+      updateWhatIfPanel();
+      startReplay();
+    }
+
+    function toCanvasX(x) { return (x / 120) * canvas.width; }
+    function toCanvasY(y) { return (y / 80) * canvas.height; }
+    function fromCanvasX(cx) { return Math.max(0.5, Math.min(119.5, (cx / canvas.width) * 120)); }
+    function fromCanvasY(cy) { return Math.max(0.5, Math.min(79.5, (cy / canvas.height) * 80)); }
+
+    function refreshAfterDragLive() {
+      if (!lances.length) return;
+      const l = lances[idx];
+      btnRestorePos.style.display = workingFreezeFrame ? 'inline-block' : 'none';
+      const liveM = computeLiveShooterMetrics(l);
+      document.getElementById('def-prox-val').textContent = `${liveM.def_mais_proximo} m`;
+      document.getElementById('def-cone-val').textContent = `${liveM.def_no_cone}`;
+      document.getElementById('gk-dist-val').textContent = `${liveM.gk_dist_gol} m`;
+      refreshPassOptionsPanel();
+      renderExplainability({ ...l, ...liveM });
+      if (simulatedAlly) updateWhatIfPanel();
+    }
+
+    function requestLiveDragXg() {
+      if (!apiOnline || !lances.length || !workingFreezeFrame) return;
+      const l = lances[idx];
+      const reqId = ++dragXgReqId;
+      simXgBadge.textContent = 'xG simulado: ...';
+      simXgBadge.style.display = 'inline-block';
+
+      fetch(`${API_BASE}/prever_xg`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          x: l.x,
+          y: l.y,
+          sob_pressao: l.sob_pressao ?? 0,
+          pe_direito: l.pe_direito ?? 1,
+          pe_esquerdo: l.pe_esquerdo ?? 0,
+          eh_penalti: l.eh_penalti ?? 0,
+          freeze_frame: workingFreezeFrame
+        })
+      })
+        .then(r => (r.ok ? r.json() : null))
+        .then(data => {
+          if (!data || reqId !== dragXgReqId || !workingFreezeFrame) return;
+          const delta = Number((data.prob_gol - Number(l.prob_gol_ia || 0)).toFixed(1));
+          const sinal = delta >= 0 ? '+' : '';
+          simXgBadge.textContent = `xG simulado: ${data.prob_gol}% (Δ ${sinal}${delta} pp)`;
+          simXgBadge.style.display = 'inline-block';
+        })
+        .catch(() => {
+          if (reqId !== dragXgReqId) return;
+          simXgBadge.style.display = 'none';
+        });
+    }
+
+    btnRestorePos.addEventListener('click', () => {
+      workingFreezeFrame = null;
+      draggedPlayer = null;
+      btnRestorePos.style.display = 'none';
+      simXgBadge.style.display = 'none';
+      updatePanel();
+      updateWhatIfPanel();
+    });
+
+    function getCanvasCoords(clientX, clientY) {
+      const rect = canvas.getBoundingClientRect();
+      const scaleX = canvas.width / rect.width;
+      const scaleY = canvas.height / rect.height;
+      return {
+        x: (clientX - rect.left) * scaleX,
+        y: (clientY - rect.top) * scaleY
+      };
+    }
+
+    function findPlayerAt(cx, cy) {
+      if (!lances.length) return null;
+      const l = lances[idx];
+      const hitRadius = 18;
+      let closest = null;
+      let minDist = hitRadius;
+
+      const sx = toCanvasX(l.x);
+      const sy = toCanvasY(l.y);
+      const distShooter = Math.hypot(cx - sx, cy - sy);
+      if (distShooter <= minDist) {
+        minDist = distShooter;
+        closest = {
+          x: sx,
+          y: sy,
+          nome: l.jogador || 'Desconhecido',
+          papel: 'Chutador'
+        };
+      }
+
+      const ff = getActiveFreezeFrame(l);
+      for (let i = 0; i < ff.length; i++) {
+        const p = ff[i];
+        const px = toCanvasX(p.x);
+        const py = toCanvasY(p.y);
+        const d = Math.hypot(cx - px, cy - py);
+        if (d < minDist) {
+          minDist = d;
+          closest = {
+            x: px,
+            y: py,
+            nome: p.nome || 'Desconhecido',
+            papel: p.goleiro ? 'Goleiro' : (p.aliado ? 'Aliado' : 'Adversário'),
+            raw: p,
+            index: i
+          };
+        }
+      }
+
+      return closest;
+    }
+
+    function startDragIfOpponent(pos) {
+      if (!lances.length) return false;
+      const hit = findPlayerAt(pos.x, pos.y);
+      if (hit && (hit.papel === 'Adversário' || hit.papel === 'Goleiro') && hit.index != null) {
+        const l = lances[idx];
+        if (!workingFreezeFrame && Array.isArray(l.freeze_frame)) {
+          workingFreezeFrame = l.freeze_frame.map(p => ({ ...p }));
+        }
+        if (workingFreezeFrame && workingFreezeFrame[hit.index]) {
+          draggedPlayer = workingFreezeFrame[hit.index];
+          hasDraggedMoved = false;
+          hoveredPlayer = {
+            ...hit,
+            raw: draggedPlayer
+          };
+          canvas.style.cursor = 'grabbing';
+          return true;
+        }
+      }
+      return false;
+    }
+
+    function moveDraggedPlayer(pos) {
+      if (!draggedPlayer) return;
+      draggedPlayer.x = Number(fromCanvasX(pos.x).toFixed(2));
+      draggedPlayer.y = Number(fromCanvasY(pos.y).toFixed(2));
+      hasDraggedMoved = true;
+      hoveredPlayer = {
+        x: toCanvasX(draggedPlayer.x),
+        y: toCanvasY(draggedPlayer.y),
+        nome: draggedPlayer.nome || 'Desconhecido',
+        papel: draggedPlayer.goleiro ? 'Goleiro' : 'Adversário',
+        raw: draggedPlayer
+      };
+      refreshAfterDragLive();
+    }
+
+    function endDraggedPlayer() {
+      if (!draggedPlayer) return;
+      const moved = hasDraggedMoved;
+      draggedPlayer = null;
+      canvas.style.cursor = 'default';
+      if (moved) {
+        requestLiveDragXg();
+      }
+    }
+
+    canvas.addEventListener('mousedown', (e) => {
+      const pos = getCanvasCoords(e.clientX, e.clientY);
+      startDragIfOpponent(pos);
+    });
+
+    canvas.addEventListener('mousemove', (e) => {
+      const pos = getCanvasCoords(e.clientX, e.clientY);
+      if (draggedPlayer) {
+        moveDraggedPlayer(pos);
+        return;
+      }
+      hoveredPlayer = findPlayerAt(pos.x, pos.y);
+      if (!hoveredPlayer) {
+        canvas.style.cursor = 'default';
+      } else if (hoveredPlayer.papel === 'Adversário' || hoveredPlayer.papel === 'Goleiro') {
+        canvas.style.cursor = 'grab';
+      } else {
+        canvas.style.cursor = 'pointer';
+      }
+    });
+
+    window.addEventListener('mouseup', endDraggedPlayer);
+
+    canvas.addEventListener('mouseleave', () => {
+      if (draggedPlayer) return;
+      hoveredPlayer = null;
+      canvas.style.cursor = 'default';
+    });
+
+    canvas.addEventListener('touchstart', (e) => {
+      if (!e.touches.length) return;
+      const touch = e.touches[0];
+      const pos = getCanvasCoords(touch.clientX, touch.clientY);
+      if (!startDragIfOpponent(pos)) {
+        hoveredPlayer = findPlayerAt(pos.x, pos.y);
+      }
+    }, { passive: true });
+
+    canvas.addEventListener('touchmove', (e) => {
+      if (!draggedPlayer || !e.touches.length) return;
+      e.preventDefault();
+      const touch = e.touches[0];
+      const pos = getCanvasCoords(touch.clientX, touch.clientY);
+      moveDraggedPlayer(pos);
+    }, { passive: false });
+
+    canvas.addEventListener('touchend', endDraggedPlayer);
+    canvas.addEventListener('touchcancel', endDraggedPlayer);
+
+    canvas.addEventListener('click', (e) => {
+      if (hasDraggedMoved) {
+        hasDraggedMoved = false;
+        return;
+      }
+      const pos = getCanvasCoords(e.clientX, e.clientY);
+      const hit = findPlayerAt(pos.x, pos.y);
+      if (!hit) return;
+      if (hit.papel === 'Aliado' && hit.raw) {
+        simulatedAlly = hit.raw;
+        updateWhatIfPanel();
+      } else if (hit.papel === 'Chutador') {
+        simulatedAlly = null;
+        updateWhatIfPanel();
+      }
+    });
+
+    document.getElementById('btn-reset-whatif').addEventListener('click', () => {
+      simulatedAlly = null;
+      updateWhatIfPanel();
+    });
+
+    function drawTooltip(player) {
+      ctx.save();
+      ctx.font = '700 13px system-ui';
+      const nameW = ctx.measureText(player.nome).width;
+      ctx.font = '600 11.5px system-ui';
+      const roleW = ctx.measureText(player.papel).width;
+
+      const padX = 12;
+      const boxW = Math.max(nameW, roleW) + padX * 2;
+      const boxH = 44;
+      const margin = 8;
+
+      let boxX = player.x - boxW / 2;
+      let boxY = player.y - boxH - 20;
+
+      if (boxY < margin) {
+        boxY = player.y + 20;
+      }
+
+      boxX = Math.max(margin, Math.min(canvas.width - boxW - margin, boxX));
+      boxY = Math.max(margin, Math.min(canvas.height - boxH - margin, boxY));
+
+      ctx.fillStyle = 'rgba(15, 23, 42, 0.94)';
+      ctx.strokeStyle = '#22c55e';
+      ctx.lineWidth = 1.5;
+      ctx.beginPath();
+      ctx.roundRect(boxX, boxY, boxW, boxH, 8);
+      ctx.fill();
+      ctx.stroke();
+
+      ctx.textAlign = 'left';
+      ctx.textBaseline = 'top';
+      ctx.font = '700 13px system-ui';
+      ctx.fillStyle = '#f8fafc';
+      ctx.fillText(player.nome, boxX + padX, boxY + 8);
+
+      ctx.font = '600 11.5px system-ui';
+      ctx.fillStyle = '#4ade80';
+      ctx.fillText(player.papel, boxX + padX, boxY + 25);
+      ctx.restore();
+    }
+
+    function drawPitch() {
+      const w = canvas.width, h = canvas.height;
+      for (let i = 0; i < 12; i++) {
+        ctx.fillStyle = i % 2 === 0 ? '#1b6e37' : '#176030';
+        ctx.fillRect((i * w) / 12, 0, w / 12 + 1, h);
+      }
+
+      ctx.strokeStyle = 'rgba(255,255,255,0.85)';
+      ctx.lineWidth = 3;
+      ctx.strokeRect(10, 10, w - 20, h - 20);
+
+      ctx.beginPath(); ctx.moveTo(w / 2, 10); ctx.lineTo(w / 2, h - 10); ctx.stroke();
+      ctx.beginPath(); ctx.arc(w / 2, h / 2, 65, 0, Math.PI * 2); ctx.stroke();
+
+      const areaW = (18 / 120) * w, areaH = (44 / 80) * h;
+      ctx.strokeRect(10, (h - areaH) / 2, areaW, areaH);
+      ctx.strokeRect(w - 10 - areaW, (h - areaH) / 2, areaW, areaH);
+
+      const smallW = (6 / 120) * w, smallH = (20 / 80) * h;
+      ctx.strokeRect(10, (h - smallH) / 2, smallW, smallH);
+      ctx.strokeRect(w - 10 - smallW, (h - smallH) / 2, smallW, smallH);
+
+      ctx.strokeStyle = '#facc15';
+      ctx.lineWidth = 7;
+      const goalH = (8 / 80) * h;
+      ctx.beginPath();
+      ctx.moveTo(w - 10, (h - goalH) / 2);
+      ctx.lineTo(w - 10, (h + goalH) / 2);
+      ctx.stroke();
+    }
+
+    function spawnParticles(x, y, isGoal) {
+      const count = isGoal ? 38 : 16;
+      for (let i = 0; i < count; i++) {
+        const angle = Math.random() * Math.PI * 2;
+        const speed = 1.5 + Math.random() * (isGoal ? 5.5 : 3.0);
+        particles.push({
+          x, y,
+          vx: Math.cos(angle) * speed,
+          vy: Math.sin(angle) * speed,
+          life: 1.0,
+          size: isGoal ? 4 + Math.random() * 4 : 3,
+          color: isGoal ? (i % 2 === 0 ? '#22c55e' : '#facc15') : '#f87171'
+        });
+      }
+    }
+
+    function updatePanel() {
+      if (!lances.length) return;
+      const l = lances[idx];
+      const isGoal = l.resultado === 'Goal';
+
+      document.getElementById('counter').textContent = `${idx + 1} / ${lances.length}`;
+      document.getElementById('prob-val').textContent = `${l.prob_gol_ia}%`;
+      document.getElementById('prob-bar').style.width = `${Math.min(100, Math.max(0, l.prob_gol_ia))}%`;
+      document.getElementById('result-badge').innerHTML = isGoal
+        ? '<span class="badge-gol">⚽ GOL</span>'
+        : `<span class="badge-miss">${l.resultado}</span>`;
+      const compBadge = document.getElementById('comp-badge');
+      compBadge.textContent = l.competicao || 'Copa 2022';
+      compBadge.style.display = 'inline-block';
+
+      document.getElementById('sb-xg-val').textContent = l.xg_statsbomb != null ? `${l.xg_statsbomb}%` : '-';
+      const diffEl = document.getElementById('diff-xg-val');
+      if (l.diff_xg != null) {
+        const sinal = l.diff_xg > 0 ? '+' : '';
+        diffEl.textContent = `${sinal}${l.diff_xg} pp`;
+        diffEl.style.color = Math.abs(l.diff_xg) <= 5 ? '#4ade80' : (l.diff_xg > 0 ? '#facc15' : '#38bdf8');
+      } else {
+        diffEl.textContent = '-';
+        diffEl.style.color = '';
+      }
+
+      const passInfo = getFreePassOptions(l);
+      const passEl = document.getElementById('pass-opts-val');
+      passEl.textContent = Array.isArray(l.freeze_frame) && l.freeze_frame.length
+        ? `${passInfo.options.length}`
+        : '-';
+      passEl.style.color = passInfo.options.length > 0 ? '#4ade80' : '';
+
+      const recEl = document.getElementById('decision-rec');
+      const isPassRec = l.recomendacao_ia === 'PASSE' && l.melhor_aliado_nome;
+      if (isPassRec) {
+        recEl.textContent = `PASSE PARA ${l.melhor_aliado_nome.toUpperCase()}`;
+        recEl.className = 'decision-rec rec-passe';
+      } else {
+        recEl.textContent = l.recomendacao_ia || 'CHUTE';
+        recEl.className = 'decision-rec rec-chute';
+      }
+      document.getElementById('dec-chute-val').textContent = l.prob_gol_ia != null ? `${l.prob_gol_ia}%` : '-';
+      document.getElementById('dec-passe-val').textContent = l.prob_gol_se_passe != null ? `${l.prob_gol_se_passe}%` : '-';
+      document.getElementById('dec-passe-meta').textContent =
+        (l.prob_passe_ok != null && l.dist_passe != null)
+          ? `Passe: ${l.prob_passe_ok}% ok • ${l.dist_passe}m`
+          : 'Passe: -';
+      renderExplainability(l);
+
+      document.getElementById('def-prox-val').textContent = l.def_mais_proximo != null ? `${l.def_mais_proximo} m` : '-';
+      document.getElementById('def-cone-val').textContent = l.def_no_cone != null ? `${l.def_no_cone}` : '-';
+      document.getElementById('gk-dist-val').textContent = l.gk_dist_gol != null ? `${l.gk_dist_gol} m` : '-';
+      document.getElementById('aliados-val').textContent = l.aliados_na_frente != null ? `${l.aliados_na_frente}` : '-';
+
+      document.getElementById('jogo-val').textContent = l.jogo;
+      document.getElementById('jogador-val').textContent = l.jogador;
+      document.getElementById('time-val').textContent = `${l.time} • ${l.minuto}'`;
+      document.getElementById('pe-val').textContent = l.pe_direito ? 'Direito (Destro)' : l.pe_esquerdo ? 'Esquerdo (Canhoto)' : 'Cabeça / Outro';
+      document.getElementById('dist-val').textContent = `${l.dist_gol} m`;
+      document.getElementById('ang-val').textContent = `${l.angulo_gol}°`;
+    }
+
+    function loop(timestamp) {
+      const dt = Math.min(0.05, (timestamp - lastTime) / 1000 || 0);
+      lastTime = timestamp;
+      pulseTime += dt * 4;
+
+      drawPitch();
+
+      if (lances.length) {
+        const l = lances[idx];
+        const sx = toCanvasX(l.x), sy = toCanvasY(l.y);
+        const ex = toCanvasX(l.end_x), ey = toCanvasY(l.end_y);
+        const isGoal = l.resultado === 'Goal';
+
+        // 1. Cone de chute (entre a bola e as duas traves: y=36 e y=44)
+        ctx.save();
+        ctx.fillStyle = simulatedAlly ? 'rgba(250, 204, 21, 0.06)' : 'rgba(250, 204, 21, 0.14)';
+        ctx.beginPath();
+        ctx.moveTo(sx, sy);
+        ctx.lineTo(toCanvasX(120), toCanvasY(36));
+        ctx.lineTo(toCanvasX(120), toCanvasY(44));
+        ctx.closePath();
+        ctx.fill();
+        ctx.restore();
+
+        // 1a. Modo "E se?": cone simulado, seta do passe e defensores no novo cone
+        if (simulatedAlly) {
+          const ax = toCanvasX(simulatedAlly.x);
+          const ay = toCanvasY(simulatedAlly.y);
+          const m = computeWhatIfMetrics(l, simulatedAlly);
+
+          ctx.save();
+          ctx.fillStyle = 'rgba(56, 189, 248, 0.22)';
+          ctx.strokeStyle = 'rgba(56, 189, 248, 0.7)';
+          ctx.lineWidth = 1.5;
+          ctx.beginPath();
+          ctx.moveTo(ax, ay);
+          ctx.lineTo(toCanvasX(120), toCanvasY(36));
+          ctx.lineTo(toCanvasX(120), toCanvasY(44));
+          ctx.closePath();
+          ctx.fill();
+          ctx.stroke();
+
+          // Seta tracejada clara do chutador original até o aliado clicado
+          ctx.setLineDash([8, 5]);
+          ctx.strokeStyle = '#38bdf8';
+          ctx.lineWidth = 3;
+          ctx.beginPath();
+          ctx.moveTo(sx, sy);
+          ctx.lineTo(ax, ay);
+          ctx.stroke();
+
+          // Ponta da seta
+          const angArrow = Math.atan2(ay - sy, ax - sx);
+          const tipX = ax - Math.cos(angArrow) * 14;
+          const tipY = ay - Math.sin(angArrow) * 14;
+          ctx.setLineDash([]);
+          ctx.fillStyle = '#38bdf8';
+          ctx.beginPath();
+          ctx.moveTo(tipX, tipY);
+          ctx.lineTo(tipX - Math.cos(angArrow - 0.45) * 11, tipY - Math.sin(angArrow - 0.45) * 11);
+          ctx.lineTo(tipX - Math.cos(angArrow + 0.45) * 11, tipY - Math.sin(angArrow + 0.45) * 11);
+          ctx.closePath();
+          ctx.fill();
+
+          // Destaque nos defensores dentro do novo cone
+          m.coneDefenders.forEach(def => {
+            ctx.beginPath();
+            ctx.arc(toCanvasX(def.x), toCanvasY(def.y), 15, 0, Math.PI * 2);
+            ctx.strokeStyle = '#fb923c';
+            ctx.lineWidth = 2.5;
+            ctx.stroke();
+          });
+
+          // Anel de seleção no aliado simulado
+          ctx.beginPath();
+          ctx.arc(ax, ay, 16, 0, Math.PI * 2);
+          ctx.strokeStyle = '#38bdf8';
+          ctx.lineWidth = 3;
+          ctx.stroke();
+
+          // Etiqueta compacta com distância, ângulo e defensores no cone
+          const tag = `${m.distGoal.toFixed(1)}m • ${m.angleDeg.toFixed(0)}° • ${m.defInCone} no cone`;
+          ctx.font = '700 11.5px system-ui';
+          const tw = ctx.measureText(tag).width;
+          const bw = tw + 14;
+          const bh = 22;
+          const bxTag = Math.max(8, Math.min(canvas.width - bw - 8, ax - bw / 2));
+          const byTag = ay - 38 < 8 ? ay + 20 : ay - 38;
+          ctx.fillStyle = 'rgba(15, 23, 42, 0.94)';
+          ctx.strokeStyle = '#38bdf8';
+          ctx.lineWidth = 1.5;
+          ctx.beginPath();
+          ctx.roundRect(bxTag, byTag, bw, bh, 6);
+          ctx.fill();
+          ctx.stroke();
+          ctx.fillStyle = '#e0f2fe';
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(tag, bxTag + bw / 2, byTag + bh / 2);
+          ctx.restore();
+        }
+
+        // 1b. Linhas de passe livres
+        const passInfo = showPassLines ? getFreePassOptions(l) : { options: [], best: null };
+        if (showPassLines && passInfo.options.length) {
+          passInfo.options.forEach(ally => {
+            const ax = toCanvasX(ally.x);
+            const ay = toCanvasY(ally.y);
+            const isBest = ally === passInfo.best;
+
+            ctx.save();
+            ctx.setLineDash(isBest ? [9, 5] : [6, 6]);
+            ctx.strokeStyle = isBest ? '#4ade80' : 'rgba(74, 222, 128, 0.52)';
+            ctx.lineWidth = isBest ? 3.5 : 2;
+            if (isBest) {
+              ctx.shadowColor = 'rgba(34, 197, 94, 0.85)';
+              ctx.shadowBlur = 10;
+            }
+            ctx.beginPath();
+            ctx.moveTo(sx, sy);
+            ctx.lineTo(ax, ay);
+            ctx.stroke();
+
+            if (isBest) {
+              ctx.setLineDash([]);
+              ctx.beginPath();
+              ctx.arc(ax, ay, 15, 0, Math.PI * 2);
+              ctx.strokeStyle = '#4ade80';
+              ctx.lineWidth = 2.5;
+              ctx.stroke();
+
+              if (l.recomendacao_ia === 'PASSE' && l.delta_passe_chute != null) {
+                const midX = (sx + ax) / 2;
+                const midY = (sy + ay) / 2;
+                const deltaText = `${l.delta_passe_chute >= 0 ? '+' : ''}${Number(l.delta_passe_chute).toFixed(1)} pp`;
+                ctx.shadowBlur = 0;
+                ctx.font = '800 12px system-ui';
+                const tw = ctx.measureText(deltaText).width;
+                const bw = tw + 14;
+                const bh = 22;
+                ctx.fillStyle = 'rgba(15, 23, 42, 0.92)';
+                ctx.strokeStyle = '#22c55e';
+                ctx.lineWidth = 1.5;
+                ctx.beginPath();
+                ctx.roundRect(midX - bw / 2, midY - bh / 2, bw, bh, 6);
+                ctx.fill();
+                ctx.stroke();
+                ctx.fillStyle = '#4ade80';
+                ctx.textAlign = 'center';
+                ctx.textBaseline = 'middle';
+                ctx.fillText(deltaText, midX, midY);
+              }
+            }
+            ctx.restore();
+          });
+        }
+
+        // 2. Freeze frame: aliados, adversários e goleiro (usa cópia temporária se houve drag)
+        const activeFF = getActiveFreezeFrame(l);
+        activeFF.forEach(p => {
+          const px = toCanvasX(p.x);
+          const py = toCanvasY(p.y);
+          ctx.beginPath();
+          ctx.arc(px, py, p.goleiro ? 11 : 10, 0, Math.PI * 2);
+          ctx.fillStyle = p.goleiro ? '#facc15' : (p.aliado ? '#38bdf8' : '#ef4444');
+          ctx.fill();
+          ctx.lineWidth = 2;
+          ctx.strokeStyle = '#0f172a';
+          ctx.stroke();
+
+          if (p === draggedPlayer) {
+            ctx.beginPath();
+            ctx.arc(px, py, 16, 0, Math.PI * 2);
+            ctx.strokeStyle = '#fde047';
+            ctx.lineWidth = 2.5;
+            ctx.stroke();
+          }
+        });
+
+        // 3. Animação da bola
+        if (isPlaying) {
+          animProgress += dt * 1.15;
+          if (animProgress >= 1) {
+            animProgress = 1;
+            isPlaying = false;
+            if (!burstDone) {
+              spawnParticles(ex, ey, isGoal);
+              burstDone = true;
+            }
+          }
+        }
+
+        const t = 1 - Math.pow(1 - animProgress, 3);
+        const bx = sx + (ex - sx) * t;
+        const by = sy + (ey - sy) * t;
+
+        // Linha tracejada e rastro
+        ctx.save();
+        ctx.setLineDash([8, 8]);
+        ctx.strokeStyle = 'rgba(255,255,255,0.28)';
+        ctx.lineWidth = 3;
+        ctx.beginPath(); ctx.moveTo(sx, sy); ctx.lineTo(ex, ey); ctx.stroke();
+        ctx.restore();
+
+        const grad = ctx.createLinearGradient(sx, sy, bx, by);
+        grad.addColorStop(0, 'rgba(255,255,255,0)');
+        grad.addColorStop(1, isGoal ? '#22c55e' : '#facc15');
+        ctx.strokeStyle = grad;
+        ctx.lineWidth = 6;
+        ctx.lineCap = 'round';
+        ctx.beginPath(); ctx.moveTo(sx, sy); ctx.lineTo(bx, by); ctx.stroke();
+
+        // Anel pulsante de pressão no chutador
+        if (l.sob_pressao) {
+          const r = 18 + Math.sin(pulseTime) * 6;
+          ctx.beginPath();
+          ctx.arc(sx, sy, r, 0, Math.PI * 2);
+          ctx.strokeStyle = `rgba(239, 68, 68, ${0.45 + Math.sin(pulseTime) * 0.25})`;
+          ctx.lineWidth = 4;
+          ctx.stroke();
+        }
+
+        // Chutador
+        ctx.beginPath();
+        ctx.arc(sx, sy, 13, 0, Math.PI * 2);
+        ctx.fillStyle = '#3b82f6';
+        ctx.fill();
+        ctx.lineWidth = 3;
+        ctx.strokeStyle = '#ffffff';
+        ctx.stroke();
+
+        // Bola
+        ctx.beginPath();
+        ctx.arc(bx, by, 7, 0, Math.PI * 2);
+        ctx.fillStyle = '#ffffff';
+        ctx.fill();
+        ctx.lineWidth = 2;
+        ctx.strokeStyle = '#0f172a';
+        ctx.stroke();
+
+        if (animProgress >= 1) {
+          ctx.font = '900 28px system-ui';
+          ctx.textAlign = 'center';
+          ctx.fillStyle = isGoal ? '#4ade80' : '#facc15';
+          ctx.fillText(isGoal ? 'GOOOL!' : l.resultado.toUpperCase(), canvas.width / 2, 54);
+        }
+      } else if (allLances.length) {
+        ctx.save();
+        ctx.fillStyle = 'rgba(15, 23, 42, 0.78)';
+        ctx.strokeStyle = '#334155';
+        ctx.lineWidth = 1.5;
+        ctx.beginPath();
+        ctx.roundRect(canvas.width / 2 - 210, canvas.height / 2 - 34, 420, 68, 12);
+        ctx.fill();
+        ctx.stroke();
+        ctx.font = '700 18px system-ui';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillStyle = '#e2e8f0';
+        ctx.fillText('Nenhum lance encontrado para este filtro', canvas.width / 2, canvas.height / 2);
+        ctx.restore();
+      }
+
+      for (let i = particles.length - 1; i >= 0; i--) {
+        const p = particles[i];
+        p.x += p.vx; p.y += p.vy;
+        p.life -= dt * 1.4;
+        if (p.life <= 0) { particles.splice(i, 1); continue; }
+        ctx.globalAlpha = p.life;
+        ctx.fillStyle = p.color;
+        ctx.beginPath(); ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2); ctx.fill();
+        ctx.globalAlpha = 1;
+      }
+
+      if (hoveredPlayer) {
+        drawTooltip(hoveredPlayer);
+      }
+
+      requestAnimationFrame(loop);
+    }
+
+    const statsModal = document.getElementById('stats-modal');
+    const btnStats = document.getElementById('btn-stats');
+    const btnCloseStats = document.getElementById('btn-close-stats');
+    const btnFullscreen = document.getElementById('btn-fullscreen');
+    const shotmapModal = document.getElementById('shotmap-modal');
+    const btnShotmap = document.getElementById('btn-shotmap');
+    const btnCloseShotmap = document.getElementById('btn-close-shotmap');
+    const smCanvas = document.getElementById('shotmap-canvas');
+    const smCtx = smCanvas.getContext('2d');
+    let hoveredShotMapIdx = -1;
+
+    function toSmX(x) {
+      const pad = 26;
+      const clamped = Math.max(60, Math.min(120, Number(x ?? 60)));
+      return pad + ((clamped - 60) / 60) * (smCanvas.width - pad * 2);
+    }
+
+    function toSmY(y) {
+      const pad = 22;
+      const clamped = Math.max(0, Math.min(80, Number(y ?? 40)));
+      return pad + (clamped / 80) * (smCanvas.height - pad * 2);
+    }
+
+    function getShotRadius(lance) {
+      const xg = Math.max(0, Number(lance.prob_gol_ia || 0));
+      return 5.5 + Math.sqrt(xg) * 1.45;
+    }
+
+    function renderShotMapSummary() {
+      const summaryEl = document.getElementById('shotmap-summary');
+      const total = lances.length;
+      if (!total) {
+        summaryEl.innerHTML = '<div class="kpi-card"><div class="kpi-label">Lances plotados</div><div class="kpi-val">0</div><div class="kpi-sub">Ajuste os filtros para ver lances</div></div>';
+        return;
+      }
+
+      const gols = lances.filter(l => l.resultado === 'Goal').length;
+      const sumXg = lances.reduce((acc, l) => acc + (Number(l.prob_gol_ia || 0) / 100), 0);
+      const nPasse = lances.filter(l => l.recomendacao_ia === 'PASSE').length;
+      const pctPasse = (nPasse / total) * 100;
+      const diffGols = gols - sumXg;
+
+      summaryEl.innerHTML = `
+        <div class="kpi-card">
+          <div class="kpi-label">Lances plotados</div>
+          <div class="kpi-val">${total}</div>
+          <div class="kpi-sub">de ${allLances.length} no JSON</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Gols vs. Soma IA xG</div>
+          <div class="kpi-val" style="color:#4ade80;">${gols} <span style="font-size:14px;color:#94a3b8;font-weight:600;">vs ${sumXg.toFixed(1)}</span></div>
+          <div class="kpi-sub">Saldo: ${diffGols >= 0 ? '+' : ''}${diffGols.toFixed(1)} gols</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Taxa recomendação PASSE</div>
+          <div class="kpi-val" style="color:#facc15;">${pctPasse.toFixed(1)}%</div>
+          <div class="kpi-sub">${nPasse} de ${total} lances</div>
+        </div>
+      `;
+    }
+
+    function drawShotMapPitch() {
+      const w = smCanvas.width;
+      const h = smCanvas.height;
+      const x0 = toSmX(60), x1 = toSmX(120);
+      const y0 = toSmY(0), y1 = toSmY(80);
+
+      for (let i = 0; i < 8; i++) {
+        smCtx.fillStyle = i % 2 === 0 ? '#1b6e37' : '#176030';
+        smCtx.fillRect((i * w) / 8, 0, w / 8 + 1, h);
+      }
+
+      smCtx.strokeStyle = 'rgba(255,255,255,0.82)';
+      smCtx.lineWidth = 2.5;
+      smCtx.strokeRect(x0, y0, x1 - x0, y1 - y0);
+
+      // Semicírculo central na linha do meio-campo (x=60)
+      smCtx.beginPath();
+      smCtx.arc(x0, toSmY(40), (9.15 / 60) * (x1 - x0), -Math.PI / 2, Math.PI / 2);
+      smCtx.stroke();
+
+      // Grande área (x=102..120, y=18..62)
+      smCtx.strokeRect(toSmX(102), toSmY(18), toSmX(120) - toSmX(102), toSmY(62) - toSmY(18));
+
+      // Pequena área (x=114..120, y=30..50)
+      smCtx.strokeRect(toSmX(114), toSmY(30), toSmX(120) - toSmX(114), toSmY(50) - toSmY(30));
+
+      // Marca do pênalti (108, 40)
+      smCtx.beginPath();
+      smCtx.arc(toSmX(108), toSmY(40), 3.5, 0, Math.PI * 2);
+      smCtx.fillStyle = 'rgba(255,255,255,0.85)';
+      smCtx.fill();
+
+      // Gol dourado (x=120, y=36..44)
+      smCtx.strokeStyle = '#facc15';
+      smCtx.lineWidth = 6;
+      smCtx.beginPath();
+      smCtx.moveTo(x1, toSmY(36));
+      smCtx.lineTo(x1, toSmY(44));
+      smCtx.stroke();
+    }
+
+    function drawShotMapTooltip(lance, px, py) {
+      smCtx.save();
+      const l1 = lance.jogador || 'Desconhecido';
+      const l2 = `${lance.jogo || '-'} (${lance.minuto ?? 0}') • ${lance.competicao || 'Copa 2022'}`;
+      const sbStr = lance.xg_statsbomb != null ? `${lance.xg_statsbomb}%` : '-';
+      const l3 = `IA: ${lance.prob_gol_ia ?? '-'}%  |  SB: ${sbStr}  |  ${lance.recomendacao_ia || 'CHUTE'}`;
+
+      smCtx.font = '700 12.5px system-ui';
+      const w1 = smCtx.measureText(l1).width;
+      smCtx.font = '500 11px system-ui';
+      const w2 = smCtx.measureText(l2).width;
+      smCtx.font = '700 11.5px system-ui';
+      const w3 = smCtx.measureText(l3).width;
+
+      const padX = 11;
+      const bw = Math.max(w1, w2, w3) + padX * 2;
+      const bh = 60;
+      const margin = 8;
+
+      let bx = px - bw / 2;
+      let by = py - bh - 18;
+      if (by < margin) by = py + 18;
+      bx = Math.max(margin, Math.min(smCanvas.width - bw - margin, bx));
+      by = Math.max(margin, Math.min(smCanvas.height - bh - margin, by));
+
+      smCtx.fillStyle = 'rgba(15, 23, 42, 0.96)';
+      smCtx.strokeStyle = lance.recomendacao_ia === 'PASSE' ? '#facc15' : '#22c55e';
+      smCtx.lineWidth = 1.5;
+      smCtx.beginPath();
+      smCtx.roundRect(bx, by, bw, bh, 8);
+      smCtx.fill();
+      smCtx.stroke();
+
+      smCtx.textAlign = 'left';
+      smCtx.textBaseline = 'top';
+      smCtx.font = '700 12.5px system-ui';
+      smCtx.fillStyle = '#f8fafc';
+      smCtx.fillText(l1, bx + padX, by + 8);
+
+      smCtx.font = '500 11px system-ui';
+      smCtx.fillStyle = '#94a3b8';
+      smCtx.fillText(l2, bx + padX, by + 25);
+
+      smCtx.font = '700 11.5px system-ui';
+      smCtx.fillStyle = lance.recomendacao_ia === 'PASSE' ? '#facc15' : '#4ade80';
+      smCtx.fillText(l3, bx + padX, by + 41);
+      smCtx.restore();
+    }
+
+    function drawShotMap() {
+      drawShotMapPitch();
+
+      if (!lances.length) {
+        smCtx.save();
+        smCtx.fillStyle = 'rgba(15, 23, 42, 0.8)';
+        smCtx.beginPath();
+        smCtx.roundRect(smCanvas.width / 2 - 190, smCanvas.height / 2 - 28, 380, 56, 10);
+        smCtx.fill();
+        smCtx.font = '700 16px system-ui';
+        smCtx.fillStyle = '#e2e8f0';
+        smCtx.textAlign = 'center';
+        smCtx.textBaseline = 'middle';
+        smCtx.fillText('Nenhum lance nos filtros atuais', smCanvas.width / 2, smCanvas.height / 2);
+        smCtx.restore();
+        return;
+      }
+
+      lances.forEach((l, i) => {
+        const px = toSmX(l.x);
+        const py = toSmY(l.y);
+        const r = getShotRadius(l);
+        const isGoal = l.resultado === 'Goal';
+        const isPasse = l.recomendacao_ia === 'PASSE';
+
+        smCtx.save();
+        if (isPasse) {
+          smCtx.beginPath();
+          smCtx.arc(px, py, r + 3.5, 0, Math.PI * 2);
+          smCtx.strokeStyle = '#facc15';
+          smCtx.lineWidth = 2.2;
+          smCtx.stroke();
+        }
+
+        smCtx.beginPath();
+        smCtx.arc(px, py, r, 0, Math.PI * 2);
+        if (isGoal) {
+          smCtx.fillStyle = 'rgba(34, 197, 94, 0.9)';
+          smCtx.fill();
+          smCtx.strokeStyle = '#ffffff';
+          smCtx.lineWidth = 2;
+          smCtx.stroke();
+        } else {
+          smCtx.fillStyle = 'rgba(148, 163, 184, 0.36)';
+          smCtx.fill();
+          smCtx.strokeStyle = '#38bdf8';
+          smCtx.lineWidth = 1.6;
+          smCtx.stroke();
+        }
+
+        if (i === hoveredShotMapIdx) {
+          smCtx.beginPath();
+          smCtx.arc(px, py, r + 6.5, 0, Math.PI * 2);
+          smCtx.strokeStyle = '#ffffff';
+          smCtx.lineWidth = 2;
+          smCtx.stroke();
+        }
+        smCtx.restore();
+      });
+
+      if (hoveredShotMapIdx >= 0 && lances[hoveredShotMapIdx]) {
+        const hl = lances[hoveredShotMapIdx];
+        drawShotMapTooltip(hl, toSmX(hl.x), toSmY(hl.y));
+      }
+    }
+
+    function getShotMapCoords(clientX, clientY) {
+      const rect = smCanvas.getBoundingClientRect();
+      return {
+        x: (clientX - rect.left) * (smCanvas.width / rect.width),
+        y: (clientY - rect.top) * (smCanvas.height / rect.height)
+      };
+    }
+
+    function findShotMapIndexAt(cx, cy) {
+      let bestIdx = -1;
+      let bestDist = Infinity;
+      for (let i = 0; i < lances.length; i++) {
+        const l = lances[i];
+        const d = Math.hypot(cx - toSmX(l.x), cy - toSmY(l.y));
+        const hitR = Math.max(16, getShotRadius(l) + 6);
+        if (d <= hitR && d < bestDist) {
+          bestDist = d;
+          bestIdx = i;
+        }
+      }
+      return bestIdx;
+    }
+
+    smCanvas.addEventListener('mousemove', (e) => {
+      const pos = getShotMapCoords(e.clientX, e.clientY);
+      const hit = findShotMapIndexAt(pos.x, pos.y);
+      if (hit !== hoveredShotMapIdx) {
+        hoveredShotMapIdx = hit;
+        drawShotMap();
+      }
+      smCanvas.style.cursor = hit >= 0 ? 'pointer' : 'default';
+    });
+
+    smCanvas.addEventListener('mouseleave', () => {
+      hoveredShotMapIdx = -1;
+      smCanvas.style.cursor = 'default';
+      drawShotMap();
+    });
+
+    smCanvas.addEventListener('touchstart', (e) => {
+      if (!e.touches.length) return;
+      const touch = e.touches[0];
+      const pos = getShotMapCoords(touch.clientX, touch.clientY);
+      hoveredShotMapIdx = findShotMapIndexAt(pos.x, pos.y);
+      drawShotMap();
+    }, { passive: true });
+
+    smCanvas.addEventListener('click', (e) => {
+      const pos = getShotMapCoords(e.clientX, e.clientY);
+      const hit = findShotMapIndexAt(pos.x, pos.y);
+      if (hit >= 0) {
+        idx = hit;
+        closeShotmapModal();
+        loadLance();
+      }
+    });
+
+    function openShotmapModal() {
+      hoveredShotMapIdx = -1;
+      renderShotMapSummary();
+      shotmapModal.classList.add('open');
+      drawShotMap();
+    }
+
+    function closeShotmapModal() {
+      shotmapModal.classList.remove('open');
+    }
+
+    btnShotmap.addEventListener('click', openShotmapModal);
+    btnCloseShotmap.addEventListener('click', closeShotmapModal);
+    shotmapModal.addEventListener('click', (e) => {
+      if (e.target === shotmapModal) closeShotmapModal();
+    });
+
+    function renderStatsModal() {
+      const summaryEl = document.getElementById('stats-summary');
+      const tbodyEl = document.getElementById('stats-comp-body');
+
+      if (!allLances.length) {
+        summaryEl.innerHTML = '<div class="kpi-card"><div class="kpi-label">Status</div><div class="kpi-val">-</div><div class="kpi-sub">Nenhum JSON carregado</div></div>';
+        tbodyEl.innerHTML = '<tr><td colspan="4" style="color:#94a3b8;">Carregue o lances_ia.json para ver as estatísticas.</td></tr>';
+        return;
+      }
+
+      const total = allLances.length;
+      const gols = allLances.filter(l => l.resultado === 'Goal').length;
+      const pctGols = (gols / total) * 100;
+
+      const iaVals = allLances.map(l => l.prob_gol_ia).filter(v => v != null);
+      const iaMean = iaVals.length ? iaVals.reduce((a, b) => a + b, 0) / iaVals.length : null;
+
+      const sbPairs = allLances.filter(l => l.prob_gol_ia != null && l.xg_statsbomb != null);
+      const sbMean = sbPairs.length ? sbPairs.reduce((a, l) => a + l.xg_statsbomb, 0) / sbPairs.length : null;
+      const mae = sbPairs.length
+        ? sbPairs.reduce((a, l) => a + Math.abs(l.prob_gol_ia - l.xg_statsbomb), 0) / sbPairs.length
+        : null;
+
+      summaryEl.innerHTML = `
+        <div class="kpi-card">
+          <div class="kpi-label">Total de lances</div>
+          <div class="kpi-val">${total}</div>
+          <div class="kpi-sub">${gols} gols reais (${pctGols.toFixed(1)}%)</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">xG médio (IA)</div>
+          <div class="kpi-val" style="color:#4ade80;">${iaMean != null ? iaMean.toFixed(1) + '%' : '-'}</div>
+          <div class="kpi-sub">StatsBomb: ${sbMean != null ? sbMean.toFixed(1) + '%' : '-'}</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">MAE |IA - SB|</div>
+          <div class="kpi-val" style="color:#38bdf8;">${mae != null ? mae.toFixed(2) + ' pp' : '-'}</div>
+          <div class="kpi-sub">${sbPairs.length} lances comparados</div>
+        </div>
+      `;
+
+      const grupos = new Map();
+      allLances.forEach(l => {
+        const comp = l.competicao || 'Copa 2022';
+        if (!grupos.has(comp)) {
+          grupos.set(comp, { chute: 0, passe: 0, maxDelta: null });
+        }
+        const g = grupos.get(comp);
+        if (l.recomendacao_ia === 'PASSE') {
+          g.passe += 1;
+        } else {
+          g.chute += 1;
+        }
+        if (l.delta_passe_chute != null && (g.maxDelta === null || l.delta_passe_chute > g.maxDelta)) {
+          g.maxDelta = l.delta_passe_chute;
+        }
+      });
+
+      tbodyEl.innerHTML = '';
+      grupos.forEach((g, comp) => {
+        const tr = document.createElement('tr');
+        const deltaStr = g.maxDelta != null
+          ? `<span style="color:${g.maxDelta >= 3 ? '#4ade80' : '#cbd5e1'};font-weight:700;">${g.maxDelta >= 0 ? '+' : ''}${Number(g.maxDelta).toFixed(1)} pp</span>`
+          : '-';
+        tr.innerHTML = `
+          <td><strong>${comp}</strong></td>
+          <td class="num">${g.chute}</td>
+          <td class="num" style="color:#4ade80;font-weight:700;">${g.passe}</td>
+          <td class="num">${deltaStr}</td>
+        `;
+        tbodyEl.appendChild(tr);
+      });
+    }
+
+    function openStatsModal() {
+      renderStatsModal();
+      statsModal.classList.add('open');
+    }
+
+    function closeStatsModal() {
+      statsModal.classList.remove('open');
+    }
+
+    btnStats.addEventListener('click', openStatsModal);
+    btnCloseStats.addEventListener('click', closeStatsModal);
+    statsModal.addEventListener('click', (e) => {
+      if (e.target === statsModal) closeStatsModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        if (statsModal.classList.contains('open')) closeStatsModal();
+        if (shotmapModal.classList.contains('open')) closeShotmapModal();
+      }
+    });
+
+    function updateFullscreenBtn() {
+      const isFs = Boolean(document.fullscreenElement);
+      btnFullscreen.textContent = isFs ? '✕ Sair tela cheia' : '⛶ Tela cheia';
+    }
+
+    btnFullscreen.addEventListener('click', () => {
+      if (!document.fullscreenElement) {
+        if (document.documentElement.requestFullscreen) {
+          document.documentElement.requestFullscreen().catch(() => {});
+        }
+      } else if (document.exitFullscreen) {
+        document.exitFullscreen().catch(() => {});
+      }
+    });
+    document.addEventListener('fullscreenchange', updateFullscreenBtn);
+
+    requestAnimationFrame(loop);
+  </script>
+</body>
+</html>

@@ -1,0 +1,8308 @@
+[
+  {
+    "competicao":"Copa 2022",
+    "match_id":3857262,
+    "jogo":"South Korea vs Portugal",
+    "minuto":26,
+    "time":"South Korea",
+    "jogador":"Young-Gwon Kim",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":116.7,
+    "y":38.0,
+    "end_x":120.0,
+    "end_y":42.0,
+    "dist_gol":3.86,
+    "angulo_gol":31.22,
+    "sob_pressao":0,
+    "pe_direito":0,
+    "pe_esquerdo":1,
+    "def_mais_proximo":3.28,
+    "def_no_cone":1,
+    "gk_dist_gol":2.22,
+    "aliados_na_frente":2,
+    "angulo_abertura_gol":1.6128170313,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":3.86,
+    "xg_statsbomb":62.4,
+    "resultado":"Goal",
+    "sucesso":1,
+    "freeze_frame":[
+      {
+        "x":117.9,
+        "y":1.1,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Kang-In Lee"
+      },
+      {
+        "x":118.7,
+        "y":38.2,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Diogo Meireles Costa"
+      },
+      {
+        "x":117.3,
+        "y":45.3,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Jin-Su Kim"
+      },
+      {
+        "x":114.4,
+        "y":43.2,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Kyung-Won Kwon"
+      },
+      {
+        "x":116.3,
+        "y":39.8,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Woo-Young Jung"
+      },
+      {
+        "x":114.8,
+        "y":42.2,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"João Pedro Cavaco Cancelo"
+      },
+      {
+        "x":113.0,
+        "y":40.1,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"António João Pereira Albuquerque Tavares Silva"
+      },
+      {
+        "x":113.5,
+        "y":38.7,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Kléper Laveran Lima Ferreira"
+      },
+      {
+        "x":115.2,
+        "y":31.8,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Rúben Diogo Da Silva Neves"
+      },
+      {
+        "x":104.5,
+        "y":44.9,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"João Mário Naval da Costa Eduardo"
+      },
+      {
+        "x":111.8,
+        "y":33.9,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Cristiano Ronaldo dos Santos Aveiro"
+      },
+      {
+        "x":108.2,
+        "y":37.7,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Matheus Luiz Nunes"
+      },
+      {
+        "x":113.5,
+        "y":29.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"José Diogo Dalot Teixeira"
+      },
+      {
+        "x":110.6,
+        "y":18.8,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Ricardo Jorge Luz Horta"
+      },
+      {
+        "x":105.2,
+        "y":25.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Vitor Machado Ferreira"
+      },
+      {
+        "x":113.4,
+        "y":27.3,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Gue-Sung Cho"
+      },
+      {
+        "x":95.1,
+        "y":51.9,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"In-Beom Hwang"
+      }
+    ],
+    "prob_gol_ia":77.3,
+    "diff_xg":14.9,
+    "melhor_aliado_nome":null,
+    "prob_gol_se_passe":null,
+    "prob_passe_ok":null,
+    "dist_passe":null,
+    "delta_passe_chute":null,
+    "recomendacao_ia":"CHUTE"
+  },
+  {
+    "competicao":"Copa 2022",
+    "match_id":3857259,
+    "jogo":"Cameroon vs Serbia",
+    "minuto":52,
+    "time":"Serbia",
+    "jogador":"Aleksandar Mitrović",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":113.6,
+    "y":40.2,
+    "end_x":120.0,
+    "end_y":39.6,
+    "dist_gol":6.4,
+    "angulo_gol":-1.79,
+    "sob_pressao":0,
+    "pe_direito":1,
+    "pe_esquerdo":0,
+    "def_mais_proximo":1.43,
+    "def_no_cone":0,
+    "gk_dist_gol":9.48,
+    "aliados_na_frente":1,
+    "angulo_abertura_gol":1.1165675915,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":0.0,
+    "xg_statsbomb":89.7,
+    "resultado":"Goal",
+    "sucesso":1,
+    "freeze_frame":[
+      {
+        "x":107.2,
+        "y":46.4,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Sergej Milinković-Savić"
+      },
+      {
+        "x":104.4,
+        "y":36.9,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Dušan Tadić"
+      },
+      {
+        "x":112.4,
+        "y":48.7,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Andrija Živković"
+      },
+      {
+        "x":114.2,
+        "y":31.9,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Filip Kostić"
+      },
+      {
+        "x":115.9,
+        "y":43.3,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Martin Hongla Yma II"
+      },
+      {
+        "x":113.1,
+        "y":46.5,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Devis Rogers Epassy Mboka"
+      },
+      {
+        "x":114.9,
+        "y":46.2,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Nouhou Tolo"
+      },
+      {
+        "x":112.2,
+        "y":39.9,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Jean-Charles Castelletto"
+      },
+      {
+        "x":107.3,
+        "y":28.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Ngoran Suiru Fai Collins"
+      },
+      {
+        "x":110.3,
+        "y":43.9,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Nicolas Alexis Julio N'Koulou Ndoubena"
+      },
+      {
+        "x":102.1,
+        "y":51.8,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Saša Lukić"
+      }
+    ],
+    "prob_gol_ia":77.2,
+    "diff_xg":-12.5,
+    "melhor_aliado_nome":null,
+    "prob_gol_se_passe":null,
+    "prob_passe_ok":null,
+    "dist_passe":null,
+    "delta_passe_chute":null,
+    "recomendacao_ia":"CHUTE"
+  },
+  {
+    "competicao":"Copa 2022",
+    "match_id":3857274,
+    "jogo":"Netherlands vs Ecuador",
+    "minuto":48,
+    "time":"Ecuador",
+    "jogador":"Enner Remberto Valencia Lastra",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":116.0,
+    "y":38.1,
+    "end_x":120.0,
+    "end_y":41.7,
+    "dist_gol":4.43,
+    "angulo_gol":25.41,
+    "sob_pressao":0,
+    "pe_direito":1,
+    "pe_esquerdo":0,
+    "def_mais_proximo":5.45,
+    "def_no_cone":0,
+    "gk_dist_gol":4.24,
+    "aliados_na_frente":0,
+    "angulo_abertura_gol":1.4584587807,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":0.0,
+    "xg_statsbomb":79.1,
+    "resultado":"Goal",
+    "sucesso":1,
+    "freeze_frame":[
+      {
+        "x":107.7,
+        "y":50.9,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Angelo Smit Preciado Quiñónez"
+      },
+      {
+        "x":107.1,
+        "y":46.2,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Michael Steveen Estrada Martínez"
+      },
+      {
+        "x":108.3,
+        "y":28.2,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Pervis Josué Estupiñán Tenorio"
+      },
+      {
+        "x":103.5,
+        "y":34.1,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Gonzalo Jordy Plata Jiménez"
+      },
+      {
+        "x":108.8,
+        "y":33.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Teun Koopmeiners"
+      },
+      {
+        "x":105.4,
+        "y":37.1,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Davy Klaassen"
+      },
+      {
+        "x":106.8,
+        "y":48.8,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Daley Blind"
+      },
+      {
+        "x":113.3,
+        "y":31.6,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Virgil van Dijk"
+      },
+      {
+        "x":112.2,
+        "y":42.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Nathan Aké"
+      },
+      {
+        "x":116.9,
+        "y":37.1,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Andries Noppert"
+      }
+    ],
+    "prob_gol_ia":73.5,
+    "diff_xg":-5.6,
+    "melhor_aliado_nome":null,
+    "prob_gol_se_passe":null,
+    "prob_passe_ok":null,
+    "dist_passe":null,
+    "delta_passe_chute":null,
+    "recomendacao_ia":"CHUTE"
+  },
+  {
+    "competicao":"Copa 2022",
+    "match_id":3857276,
+    "jogo":"Canada vs Morocco",
+    "minuto":3,
+    "time":"Morocco",
+    "jogador":"Hakim Ziyech",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":83.9,
+    "y":45.0,
+    "end_x":120.0,
+    "end_y":43.3,
+    "dist_gol":36.44,
+    "angulo_gol":-7.89,
+    "sob_pressao":0,
+    "pe_direito":0,
+    "pe_esquerdo":1,
+    "def_mais_proximo":11.68,
+    "def_no_cone":1,
+    "gk_dist_gol":24.01,
+    "aliados_na_frente":1,
+    "angulo_abertura_gol":0.2166330237,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":36.44,
+    "xg_statsbomb":2.4,
+    "resultado":"Goal",
+    "sucesso":1,
+    "freeze_frame":[
+      {
+        "x":78.5,
+        "y":39.3,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Azzedine Ounahi"
+      },
+      {
+        "x":96.5,
+        "y":36.4,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Youssef En-Nesyri"
+      },
+      {
+        "x":96.0,
+        "y":39.2,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Milan Borjan"
+      },
+      {
+        "x":101.0,
+        "y":21.9,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Steven de Sousa Vitoria"
+      },
+      {
+        "x":81.9,
+        "y":59.4,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Sam Adekugbe"
+      },
+      {
+        "x":83.5,
+        "y":29.3,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Mark Anthony Kaye"
+      },
+      {
+        "x":95.5,
+        "y":43.6,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Kamal Miller"
+      },
+      {
+        "x":83.0,
+        "y":7.8,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Alistair Johnston"
+      }
+    ],
+    "prob_gol_ia":72.1,
+    "diff_xg":69.7,
+    "melhor_aliado_nome":"Azzedine Ounahi",
+    "prob_gol_se_passe":27.6,
+    "prob_passe_ok":93.2,
+    "dist_passe":7.9,
+    "delta_passe_chute":-44.5,
+    "recomendacao_ia":"CHUTE"
+  },
+  {
+    "competicao":"Copa 2022",
+    "match_id":3857259,
+    "jogo":"Cameroon vs Serbia",
+    "minuto":28,
+    "time":"Cameroon",
+    "jogador":"Jean-Charles Castelletto",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":118.5,
+    "y":43.2,
+    "end_x":120.0,
+    "end_y":42.9,
+    "dist_gol":3.53,
+    "angulo_gol":-64.89,
+    "sob_pressao":0,
+    "pe_direito":1,
+    "pe_esquerdo":0,
+    "def_mais_proximo":3.03,
+    "def_no_cone":0,
+    "gk_dist_gol":2.33,
+    "aliados_na_frente":0,
+    "angulo_abertura_gol":1.8553582639,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":0.0,
+    "xg_statsbomb":89.5,
+    "resultado":"Goal",
+    "sucesso":1,
+    "freeze_frame":[
+      {
+        "x":116.2,
+        "y":27.5,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Karl Brillant Toko Ekambi"
+      },
+      {
+        "x":90.3,
+        "y":31.4,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Nouhou Tolo"
+      },
+      {
+        "x":100.3,
+        "y":40.8,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Bryan Mbeumo"
+      },
+      {
+        "x":119.0,
+        "y":37.9,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Vanja Milinković Savić"
+      },
+      {
+        "x":107.1,
+        "y":38.8,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Andrija Živković"
+      },
+      {
+        "x":110.5,
+        "y":42.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Dušan Tadić"
+      },
+      {
+        "x":115.5,
+        "y":43.6,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Milos Veljkovic"
+      },
+      {
+        "x":114.5,
+        "y":42.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Strahinja Pavlović"
+      },
+      {
+        "x":116.1,
+        "y":35.3,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Nikola Milenković"
+      },
+      {
+        "x":117.1,
+        "y":35.4,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Nemanja Maksimović"
+      },
+      {
+        "x":113.3,
+        "y":33.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Aleksandar Mitrović"
+      },
+      {
+        "x":114.2,
+        "y":34.6,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Sergej Milinković-Savić"
+      },
+      {
+        "x":116.5,
+        "y":34.4,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"André-Frank Zambo Anguissa"
+      },
+      {
+        "x":114.0,
+        "y":31.4,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Nicolas Alexis Julio N'Koulou Ndoubena"
+      },
+      {
+        "x":113.6,
+        "y":28.7,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Jean-Eric Maxim Choupo-Moting"
+      },
+      {
+        "x":113.8,
+        "y":30.3,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Saša Lukić"
+      },
+      {
+        "x":115.7,
+        "y":29.3,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Filip Kostić"
+      }
+    ],
+    "prob_gol_ia":71.9,
+    "diff_xg":-17.6,
+    "melhor_aliado_nome":null,
+    "prob_gol_se_passe":null,
+    "prob_passe_ok":null,
+    "dist_passe":null,
+    "delta_passe_chute":null,
+    "recomendacao_ia":"CHUTE"
+  },
+  {
+    "competicao":"Copa 2022",
+    "match_id":3857261,
+    "jogo":"Wales vs England",
+    "minuto":76,
+    "time":"England",
+    "jogador":"Phil Foden",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":116.1,
+    "y":39.5,
+    "end_x":120.0,
+    "end_y":33.8,
+    "dist_gol":3.93,
+    "angulo_gol":7.31,
+    "sob_pressao":0,
+    "pe_direito":0,
+    "pe_esquerdo":1,
+    "def_mais_proximo":1.02,
+    "def_no_cone":1,
+    "gk_dist_gol":5.92,
+    "aliados_na_frente":0,
+    "angulo_abertura_gol":1.5881022912,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":3.93,
+    "xg_statsbomb":61.0,
+    "resultado":"Off T",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":110.3,
+        "y":47.4,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Jordan Brian Henderson"
+      },
+      {
+        "x":111.5,
+        "y":29.9,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Jude Bellingham"
+      },
+      {
+        "x":107.1,
+        "y":34.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Callum Wilson"
+      },
+      {
+        "x":102.9,
+        "y":24.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Jack Grealish"
+      },
+      {
+        "x":119.7,
+        "y":40.6,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Connor Roberts"
+      },
+      {
+        "x":115.1,
+        "y":39.3,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Joe Rodon"
+      },
+      {
+        "x":109.5,
+        "y":42.4,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Aaron Ramsey"
+      },
+      {
+        "x":113.7,
+        "y":32.9,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Chris Mepham"
+      },
+      {
+        "x":108.6,
+        "y":26.3,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Ethan Ampadu"
+      },
+      {
+        "x":93.4,
+        "y":44.6,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Joseff Morrell"
+      },
+      {
+        "x":116.4,
+        "y":35.3,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Daniel Ward"
+      }
+    ],
+    "prob_gol_ia":71.7,
+    "diff_xg":10.7,
+    "melhor_aliado_nome":null,
+    "prob_gol_se_passe":null,
+    "prob_passe_ok":null,
+    "dist_passe":null,
+    "delta_passe_chute":null,
+    "recomendacao_ia":"CHUTE"
+  },
+  {
+    "competicao":"Copa 2022",
+    "match_id":3857293,
+    "jogo":"Ghana vs Uruguay",
+    "minuto":25,
+    "time":"Uruguay",
+    "jogador":"Giorgian Daniel De Arrascaeta Benedetti",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":118.0,
+    "y":42.7,
+    "end_x":120.0,
+    "end_y":42.4,
+    "dist_gol":3.36,
+    "angulo_gol":-53.47,
+    "sob_pressao":0,
+    "pe_direito":0,
+    "pe_esquerdo":0,
+    "def_mais_proximo":1.08,
+    "def_no_cone":0,
+    "gk_dist_gol":1.92,
+    "aliados_na_frente":0,
+    "angulo_abertura_gol":1.8570846151,
+    "eh_cabeca_outro":1,
+    "dist_x_cone":0.0,
+    "xg_statsbomb":71.1,
+    "resultado":"Goal",
+    "sucesso":1,
+    "freeze_frame":[
+      {
+        "x":118.3,
+        "y":40.9,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Lawrence Ati-Zigi"
+      },
+      {
+        "x":107.7,
+        "y":57.9,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Abdul Rahman Baba"
+      },
+      {
+        "x":114.7,
+        "y":50.6,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Mohamed Salisu"
+      },
+      {
+        "x":108.7,
+        "y":35.9,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Salis Abdul Samed"
+      },
+      {
+        "x":117.1,
+        "y":42.1,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Thomas Teye Partey"
+      },
+      {
+        "x":110.6,
+        "y":31.1,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Alidu Seidu"
+      },
+      {
+        "x":113.8,
+        "y":35.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Daniel Amartey"
+      },
+      {
+        "x":112.9,
+        "y":33.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Luis Alberto Suárez Díaz"
+      },
+      {
+        "x":101.1,
+        "y":43.1,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Federico Santiago Valverde Dipetta"
+      },
+      {
+        "x":99.0,
+        "y":31.3,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Rodrigo Bentancur Colmán"
+      },
+      {
+        "x":115.5,
+        "y":42.1,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Facundo Pellistri Rebollo"
+      }
+    ],
+    "prob_gol_ia":66.0,
+    "diff_xg":-5.1,
+    "melhor_aliado_nome":null,
+    "prob_gol_se_passe":null,
+    "prob_passe_ok":null,
+    "dist_passe":null,
+    "delta_passe_chute":null,
+    "recomendacao_ia":"CHUTE"
+  },
+  {
+    "competicao":"Copa 2022",
+    "match_id":3869552,
+    "jogo":"France vs Morocco",
+    "minuto":78,
+    "time":"France",
+    "jogador":"Randal Kolo Muani",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":115.6,
+    "y":43.8,
+    "end_x":120.0,
+    "end_y":42.5,
+    "dist_gol":5.81,
+    "angulo_gol":-40.82,
+    "sob_pressao":0,
+    "pe_direito":1,
+    "pe_esquerdo":0,
+    "def_mais_proximo":0.91,
+    "def_no_cone":0,
+    "gk_dist_gol":4.34,
+    "aliados_na_frente":0,
+    "angulo_abertura_gol":1.1026136015,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":0.0,
+    "xg_statsbomb":85.2,
+    "resultado":"Goal",
+    "sucesso":1,
+    "freeze_frame":[
+      {
+        "x":115.7,
+        "y":39.4,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Yassine Bounou"
+      },
+      {
+        "x":108.0,
+        "y":29.2,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Marcus Thuram"
+      },
+      {
+        "x":109.4,
+        "y":31.2,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Kylian Mbappé Lottin"
+      },
+      {
+        "x":105.3,
+        "y":33.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Azzedine Ounahi"
+      },
+      {
+        "x":102.8,
+        "y":27.8,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Sofyan Amrabat"
+      },
+      {
+        "x":114.7,
+        "y":43.7,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Yahia Attiyat allah"
+      },
+      {
+        "x":111.1,
+        "y":34.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Achraf Dari"
+      },
+      {
+        "x":109.7,
+        "y":30.4,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Abdessamad Ezzalzouli"
+      },
+      {
+        "x":114.1,
+        "y":35.9,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Jawad El Yamiq"
+      },
+      {
+        "x":110.3,
+        "y":29.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Achraf Hakimi Mouh"
+      },
+      {
+        "x":96.2,
+        "y":32.3,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Aurélien Djani Tchouaméni"
+      }
+    ],
+    "prob_gol_ia":65.7,
+    "diff_xg":-19.5,
+    "melhor_aliado_nome":null,
+    "prob_gol_se_passe":null,
+    "prob_passe_ok":null,
+    "dist_passe":null,
+    "delta_passe_chute":null,
+    "recomendacao_ia":"CHUTE"
+  },
+  {
+    "competicao":"Copa 2022",
+    "match_id":3857257,
+    "jogo":"Australia vs Denmark",
+    "minuto":94,
+    "time":"Denmark",
+    "jogador":"Andreas Evald Cornelius",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":116.6,
+    "y":51.6,
+    "end_x":120.0,
+    "end_y":41.0,
+    "dist_gol":12.09,
+    "angulo_gol":-73.66,
+    "sob_pressao":0,
+    "pe_direito":0,
+    "pe_esquerdo":0,
+    "def_mais_proximo":5.33,
+    "def_no_cone":1,
+    "gk_dist_gol":3.31,
+    "aliados_na_frente":1,
+    "angulo_abertura_gol":0.2060704676,
+    "eh_cabeca_outro":1,
+    "dist_x_cone":12.09,
+    "xg_statsbomb":1.7,
+    "resultado":"Off T",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":118.6,
+        "y":43.0,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Mathew Ryan"
+      },
+      {
+        "x":118.5,
+        "y":39.3,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Ajdin Hrustic"
+      },
+      {
+        "x":117.2,
+        "y":39.5,
+        "aliado":true,
+        "goleiro":true,
+        "nome":"Kasper Schmeichel"
+      },
+      {
+        "x":117.4,
+        "y":44.4,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Keanu Baccus"
+      },
+      {
+        "x":115.0,
+        "y":41.5,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Joachim Andersen"
+      },
+      {
+        "x":114.2,
+        "y":39.9,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Kasper Dolberg"
+      },
+      {
+        "x":114.6,
+        "y":36.1,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Andreas Christensen"
+      },
+      {
+        "x":114.0,
+        "y":45.7,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Aziz Eraltay Behich"
+      },
+      {
+        "x":113.3,
+        "y":48.8,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Alexander Hartmann Bah"
+      },
+      {
+        "x":113.2,
+        "y":47.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Kye Rowles"
+      },
+      {
+        "x":117.9,
+        "y":41.1,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Aaron Mooy"
+      },
+      {
+        "x":119.0,
+        "y":37.6,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Bailey Wright"
+      },
+      {
+        "x":115.2,
+        "y":43.6,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Harry Souttar"
+      },
+      {
+        "x":115.2,
+        "y":40.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Jackson Irvine"
+      },
+      {
+        "x":115.9,
+        "y":36.3,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Miloš Degenek"
+      },
+      {
+        "x":105.2,
+        "y":37.2,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Jamie MacLaren"
+      },
+      {
+        "x":106.5,
+        "y":36.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Jesper Lindstrøm"
+      },
+      {
+        "x":115.9,
+        "y":2.2,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Christian Dannemann Eriksen"
+      },
+      {
+        "x":97.2,
+        "y":47.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Mikkel Damsgaard"
+      },
+      {
+        "x":101.6,
+        "y":52.4,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Pierre-Emile Højbjerg"
+      }
+    ],
+    "prob_gol_ia":6.1,
+    "diff_xg":4.4,
+    "melhor_aliado_nome":"Pierre-Emile Højbjerg",
+    "prob_gol_se_passe":21.3,
+    "prob_passe_ok":78.5,
+    "dist_passe":15.0,
+    "delta_passe_chute":15.2,
+    "recomendacao_ia":"PASSE"
+  },
+  {
+    "competicao":"Copa 2022",
+    "match_id":3857292,
+    "jogo":"Costa Rica vs Germany",
+    "minuto":60,
+    "time":"Germany",
+    "jogador":"Jamal Musiala",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":117.3,
+    "y":31.5,
+    "end_x":120.0,
+    "end_y":41.8,
+    "dist_gol":8.92,
+    "angulo_gol":72.38,
+    "sob_pressao":0,
+    "pe_direito":1,
+    "pe_esquerdo":0,
+    "def_mais_proximo":3.28,
+    "def_no_cone":0,
+    "gk_dist_gol":5.16,
+    "aliados_na_frente":1,
+    "angulo_abertura_gol":0.3276877196,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":0.0,
+    "xg_statsbomb":10.7,
+    "resultado":"Off T",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":102.7,
+        "y":25.3,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Leroy Sané"
+      },
+      {
+        "x":95.1,
+        "y":51.1,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Lukas Klostermann"
+      },
+      {
+        "x":96.3,
+        "y":48.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Johan Alberto Venegas Ulloa"
+      },
+      {
+        "x":117.3,
+        "y":35.6,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Keylor Navas Gamboa"
+      },
+      {
+        "x":114.6,
+        "y":44.3,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Juan Pablo Vargas Campos"
+      },
+      {
+        "x":117.2,
+        "y":38.1,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Óscar Esau Duarte Gaitán"
+      },
+      {
+        "x":115.6,
+        "y":28.7,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Kendall Jamaal Waston Manley"
+      },
+      {
+        "x":110.6,
+        "y":36.3,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Yeltsin Ignacio Tejeda Valverde"
+      },
+      {
+        "x":112.6,
+        "y":31.8,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Bryan Oviedo"
+      },
+      {
+        "x":118.1,
+        "y":42.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Niclas Füllkrug"
+      },
+      {
+        "x":110.0,
+        "y":41.4,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Thomas Müller"
+      }
+    ],
+    "prob_gol_ia":12.2,
+    "diff_xg":1.5,
+    "melhor_aliado_nome":"Thomas Müller",
+    "prob_gol_se_passe":27.1,
+    "prob_passe_ok":70.7,
+    "dist_passe":12.3,
+    "delta_passe_chute":14.9,
+    "recomendacao_ia":"PASSE"
+  },
+  {
+    "competicao":"Copa 2022",
+    "match_id":3857279,
+    "jogo":"France vs Australia",
+    "minuto":49,
+    "time":"France",
+    "jogador":"Aurélien Djani Tchouaméni",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":96.3,
+    "y":40.8,
+    "end_x":109.8,
+    "end_y":40.4,
+    "dist_gol":23.71,
+    "angulo_gol":-1.93,
+    "sob_pressao":0,
+    "pe_direito":1,
+    "pe_esquerdo":0,
+    "def_mais_proximo":4.41,
+    "def_no_cone":4,
+    "gk_dist_gol":2.4,
+    "aliados_na_frente":4,
+    "angulo_abertura_gol":0.3340380924,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":94.84,
+    "xg_statsbomb":3.6,
+    "resultado":"Blocked",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":118.3,
+        "y":33.1,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Harry Souttar"
+      },
+      {
+        "x":106.6,
+        "y":38.2,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Jackson Irvine"
+      },
+      {
+        "x":115.2,
+        "y":44.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Aziz Eraltay Behich"
+      },
+      {
+        "x":112.4,
+        "y":35.7,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Nathaniel Atkinson"
+      },
+      {
+        "x":110.1,
+        "y":40.1,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Kye Rowles"
+      },
+      {
+        "x":108.4,
+        "y":39.2,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Aaron Mooy"
+      },
+      {
+        "x":95.3,
+        "y":45.1,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Craig Goodwin"
+      },
+      {
+        "x":103.4,
+        "y":40.4,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Riley McGree"
+      },
+      {
+        "x":117.6,
+        "y":40.1,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Mathew Ryan"
+      },
+      {
+        "x":98.9,
+        "y":17.2,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Mathew Leckie"
+      },
+      {
+        "x":112.0,
+        "y":36.9,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Kylian Mbappé Lottin"
+      },
+      {
+        "x":113.4,
+        "y":30.7,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Antoine Griezmann"
+      },
+      {
+        "x":108.2,
+        "y":41.2,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Olivier Giroud"
+      },
+      {
+        "x":105.2,
+        "y":55.9,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Ousmane Dembélé"
+      },
+      {
+        "x":89.2,
+        "y":30.7,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Adrien Rabiot"
+      }
+    ],
+    "prob_gol_ia":2.8,
+    "diff_xg":-0.8,
+    "melhor_aliado_nome":"Antoine Griezmann",
+    "prob_gol_se_passe":14.8,
+    "prob_passe_ok":66.2,
+    "dist_passe":19.9,
+    "delta_passe_chute":12.0,
+    "recomendacao_ia":"PASSE"
+  },
+  {
+    "competicao":"Copa 2022",
+    "match_id":3857296,
+    "jogo":"Croatia vs Belgium",
+    "minuto":86,
+    "time":"Belgium",
+    "jogador":"Thomas Meunier",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":110.5,
+    "y":53.1,
+    "end_x":115.3,
+    "end_y":43.4,
+    "dist_gol":16.18,
+    "angulo_gol":-54.05,
+    "sob_pressao":0,
+    "pe_direito":1,
+    "pe_esquerdo":0,
+    "def_mais_proximo":5.28,
+    "def_no_cone":3,
+    "gk_dist_gol":3.61,
+    "aliados_na_frente":4,
+    "angulo_abertura_gol":0.299801721,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":48.54,
+    "xg_statsbomb":4.3,
+    "resultado":"Blocked",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":87.9,
+        "y":60.4,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Youri Tielemans"
+      },
+      {
+        "x":120.0,
+        "y":47.3,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Jeremy Doku"
+      },
+      {
+        "x":114.9,
+        "y":43.1,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Romelu Lukaku Menama"
+      },
+      {
+        "x":114.8,
+        "y":37.2,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Thorgan Hazard"
+      },
+      {
+        "x":111.1,
+        "y":33.7,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Axel Witsel"
+      },
+      {
+        "x":116.8,
+        "y":45.1,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Borna Sosa"
+      },
+      {
+        "x":113.7,
+        "y":48.9,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Ivan Perišić"
+      },
+      {
+        "x":113.1,
+        "y":45.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Joško Gvardiol"
+      },
+      {
+        "x":113.1,
+        "y":38.8,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Dejan Lovren"
+      },
+      {
+        "x":99.9,
+        "y":46.1,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Mateo Kovačić"
+      },
+      {
+        "x":107.1,
+        "y":30.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Josip Juranović"
+      },
+      {
+        "x":102.4,
+        "y":34.4,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Marcelo Brozović"
+      },
+      {
+        "x":101.6,
+        "y":36.4,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Luka Modrić"
+      },
+      {
+        "x":119.1,
+        "y":43.5,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Dominik Livaković"
+      }
+    ],
+    "prob_gol_ia":5.8,
+    "diff_xg":1.5,
+    "melhor_aliado_nome":"Axel Witsel",
+    "prob_gol_se_passe":15.9,
+    "prob_passe_ok":59.4,
+    "dist_passe":19.4,
+    "delta_passe_chute":10.1,
+    "recomendacao_ia":"PASSE"
+  },
+  {
+    "competicao":"Copa 2022",
+    "match_id":3869486,
+    "jogo":"Morocco vs Portugal",
+    "minuto":34,
+    "time":"Morocco",
+    "jogador":"Selim Amallah",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":108.7,
+    "y":31.3,
+    "end_x":120.0,
+    "end_y":37.0,
+    "dist_gol":14.26,
+    "angulo_gol":37.59,
+    "sob_pressao":0,
+    "pe_direito":0,
+    "pe_esquerdo":1,
+    "def_mais_proximo":2.2,
+    "def_no_cone":2,
+    "gk_dist_gol":3.92,
+    "aliados_na_frente":3,
+    "angulo_abertura_gol":0.4495028821,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":28.52,
+    "xg_statsbomb":6.1,
+    "resultado":"Off T",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":101.6,
+        "y":32.2,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Bernardo Mota Veiga de Carvalho e Silva"
+      },
+      {
+        "x":105.3,
+        "y":24.2,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Bruno Miguel Borges Fernandes"
+      },
+      {
+        "x":98.9,
+        "y":30.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Otávio Edmilson da Silva Monteiro"
+      },
+      {
+        "x":87.7,
+        "y":53.6,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"João Félix Sequeira"
+      },
+      {
+        "x":114.7,
+        "y":24.2,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"José Diogo Dalot Teixeira"
+      },
+      {
+        "x":115.8,
+        "y":29.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Kléper Laveran Lima Ferreira"
+      },
+      {
+        "x":110.4,
+        "y":32.7,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Rúben Diogo Da Silva Neves"
+      },
+      {
+        "x":110.1,
+        "y":37.3,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Rúben Santos Gato Alves Dias"
+      },
+      {
+        "x":112.9,
+        "y":42.8,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Raphaël Adelino José Guerreiro"
+      },
+      {
+        "x":118.7,
+        "y":36.3,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Diogo Meireles Costa"
+      },
+      {
+        "x":102.4,
+        "y":18.6,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Sofiane Boufal"
+      },
+      {
+        "x":116.1,
+        "y":16.7,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Yahia Attiyat allah"
+      },
+      {
+        "x":101.7,
+        "y":39.1,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Achraf Hakimi Mouh"
+      },
+      {
+        "x":104.2,
+        "y":41.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Azzedine Ounahi"
+      },
+      {
+        "x":109.1,
+        "y":43.5,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Youssef En-Nesyri"
+      },
+      {
+        "x":110.3,
+        "y":52.4,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Hakim Ziyech"
+      }
+    ],
+    "prob_gol_ia":7.7,
+    "diff_xg":1.6,
+    "melhor_aliado_nome":"Azzedine Ounahi",
+    "prob_gol_se_passe":16.7,
+    "prob_passe_ok":69.5,
+    "dist_passe":10.7,
+    "delta_passe_chute":9.0,
+    "recomendacao_ia":"PASSE"
+  },
+  {
+    "competicao":"Copa 2022",
+    "match_id":3857255,
+    "jogo":"Japan vs Spain",
+    "minuto":47,
+    "time":"Japan",
+    "jogador":"Ritsu Doan",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":100.5,
+    "y":55.8,
+    "end_x":120.0,
+    "end_y":42.2,
+    "dist_gol":25.1,
+    "angulo_gol":-39.02,
+    "sob_pressao":0,
+    "pe_direito":0,
+    "pe_esquerdo":1,
+    "def_mais_proximo":3.59,
+    "def_no_cone":1,
+    "gk_dist_gol":2.9,
+    "aliados_na_frente":2,
+    "angulo_abertura_gol":0.2488498932,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":25.1,
+    "xg_statsbomb":2.8,
+    "resultado":"Goal",
+    "sucesso":1,
+    "freeze_frame":[
+      {
+        "x":107.5,
+        "y":54.3,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Daizen Maeda"
+      },
+      {
+        "x":118.0,
+        "y":42.1,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Unai Simón Mendibil"
+      },
+      {
+        "x":101.3,
+        "y":59.3,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Alejandro Balde Martínez"
+      },
+      {
+        "x":92.5,
+        "y":28.6,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Pablo Martín Páez Gavira"
+      },
+      {
+        "x":104.0,
+        "y":58.2,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Pedro González López"
+      },
+      {
+        "x":105.5,
+        "y":49.8,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Sergio Busquets i Burgos"
+      },
+      {
+        "x":106.6,
+        "y":52.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Pau Francisco Torres"
+      },
+      {
+        "x":108.6,
+        "y":39.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Rodrigo Hernández Cascante"
+      },
+      {
+        "x":104.5,
+        "y":29.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Daniel Carvajal Ramos"
+      },
+      {
+        "x":97.1,
+        "y":68.2,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Junya Ito"
+      },
+      {
+        "x":99.4,
+        "y":58.7,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Hidemasa Morita"
+      },
+      {
+        "x":93.9,
+        "y":33.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Ao Tanaka"
+      },
+      {
+        "x":95.5,
+        "y":31.2,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Kaoru Mitoma"
+      },
+      {
+        "x":104.5,
+        "y":35.4,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Daichi Kamada"
+      }
+    ],
+    "prob_gol_ia":2.7,
+    "diff_xg":-0.1,
+    "melhor_aliado_nome":"Daichi Kamada",
+    "prob_gol_se_passe":11.4,
+    "prob_passe_ok":68.7,
+    "dist_passe":20.8,
+    "delta_passe_chute":8.7,
+    "recomendacao_ia":"PASSE"
+  },
+  {
+    "competicao":"Copa 2022",
+    "match_id":3857297,
+    "jogo":"Poland vs Saudi Arabia",
+    "minuto":45,
+    "time":"Saudi Arabia",
+    "jogador":"Mohammed Al Burayk",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":112.7,
+    "y":32.9,
+    "end_x":117.5,
+    "end_y":36.9,
+    "dist_gol":10.18,
+    "angulo_gol":44.2,
+    "sob_pressao":0,
+    "pe_direito":1,
+    "pe_esquerdo":0,
+    "def_mais_proximo":4.79,
+    "def_no_cone":1,
+    "gk_dist_gol":3.44,
+    "aliados_na_frente":0,
+    "angulo_abertura_gol":0.5874761493,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":10.18,
+    "xg_statsbomb":35.7,
+    "resultado":"Saved",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":111.9,
+        "y":44.8,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Jakub Piotr Kiwior"
+      },
+      {
+        "x":103.8,
+        "y":35.4,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Kamil Glik"
+      },
+      {
+        "x":105.1,
+        "y":34.4,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Krystian Bielik"
+      },
+      {
+        "x":103.6,
+        "y":31.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Matty Cash"
+      },
+      {
+        "x":108.0,
+        "y":32.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Przemysław Frankowski"
+      },
+      {
+        "x":118.0,
+        "y":37.2,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Wojciech Szczęsny"
+      },
+      {
+        "x":108.7,
+        "y":35.2,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Sami Khalil Al Naji"
+      },
+      {
+        "x":111.4,
+        "y":36.8,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Salem Mohammed Al Dawsari"
+      }
+    ],
+    "prob_gol_ia":24.2,
+    "diff_xg":-11.5,
+    "melhor_aliado_nome":"Salem Mohammed Al Dawsari",
+    "prob_gol_se_passe":32.6,
+    "prob_passe_ok":93.0,
+    "dist_passe":4.1,
+    "delta_passe_chute":8.4,
+    "recomendacao_ia":"PASSE"
+  },
+  {
+    "competicao":"Copa 2022",
+    "match_id":3869117,
+    "jogo":"Netherlands vs United States",
+    "minuto":93,
+    "time":"United States",
+    "jogador":"Yunus Dimoara Musah",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":103.9,
+    "y":44.2,
+    "end_x":106.6,
+    "end_y":44.4,
+    "dist_gol":16.64,
+    "angulo_gol":-14.62,
+    "sob_pressao":0,
+    "pe_direito":1,
+    "pe_esquerdo":0,
+    "def_mais_proximo":2.93,
+    "def_no_cone":3,
+    "gk_dist_gol":2.51,
+    "aliados_na_frente":6,
+    "angulo_abertura_gol":0.4586514938,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":49.92,
+    "xg_statsbomb":5.4,
+    "resultado":"Blocked",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":110.8,
+        "y":49.4,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Jurriën David Norman Timber"
+      },
+      {
+        "x":115.8,
+        "y":52.9,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Matthijs de Ligt"
+      },
+      {
+        "x":108.7,
+        "y":44.4,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Wout Weghorst"
+      },
+      {
+        "x":107.6,
+        "y":59.8,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Daley Blind"
+      },
+      {
+        "x":110.7,
+        "y":52.7,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Frenkie de Jong"
+      },
+      {
+        "x":114.1,
+        "y":39.6,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Denzel Dumfries"
+      },
+      {
+        "x":106.8,
+        "y":43.8,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Virgil van Dijk"
+      },
+      {
+        "x":95.3,
+        "y":55.7,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Xavi Simons"
+      },
+      {
+        "x":117.7,
+        "y":41.0,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Andries Noppert"
+      },
+      {
+        "x":113.1,
+        "y":62.9,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Brenden Aaronson"
+      },
+      {
+        "x":111.2,
+        "y":55.4,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Giovanni Reyna"
+      },
+      {
+        "x":111.0,
+        "y":50.9,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Jordan Morris"
+      },
+      {
+        "x":110.8,
+        "y":47.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"DeAndre Yedlin"
+      },
+      {
+        "x":109.8,
+        "y":42.7,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Christian Pulisic"
+      },
+      {
+        "x":107.3,
+        "y":33.4,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Haji Wright"
+      },
+      {
+        "x":94.4,
+        "y":59.4,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Tyler Adams"
+      }
+    ],
+    "prob_gol_ia":5.1,
+    "diff_xg":-0.3,
+    "melhor_aliado_nome":"Haji Wright",
+    "prob_gol_se_passe":12.4,
+    "prob_passe_ok":73.9,
+    "dist_passe":11.3,
+    "delta_passe_chute":7.3,
+    "recomendacao_ia":"PASSE"
+  },
+  {
+    "competicao":"Euro 2024",
+    "match_id":3938638,
+    "jogo":"Romania vs Ukraine",
+    "minuto":56,
+    "time":"Romania",
+    "jogador":"Denis Mihai Drăguş",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":116.3,
+    "y":41.2,
+    "end_x":120.0,
+    "end_y":40.5,
+    "dist_gol":3.89,
+    "angulo_gol":-17.97,
+    "sob_pressao":0,
+    "pe_direito":0,
+    "pe_esquerdo":1,
+    "def_mais_proximo":1.46,
+    "def_no_cone":0,
+    "gk_dist_gol":4.3,
+    "aliados_na_frente":0,
+    "angulo_abertura_gol":1.6001797593,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":0.0,
+    "xg_statsbomb":88.3,
+    "resultado":"Goal",
+    "sucesso":1,
+    "freeze_frame":[
+      {
+        "x":114.9,
+        "y":40.8,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Mykola Matvienko"
+      },
+      {
+        "x":113.9,
+        "y":43.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Oleksandr Zinchenko"
+      },
+      {
+        "x":114.4,
+        "y":37.7,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Illia Zabarnyi"
+      },
+      {
+        "x":90.7,
+        "y":53.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Andrei Florin Ratiu"
+      },
+      {
+        "x":116.1,
+        "y":50.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Artem Dovbyk"
+      },
+      {
+        "x":114.2,
+        "y":48.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Yukhym Konoplya"
+      },
+      {
+        "x":109.8,
+        "y":52.6,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Mykhailo Mudryk"
+      },
+      {
+        "x":105.1,
+        "y":57.2,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Mykola Shaparenko"
+      },
+      {
+        "x":110.1,
+        "y":48.7,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Viktor Tsygankov"
+      },
+      {
+        "x":104.0,
+        "y":48.1,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Georgiy Sudakov"
+      },
+      {
+        "x":109.2,
+        "y":39.9,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Taras Stepanenko"
+      },
+      {
+        "x":119.1,
+        "y":44.2,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Andriy Lunin"
+      },
+      {
+        "x":109.9,
+        "y":65.9,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Nicolae Claudiu Stanciu"
+      },
+      {
+        "x":113.5,
+        "y":42.5,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Radu Drăgușin"
+      },
+      {
+        "x":114.4,
+        "y":33.3,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Andrei Burcă Andonie"
+      },
+      {
+        "x":113.5,
+        "y":45.5,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Răzvan Gabriel Marin"
+      },
+      {
+        "x":110.5,
+        "y":46.2,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Florinel Teodor Coman"
+      },
+      {
+        "x":114.8,
+        "y":49.6,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Dennis Man"
+      }
+    ],
+    "prob_gol_ia":83.5,
+    "diff_xg":-4.8,
+    "melhor_aliado_nome":null,
+    "prob_gol_se_passe":null,
+    "prob_passe_ok":null,
+    "dist_passe":null,
+    "delta_passe_chute":null,
+    "recomendacao_ia":"CHUTE"
+  },
+  {
+    "competicao":"Euro 2024",
+    "match_id":3942227,
+    "jogo":"England vs Switzerland",
+    "minuto":74,
+    "time":"Switzerland",
+    "jogador":"Breel-Donald Embolo",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":116.9,
+    "y":38.5,
+    "end_x":120.0,
+    "end_y":37.3,
+    "dist_gol":3.44,
+    "angulo_gol":25.82,
+    "sob_pressao":0,
+    "pe_direito":1,
+    "pe_esquerdo":0,
+    "def_mais_proximo":0.51,
+    "def_no_cone":0,
+    "gk_dist_gol":3.12,
+    "aliados_na_frente":0,
+    "angulo_abertura_gol":1.7362065447,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":0.0,
+    "xg_statsbomb":67.4,
+    "resultado":"Goal",
+    "sucesso":1,
+    "freeze_frame":[
+      {
+        "x":94.0,
+        "y":58.6,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Fabian Lukas Schär"
+      },
+      {
+        "x":105.5,
+        "y":38.7,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Steven Zuber"
+      },
+      {
+        "x":110.8,
+        "y":47.6,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Michel Aebischer"
+      },
+      {
+        "x":113.4,
+        "y":59.5,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Dan Ndoye"
+      },
+      {
+        "x":105.7,
+        "y":66.1,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Silvan Widmer"
+      },
+      {
+        "x":114.1,
+        "y":55.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Ezri Konsa Ngoyo"
+      },
+      {
+        "x":114.7,
+        "y":44.7,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"John Stones"
+      },
+      {
+        "x":116.4,
+        "y":38.6,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Kyle Walker"
+      },
+      {
+        "x":104.0,
+        "y":53.3,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Jude Bellingham"
+      },
+      {
+        "x":102.0,
+        "y":55.9,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Kieran Trippier"
+      },
+      {
+        "x":106.6,
+        "y":48.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Declan Rice"
+      },
+      {
+        "x":109.5,
+        "y":43.9,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Kobbie Mainoo"
+      },
+      {
+        "x":109.4,
+        "y":35.8,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Bukayo Saka"
+      },
+      {
+        "x":99.4,
+        "y":37.4,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Phil Foden"
+      },
+      {
+        "x":88.4,
+        "y":55.7,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Harry Kane"
+      },
+      {
+        "x":118.0,
+        "y":42.4,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Jordan Pickford"
+      },
+      {
+        "x":99.2,
+        "y":50.8,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Remo Freuler"
+      }
+    ],
+    "prob_gol_ia":71.8,
+    "diff_xg":4.4,
+    "melhor_aliado_nome":null,
+    "prob_gol_se_passe":null,
+    "prob_passe_ok":null,
+    "dist_passe":null,
+    "delta_passe_chute":null,
+    "recomendacao_ia":"CHUTE"
+  },
+  {
+    "competicao":"Euro 2024",
+    "match_id":3938644,
+    "jogo":"Georgia vs Portugal",
+    "minuto":92,
+    "time":"Portugal",
+    "jogador":"Diogo José Teixeira da Silva",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":113.5,
+    "y":37.5,
+    "end_x":120.0,
+    "end_y":45.3,
+    "dist_gol":6.96,
+    "angulo_gol":21.04,
+    "sob_pressao":0,
+    "pe_direito":0,
+    "pe_esquerdo":1,
+    "def_mais_proximo":3.95,
+    "def_no_cone":0,
+    "gk_dist_gol":4.6,
+    "aliados_na_frente":1,
+    "angulo_abertura_gol":1.0121970115,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":0.0,
+    "xg_statsbomb":70.4,
+    "resultado":"Off T",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":106.7,
+        "y":25.7,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Francisco Fernandes Conceição"
+      },
+      {
+        "x":90.3,
+        "y":53.5,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"José Diogo Dalot Teixeira"
+      },
+      {
+        "x":108.1,
+        "y":26.6,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Otar Kakabadze"
+      },
+      {
+        "x":110.2,
+        "y":28.2,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Solomon Kverkvelia"
+      },
+      {
+        "x":105.5,
+        "y":34.7,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Otar Kiteishvili"
+      },
+      {
+        "x":101.1,
+        "y":33.8,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Anzor Mekvabishvili"
+      },
+      {
+        "x":104.6,
+        "y":57.6,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Nélson Cabral Semedo"
+      },
+      {
+        "x":101.6,
+        "y":40.7,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Rúben Diogo Da Silva Neves"
+      },
+      {
+        "x":107.9,
+        "y":41.6,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Giorgi Kochorashvili"
+      },
+      {
+        "x":114.4,
+        "y":43.6,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Gonçalo Matias Ramos"
+      },
+      {
+        "x":113.4,
+        "y":45.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Heorhii Tsitaishvili"
+      },
+      {
+        "x":112.9,
+        "y":41.4,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Lasha Dvali"
+      },
+      {
+        "x":116.8,
+        "y":36.7,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Giorgi Mamardashvili"
+      },
+      {
+        "x":114.2,
+        "y":33.6,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Guram Kashia"
+      }
+    ],
+    "prob_gol_ia":71.7,
+    "diff_xg":1.3,
+    "melhor_aliado_nome":"Rúben Diogo Da Silva Neves",
+    "prob_gol_se_passe":7.9,
+    "prob_passe_ok":71.4,
+    "dist_passe":12.3,
+    "delta_passe_chute":-63.8,
+    "recomendacao_ia":"CHUTE"
+  },
+  {
+    "competicao":"Euro 2024",
+    "match_id":3930170,
+    "jogo":"Slovenia vs Serbia",
+    "minuto":37,
+    "time":"Slovenia",
+    "jogador":"Andraž Šporar",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":110.6,
+    "y":38.9,
+    "end_x":110.7,
+    "end_y":36.9,
+    "dist_gol":9.46,
+    "angulo_gol":6.67,
+    "sob_pressao":0,
+    "pe_direito":0,
+    "pe_esquerdo":1,
+    "def_mais_proximo":1.7,
+    "def_no_cone":0,
+    "gk_dist_gol":7.0,
+    "aliados_na_frente":0,
+    "angulo_abertura_gol":0.7963542351,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":0.0,
+    "xg_statsbomb":45.9,
+    "resultado":"Wayward",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":108.7,
+        "y":51.3,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Timi Elšnik"
+      },
+      {
+        "x":106.6,
+        "y":41.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Adam Gnezda Čerin"
+      },
+      {
+        "x":110.5,
+        "y":35.6,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Benjamin Šeško"
+      },
+      {
+        "x":98.6,
+        "y":8.8,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Erik Janža"
+      },
+      {
+        "x":112.0,
+        "y":50.2,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Filip Mladenović"
+      },
+      {
+        "x":107.6,
+        "y":44.2,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Ivan Ilić"
+      },
+      {
+        "x":101.7,
+        "y":49.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Strahinja Pavlović"
+      },
+      {
+        "x":115.1,
+        "y":45.0,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Predrag Rajković"
+      },
+      {
+        "x":113.9,
+        "y":43.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Nikola Milenković"
+      },
+      {
+        "x":87.2,
+        "y":27.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Dušan Vlahović"
+      },
+      {
+        "x":102.2,
+        "y":45.2,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Saša Lukić"
+      },
+      {
+        "x":112.1,
+        "y":38.1,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Milos Veljkovic"
+      },
+      {
+        "x":109.6,
+        "y":33.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Andrija Živković"
+      }
+    ],
+    "prob_gol_ia":66.4,
+    "diff_xg":20.5,
+    "melhor_aliado_nome":null,
+    "prob_gol_se_passe":null,
+    "prob_passe_ok":null,
+    "dist_passe":null,
+    "delta_passe_chute":null,
+    "recomendacao_ia":"CHUTE"
+  },
+  {
+    "competicao":"Euro 2024",
+    "match_id":3930165,
+    "jogo":"Austria vs France",
+    "minuto":65,
+    "time":"France",
+    "jogador":"Antoine Griezmann",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":114.1,
+    "y":41.1,
+    "end_x":115.8,
+    "end_y":52.7,
+    "dist_gol":6.0,
+    "angulo_gol":-10.56,
+    "sob_pressao":0,
+    "pe_direito":1,
+    "pe_esquerdo":0,
+    "def_mais_proximo":1.3,
+    "def_no_cone":0,
+    "gk_dist_gol":4.66,
+    "aliados_na_frente":1,
+    "angulo_abertura_gol":1.1696437025,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":0.0,
+    "xg_statsbomb":69.7,
+    "resultado":"Wayward",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":117.6,
+        "y":36.0,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Patrick Pentz"
+      },
+      {
+        "x":100.3,
+        "y":25.9,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Konrad Laimer"
+      },
+      {
+        "x":107.8,
+        "y":34.4,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Nicolas Seiwald"
+      },
+      {
+        "x":113.6,
+        "y":42.3,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Philipp Mwene"
+      },
+      {
+        "x":112.2,
+        "y":33.2,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Gernot Trauner"
+      },
+      {
+        "x":116.3,
+        "y":32.2,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Kevin Danso"
+      },
+      {
+        "x":119.3,
+        "y":30.7,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Stefan Posch"
+      },
+      {
+        "x":103.2,
+        "y":53.7,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Ousmane Dembélé"
+      },
+      {
+        "x":100.1,
+        "y":30.3,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Adrien Rabiot"
+      },
+      {
+        "x":98.8,
+        "y":22.2,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Kylian Mbappé Lottin"
+      },
+      {
+        "x":112.4,
+        "y":31.5,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Marcus Thuram"
+      },
+      {
+        "x":119.4,
+        "y":28.5,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Theo Bernard François Hernández"
+      }
+    ],
+    "prob_gol_ia":66.2,
+    "diff_xg":-3.5,
+    "melhor_aliado_nome":null,
+    "prob_gol_se_passe":null,
+    "prob_passe_ok":null,
+    "dist_passe":null,
+    "delta_passe_chute":null,
+    "recomendacao_ia":"CHUTE"
+  },
+  {
+    "competicao":"Euro 2024",
+    "match_id":3941022,
+    "jogo":"Austria vs Turkey",
+    "minuto":65,
+    "time":"Austria",
+    "jogador":"Michael Gregoritsch",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":116.2,
+    "y":36.5,
+    "end_x":120.0,
+    "end_y":38.2,
+    "dist_gol":5.17,
+    "angulo_gol":42.65,
+    "sob_pressao":0,
+    "pe_direito":0,
+    "pe_esquerdo":1,
+    "def_mais_proximo":3.74,
+    "def_no_cone":1,
+    "gk_dist_gol":1.35,
+    "aliados_na_frente":1,
+    "angulo_abertura_gol":1.2326570151,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":5.17,
+    "xg_statsbomb":57.8,
+    "resultado":"Goal",
+    "sucesso":1,
+    "freeze_frame":[
+      {
+        "x":118.7,
+        "y":77.5,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Marcel Sabitzer"
+      },
+      {
+        "x":111.4,
+        "y":42.5,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Christoph Baumgartner"
+      },
+      {
+        "x":119.1,
+        "y":39.0,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Fehmi Mert Günok"
+      },
+      {
+        "x":117.8,
+        "y":42.3,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Salih Özcan"
+      },
+      {
+        "x":112.4,
+        "y":48.1,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Kaan Ayhan"
+      },
+      {
+        "x":112.8,
+        "y":44.7,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Kenan Yildiz"
+      },
+      {
+        "x":112.4,
+        "y":41.6,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Abdülkerim Bardakcı"
+      },
+      {
+        "x":110.5,
+        "y":42.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Ferdi Erenay Kadıoğlu"
+      },
+      {
+        "x":112.6,
+        "y":37.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Mert Müldür"
+      },
+      {
+        "x":110.3,
+        "y":39.2,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Orkun Kökçü"
+      },
+      {
+        "x":111.1,
+        "y":35.1,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Merih Demiral"
+      },
+      {
+        "x":104.4,
+        "y":45.7,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Arda Güler"
+      },
+      {
+        "x":109.2,
+        "y":35.9,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Barış Alper Yılmaz"
+      },
+      {
+        "x":115.7,
+        "y":39.6,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Marko Arnautović"
+      },
+      {
+        "x":113.1,
+        "y":40.8,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Kevin Danso"
+      },
+      {
+        "x":110.8,
+        "y":43.1,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Stefan Posch"
+      },
+      {
+        "x":111.8,
+        "y":40.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Maximilian Wöber"
+      },
+      {
+        "x":93.5,
+        "y":50.8,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Florian Grillitsch"
+      }
+    ],
+    "prob_gol_ia":63.7,
+    "diff_xg":5.9,
+    "melhor_aliado_nome":null,
+    "prob_gol_se_passe":null,
+    "prob_passe_ok":null,
+    "dist_passe":null,
+    "delta_passe_chute":null,
+    "recomendacao_ia":"CHUTE"
+  },
+  {
+    "competicao":"Euro 2024",
+    "match_id":3930166,
+    "jogo":"Portugal vs Czech Republic",
+    "minuto":31,
+    "time":"Portugal",
+    "jogador":"Cristiano Ronaldo dos Santos Aveiro",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":109.8,
+    "y":36.7,
+    "end_x":114.9,
+    "end_y":38.6,
+    "dist_gol":10.72,
+    "angulo_gol":17.93,
+    "sob_pressao":0,
+    "pe_direito":0,
+    "pe_esquerdo":1,
+    "def_mais_proximo":8.68,
+    "def_no_cone":1,
+    "gk_dist_gol":5.28,
+    "aliados_na_frente":0,
+    "angulo_abertura_gol":0.6896962853,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":10.72,
+    "xg_statsbomb":49.2,
+    "resultado":"Saved",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":100.4,
+        "y":13.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Bernardo Mota Veiga de Carvalho e Silva"
+      },
+      {
+        "x":94.4,
+        "y":45.3,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Pavel Šulc"
+      },
+      {
+        "x":94.3,
+        "y":41.9,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Tomáš Souček"
+      },
+      {
+        "x":87.7,
+        "y":22.7,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Jan Kuchta"
+      },
+      {
+        "x":103.5,
+        "y":60.3,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"David Doudera"
+      },
+      {
+        "x":101.9,
+        "y":42.6,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Ladislav Krejčí"
+      },
+      {
+        "x":100.7,
+        "y":35.7,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Robin Hranáč"
+      },
+      {
+        "x":96.6,
+        "y":20.8,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Lukáš Provod"
+      },
+      {
+        "x":101.5,
+        "y":26.6,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Vladimír Coufal"
+      },
+      {
+        "x":102.7,
+        "y":31.7,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Tomáš Holeš"
+      },
+      {
+        "x":115.0,
+        "y":38.3,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Jindřich Staněk"
+      },
+      {
+        "x":86.8,
+        "y":26.5,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Vitor Machado Ferreira"
+      },
+      {
+        "x":93.6,
+        "y":18.2,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"João Pedro Cavaco Cancelo"
+      },
+      {
+        "x":100.5,
+        "y":28.5,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Rafael Alexandre Conceição Leão"
+      }
+    ],
+    "prob_gol_ia":61.1,
+    "diff_xg":11.9,
+    "melhor_aliado_nome":"Bernardo Mota Veiga de Carvalho e Silva",
+    "prob_gol_se_passe":0.9,
+    "prob_passe_ok":64.8,
+    "dist_passe":25.5,
+    "delta_passe_chute":-60.2,
+    "recomendacao_ia":"CHUTE"
+  },
+  {
+    "competicao":"Euro 2024",
+    "match_id":3930160,
+    "jogo":"Spain vs Croatia",
+    "minuto":54,
+    "time":"Croatia",
+    "jogador":"Andrej Kramarić",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":118.4,
+    "y":40.0,
+    "end_x":119.1,
+    "end_y":39.8,
+    "dist_gol":1.6,
+    "angulo_gol":0.0,
+    "sob_pressao":0,
+    "pe_direito":0,
+    "pe_esquerdo":0,
+    "def_mais_proximo":2.36,
+    "def_no_cone":2,
+    "gk_dist_gol":0.51,
+    "aliados_na_frente":0,
+    "angulo_abertura_gol":2.3805798994,
+    "eh_cabeca_outro":1,
+    "dist_x_cone":3.2,
+    "xg_statsbomb":71.0,
+    "resultado":"Saved",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":114.2,
+        "y":45.2,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Josip Stanišić"
+      },
+      {
+        "x":117.2,
+        "y":38.1,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Lovro Majer"
+      },
+      {
+        "x":116.6,
+        "y":36.8,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Ante Budimir"
+      },
+      {
+        "x":118.0,
+        "y":33.4,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Mateo Kovačić"
+      },
+      {
+        "x":106.3,
+        "y":42.6,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Luka Modrić"
+      },
+      {
+        "x":118.5,
+        "y":33.4,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Daniel Carvajal Ramos"
+      },
+      {
+        "x":117.2,
+        "y":32.6,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Robin Aime Robert Le Normand"
+      },
+      {
+        "x":112.1,
+        "y":40.3,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Pedro González López"
+      },
+      {
+        "x":112.0,
+        "y":35.9,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Fabián Ruiz Peña"
+      },
+      {
+        "x":104.7,
+        "y":47.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Nicholas Williams Arthuer"
+      },
+      {
+        "x":117.4,
+        "y":36.8,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Rodrigo Hernández Cascante"
+      },
+      {
+        "x":117.4,
+        "y":45.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Marc Cucurella Saseta"
+      },
+      {
+        "x":119.8,
+        "y":38.1,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"José Ignacio Fernández Iglesias"
+      },
+      {
+        "x":119.5,
+        "y":39.9,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Unai Simón Mendibil"
+      }
+    ],
+    "prob_gol_ia":56.2,
+    "diff_xg":-14.8,
+    "melhor_aliado_nome":null,
+    "prob_gol_se_passe":null,
+    "prob_passe_ok":null,
+    "dist_passe":null,
+    "delta_passe_chute":null,
+    "recomendacao_ia":"CHUTE"
+  },
+  {
+    "competicao":"Euro 2024",
+    "match_id":3930172,
+    "jogo":"Spain vs Italy",
+    "minuto":96,
+    "time":"Italy",
+    "jogador":"Riccardo Calafiori",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":102.5,
+    "y":30.0,
+    "end_x":120.0,
+    "end_y":33.1,
+    "dist_gol":20.16,
+    "angulo_gol":29.74,
+    "sob_pressao":0,
+    "pe_direito":0,
+    "pe_esquerdo":1,
+    "def_mais_proximo":4.2,
+    "def_no_cone":4,
+    "gk_dist_gol":3.38,
+    "aliados_na_frente":7,
+    "angulo_abertura_gol":0.3444435874,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":80.64,
+    "xg_statsbomb":2.8,
+    "resultado":"Off T",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":114.4,
+        "y":44.4,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Mikel Oyarzabal Ugarte"
+      },
+      {
+        "x":115.8,
+        "y":41.4,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Alejandro Baena Rodríguez"
+      },
+      {
+        "x":112.8,
+        "y":36.9,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Mikel Merino Zazón"
+      },
+      {
+        "x":118.9,
+        "y":36.8,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Unai Simón Mendibil"
+      },
+      {
+        "x":109.9,
+        "y":41.3,
+        "aliado":true,
+        "goleiro":true,
+        "nome":"Gianluigi Donnarumma"
+      },
+      {
+        "x":112.7,
+        "y":35.3,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Robin Aime Robert Le Normand"
+      },
+      {
+        "x":110.0,
+        "y":36.8,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Aymeric Laporte"
+      },
+      {
+        "x":112.4,
+        "y":33.3,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Rodrigo Hernández Cascante"
+      },
+      {
+        "x":100.3,
+        "y":54.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Ferrán Torres García"
+      },
+      {
+        "x":112.0,
+        "y":27.8,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Marc Cucurella Saseta"
+      },
+      {
+        "x":106.3,
+        "y":31.8,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Daniel Carvajal Ramos"
+      },
+      {
+        "x":102.2,
+        "y":63.7,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Nicolò Barella"
+      },
+      {
+        "x":111.9,
+        "y":38.5,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Mateo Retegui"
+      },
+      {
+        "x":109.9,
+        "y":39.1,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Alessandro Bastoni"
+      },
+      {
+        "x":115.0,
+        "y":26.3,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Giovanni Di Lorenzo"
+      },
+      {
+        "x":110.9,
+        "y":33.4,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Mattia Zaccagni"
+      },
+      {
+        "x":103.4,
+        "y":42.8,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Giacomo Raspadori"
+      },
+      {
+        "x":104.8,
+        "y":39.7,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Bryan Cristante"
+      },
+      {
+        "x":96.4,
+        "y":31.8,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Federico Dimarco"
+      }
+    ],
+    "prob_gol_ia":2.0,
+    "diff_xg":-0.8,
+    "melhor_aliado_nome":"Bryan Cristante",
+    "prob_gol_se_passe":10.4,
+    "prob_passe_ok":79.9,
+    "dist_passe":10.0,
+    "delta_passe_chute":8.4,
+    "recomendacao_ia":"PASSE"
+  },
+  {
+    "competicao":"Euro 2024",
+    "match_id":3942349,
+    "jogo":"Portugal vs France",
+    "minuto":89,
+    "time":"Portugal",
+    "jogador":"Bernardo Mota Veiga de Carvalho e Silva",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":107.5,
+    "y":53.3,
+    "end_x":110.1,
+    "end_y":50.3,
+    "dist_gol":18.25,
+    "angulo_gol":-46.78,
+    "sob_pressao":0,
+    "pe_direito":0,
+    "pe_esquerdo":1,
+    "def_mais_proximo":4.12,
+    "def_no_cone":2,
+    "gk_dist_gol":4.32,
+    "aliados_na_frente":3,
+    "angulo_abertura_gol":0.3054502349,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":36.5,
+    "xg_statsbomb":5.1,
+    "resultado":"Blocked",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":113.6,
+        "y":58.8,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Aurélien Djani Tchouaméni"
+      },
+      {
+        "x":110.3,
+        "y":57.2,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Theo Bernard François Hernández"
+      },
+      {
+        "x":106.3,
+        "y":57.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"N'Golo Kanté"
+      },
+      {
+        "x":110.7,
+        "y":49.9,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"William Saliba"
+      },
+      {
+        "x":108.5,
+        "y":49.3,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Eduardo Camavinga"
+      },
+      {
+        "x":93.4,
+        "y":69.4,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Kylian Mbappé Lottin"
+      },
+      {
+        "x":113.9,
+        "y":36.4,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Jules Koundé"
+      },
+      {
+        "x":109.8,
+        "y":40.8,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Dayotchanculle Upamecano"
+      },
+      {
+        "x":88.3,
+        "y":53.2,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Marcus Thuram"
+      },
+      {
+        "x":94.8,
+        "y":30.3,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Ousmane Dembélé"
+      },
+      {
+        "x":117.1,
+        "y":43.2,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Mike Maignan"
+      },
+      {
+        "x":93.1,
+        "y":49.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"João Maria Lobo Alves Palhinha Gonçalves"
+      },
+      {
+        "x":109.2,
+        "y":39.5,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Cristiano Ronaldo dos Santos Aveiro"
+      },
+      {
+        "x":104.8,
+        "y":45.5,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Vitor Machado Ferreira"
+      },
+      {
+        "x":90.5,
+        "y":68.2,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Rúben Santos Gato Alves Dias"
+      },
+      {
+        "x":109.3,
+        "y":34.3,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Rafael Alexandre Conceição Leão"
+      },
+      {
+        "x":115.5,
+        "y":61.6,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Nélson Cabral Semedo"
+      },
+      {
+        "x":103.9,
+        "y":62.9,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Francisco Fernandes Conceição"
+      }
+    ],
+    "prob_gol_ia":5.9,
+    "diff_xg":0.8,
+    "melhor_aliado_nome":"Vitor Machado Ferreira",
+    "prob_gol_se_passe":12.1,
+    "prob_passe_ok":73.7,
+    "dist_passe":8.3,
+    "delta_passe_chute":6.2,
+    "recomendacao_ia":"PASSE"
+  },
+  {
+    "competicao":"Euro 2024",
+    "match_id":3941018,
+    "jogo":"Spain vs Georgia",
+    "minuto":59,
+    "time":"Spain",
+    "jogador":"Daniel Olmo Carvajal",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":95.6,
+    "y":45.7,
+    "end_x":99.9,
+    "end_y":45.1,
+    "dist_gol":25.06,
+    "angulo_gol":-13.15,
+    "sob_pressao":0,
+    "pe_direito":1,
+    "pe_esquerdo":0,
+    "def_mais_proximo":4.57,
+    "def_no_cone":3,
+    "gk_dist_gol":2.62,
+    "aliados_na_frente":7,
+    "angulo_abertura_gol":0.3088250155,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":75.18,
+    "xg_statsbomb":3.1,
+    "resultado":"Blocked",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":109.0,
+        "y":47.8,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Lasha Dvali"
+      },
+      {
+        "x":109.2,
+        "y":42.2,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Guram Kashia"
+      },
+      {
+        "x":109.0,
+        "y":38.4,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Luka Lochoshvili"
+      },
+      {
+        "x":109.2,
+        "y":35.7,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Giorgi Gvelesiani"
+      },
+      {
+        "x":107.9,
+        "y":46.1,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Otar Kakabadze"
+      },
+      {
+        "x":106.4,
+        "y":64.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Sandro Altunashvili"
+      },
+      {
+        "x":99.6,
+        "y":64.6,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Georges Mikautadze"
+      },
+      {
+        "x":103.9,
+        "y":56.1,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Giorgi Kochorashvili"
+      },
+      {
+        "x":104.0,
+        "y":41.6,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Giorgi Chakvetadze"
+      },
+      {
+        "x":100.1,
+        "y":44.9,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Khvicha Kvaratskhelia"
+      },
+      {
+        "x":117.5,
+        "y":40.8,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Giorgi Mamardashvili"
+      },
+      {
+        "x":101.0,
+        "y":35.2,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Aymeric Laporte"
+      },
+      {
+        "x":108.2,
+        "y":37.2,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Robin Aime Robert Le Normand"
+      },
+      {
+        "x":107.2,
+        "y":30.1,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Rodrigo Hernández Cascante"
+      },
+      {
+        "x":109.2,
+        "y":33.7,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Álvaro Borja Morata Martín"
+      },
+      {
+        "x":106.9,
+        "y":70.4,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Lamine Yamal Nasraoui Ebana"
+      },
+      {
+        "x":105.7,
+        "y":57.9,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Nicholas Williams Arthuer"
+      },
+      {
+        "x":106.7,
+        "y":50.4,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Daniel Carvajal Ramos"
+      },
+      {
+        "x":95.3,
+        "y":57.8,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Fabián Ruiz Peña"
+      }
+    ],
+    "prob_gol_ia":2.2,
+    "diff_xg":-0.9,
+    "melhor_aliado_nome":"Rodrigo Hernández Cascante",
+    "prob_gol_se_passe":7.9,
+    "prob_passe_ok":67.7,
+    "dist_passe":19.4,
+    "delta_passe_chute":5.7,
+    "recomendacao_ia":"PASSE"
+  },
+  {
+    "competicao":"Euro 2024",
+    "match_id":3930170,
+    "jogo":"Slovenia vs Serbia",
+    "minuto":85,
+    "time":"Serbia",
+    "jogador":"Ivan Ilić",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":99.1,
+    "y":30.7,
+    "end_x":113.8,
+    "end_y":36.0,
+    "dist_gol":22.88,
+    "angulo_gol":23.99,
+    "sob_pressao":0,
+    "pe_direito":0,
+    "pe_esquerdo":1,
+    "def_mais_proximo":3.45,
+    "def_no_cone":4,
+    "gk_dist_gol":1.93,
+    "aliados_na_frente":9,
+    "angulo_abertura_gol":0.318375989,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":91.52,
+    "xg_statsbomb":2.8,
+    "resultado":"Blocked",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":110.7,
+        "y":43.6,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Adam Gnezda Čerin"
+      },
+      {
+        "x":114.1,
+        "y":40.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Jaka Bijol"
+      },
+      {
+        "x":110.7,
+        "y":47.3,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Žan Vipotnik"
+      },
+      {
+        "x":111.2,
+        "y":42.6,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Andraž Šporar"
+      },
+      {
+        "x":119.3,
+        "y":38.2,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Jan Oblak"
+      },
+      {
+        "x":102.1,
+        "y":32.4,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Erik Janža"
+      },
+      {
+        "x":104.2,
+        "y":29.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Benjamin Verbič"
+      },
+      {
+        "x":111.3,
+        "y":39.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Žan Karničnik"
+      },
+      {
+        "x":113.1,
+        "y":38.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Vanja Drkušić"
+      },
+      {
+        "x":115.0,
+        "y":36.4,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Jon Gorenc Stankovič"
+      },
+      {
+        "x":115.3,
+        "y":31.4,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Timi Elšnik"
+      },
+      {
+        "x":111.9,
+        "y":78.2,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Lazar Samardžić"
+      },
+      {
+        "x":115.3,
+        "y":35.5,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Milos Veljkovic"
+      },
+      {
+        "x":110.2,
+        "y":48.3,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Nikola Milenković"
+      },
+      {
+        "x":110.5,
+        "y":44.8,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Sergej Milinković-Savić"
+      },
+      {
+        "x":118.1,
+        "y":29.3,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Strahinja Pavlović"
+      },
+      {
+        "x":111.4,
+        "y":41.1,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Luka Jović"
+      },
+      {
+        "x":113.4,
+        "y":40.5,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Aleksandar Mitrović"
+      },
+      {
+        "x":101.8,
+        "y":27.8,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Veljko Birmančević"
+      },
+      {
+        "x":99.6,
+        "y":42.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Mijat Gaćinović"
+      }
+    ],
+    "prob_gol_ia":0.8,
+    "diff_xg":-2.0,
+    "melhor_aliado_nome":"Mijat Gaćinović",
+    "prob_gol_se_passe":6.1,
+    "prob_passe_ok":76.0,
+    "dist_passe":11.3,
+    "delta_passe_chute":5.3,
+    "recomendacao_ia":"PASSE"
+  },
+  {
+    "competicao":"Euro 2024",
+    "match_id":3938643,
+    "jogo":"France vs Poland",
+    "minuto":65,
+    "time":"France",
+    "jogador":"Antoine Griezmann",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":95.3,
+    "y":45.7,
+    "end_x":100.8,
+    "end_y":44.6,
+    "dist_gol":25.35,
+    "angulo_gol":-12.99,
+    "sob_pressao":1,
+    "pe_direito":0,
+    "pe_esquerdo":1,
+    "def_mais_proximo":2.62,
+    "def_no_cone":2,
+    "gk_dist_gol":2.75,
+    "aliados_na_frente":3,
+    "angulo_abertura_gol":0.3054908073,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":50.7,
+    "xg_statsbomb":4.4,
+    "resultado":"Blocked",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":96.7,
+        "y":53.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Jakub Moder"
+      },
+      {
+        "x":93.5,
+        "y":43.8,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Sebastian Szymański"
+      },
+      {
+        "x":103.5,
+        "y":49.6,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Jakub Piotr Kiwior"
+      },
+      {
+        "x":101.1,
+        "y":44.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Paweł Dawidowicz"
+      },
+      {
+        "x":97.6,
+        "y":30.9,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Przemysław Frankowski"
+      },
+      {
+        "x":104.7,
+        "y":39.2,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Jan Bednarek"
+      },
+      {
+        "x":117.4,
+        "y":40.9,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Łukasz Skorupski"
+      },
+      {
+        "x":103.4,
+        "y":55.9,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Jules Koundé"
+      },
+      {
+        "x":103.2,
+        "y":43.6,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Olivier Giroud"
+      },
+      {
+        "x":103.4,
+        "y":30.4,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Kylian Mbappé Lottin"
+      }
+    ],
+    "prob_gol_ia":2.9,
+    "diff_xg":-1.5,
+    "melhor_aliado_nome":"Kylian Mbappé Lottin",
+    "prob_gol_se_passe":8.0,
+    "prob_passe_ok":65.1,
+    "dist_passe":17.3,
+    "delta_passe_chute":5.1,
+    "recomendacao_ia":"PASSE"
+  },
+  {
+    "competicao":"Euro 2024",
+    "match_id":3930169,
+    "jogo":"Scotland vs Switzerland",
+    "minuto":90,
+    "time":"Scotland",
+    "jogador":"Callum McGregor",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":100.0,
+    "y":32.0,
+    "end_x":120.0,
+    "end_y":36.1,
+    "dist_gol":21.54,
+    "angulo_gol":21.8,
+    "sob_pressao":0,
+    "pe_direito":0,
+    "pe_esquerdo":1,
+    "def_mais_proximo":4.34,
+    "def_no_cone":4,
+    "gk_dist_gol":1.92,
+    "aliados_na_frente":5,
+    "angulo_abertura_gol":0.3430239404,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":86.16,
+    "xg_statsbomb":3.3,
+    "resultado":"Off T",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":116.1,
+        "y":44.6,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Michel Aebischer"
+      },
+      {
+        "x":114.2,
+        "y":41.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Ricardo Iván Rodríguez Araya"
+      },
+      {
+        "x":115.0,
+        "y":39.4,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Manuel Obafemi Akanji"
+      },
+      {
+        "x":114.7,
+        "y":37.2,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Fabian Lukas Schär"
+      },
+      {
+        "x":108.9,
+        "y":40.1,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Mohamed Zeki Amdouni"
+      },
+      {
+        "x":108.1,
+        "y":36.3,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Vincent Sierro"
+      },
+      {
+        "x":104.3,
+        "y":31.4,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Fabian Rieder"
+      },
+      {
+        "x":109.2,
+        "y":33.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Granit Xhaka"
+      },
+      {
+        "x":112.2,
+        "y":33.8,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Leonidas Stergiou"
+      },
+      {
+        "x":119.1,
+        "y":38.3,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Yann Sommer"
+      },
+      {
+        "x":94.1,
+        "y":44.5,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Kenneth McLean"
+      },
+      {
+        "x":104.6,
+        "y":49.2,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Anthony Ralston"
+      },
+      {
+        "x":114.1,
+        "y":42.4,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Scott McTominay"
+      },
+      {
+        "x":106.1,
+        "y":33.4,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Ryan Christie"
+      },
+      {
+        "x":112.3,
+        "y":36.6,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Lawrence Shankland"
+      },
+      {
+        "x":104.6,
+        "y":25.6,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Andrew Robertson"
+      }
+    ],
+    "prob_gol_ia":2.6,
+    "diff_xg":-0.7,
+    "melhor_aliado_nome":"Anthony Ralston",
+    "prob_gol_se_passe":7.6,
+    "prob_passe_ok":75.3,
+    "dist_passe":17.8,
+    "delta_passe_chute":5.0,
+    "recomendacao_ia":"PASSE"
+  },
+  {
+    "competicao":"Euro 2024",
+    "match_id":3941020,
+    "jogo":"Portugal vs Slovenia",
+    "minuto":54,
+    "time":"Portugal",
+    "jogador":"Cristiano Ronaldo dos Santos Aveiro",
+    "tipo_chute":"Free Kick",
+    "eh_penalti":0,
+    "x":95.8,
+    "y":44.3,
+    "end_x":118.8,
+    "end_y":39.9,
+    "dist_gol":24.58,
+    "angulo_gol":-10.08,
+    "sob_pressao":0,
+    "pe_direito":1,
+    "pe_esquerdo":0,
+    "def_mais_proximo":10.8,
+    "def_no_cone":4,
+    "gk_dist_gol":1.35,
+    "aliados_na_frente":4,
+    "angulo_abertura_gol":0.3180069368,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":98.32,
+    "xg_statsbomb":7.6,
+    "resultado":"Saved",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":107.7,
+        "y":44.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Adam Gnezda Čerin"
+      },
+      {
+        "x":106.6,
+        "y":46.2,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Timi Elšnik"
+      },
+      {
+        "x":106.6,
+        "y":45.4,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Andraž Šporar"
+      },
+      {
+        "x":106.6,
+        "y":44.7,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Jaka Bijol"
+      },
+      {
+        "x":106.6,
+        "y":44.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Jan Mlakar"
+      },
+      {
+        "x":106.6,
+        "y":43.2,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Benjamin Šeško"
+      },
+      {
+        "x":106.6,
+        "y":42.4,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Vanja Drkušić"
+      },
+      {
+        "x":107.5,
+        "y":39.6,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Petar Stojanović"
+      },
+      {
+        "x":106.6,
+        "y":37.6,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Jure Balkovec"
+      },
+      {
+        "x":106.3,
+        "y":34.8,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Žan Karničnik"
+      },
+      {
+        "x":119.0,
+        "y":39.1,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Jan Oblak"
+      },
+      {
+        "x":104.0,
+        "y":45.1,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Rúben Santos Gato Alves Dias"
+      },
+      {
+        "x":103.4,
+        "y":44.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"João Maria Lobo Alves Palhinha Gonçalves"
+      },
+      {
+        "x":103.9,
+        "y":41.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Kléper Laveran Lima Ferreira"
+      },
+      {
+        "x":105.2,
+        "y":35.1,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Rafael Alexandre Conceição Leão"
+      },
+      {
+        "x":93.0,
+        "y":41.6,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Bruno Miguel Borges Fernandes"
+      },
+      {
+        "x":93.5,
+        "y":35.9,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Vitor Machado Ferreira"
+      },
+      {
+        "x":95.6,
+        "y":47.2,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Bernardo Mota Veiga de Carvalho e Silva"
+      }
+    ],
+    "prob_gol_ia":6.3,
+    "diff_xg":-1.3,
+    "melhor_aliado_nome":"Bernardo Mota Veiga de Carvalho e Silva",
+    "prob_gol_se_passe":11.3,
+    "prob_passe_ok":97.8,
+    "dist_passe":2.9,
+    "delta_passe_chute":5.0,
+    "recomendacao_ia":"PASSE"
+  },
+  {
+    "competicao":"Euro 2024",
+    "match_id":3930183,
+    "jogo":"Slovakia vs Romania",
+    "minuto":10,
+    "time":"Romania",
+    "jogador":"Ianis Hagi",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":109.9,
+    "y":53.7,
+    "end_x":120.0,
+    "end_y":46.0,
+    "dist_gol":17.02,
+    "angulo_gol":-53.6,
+    "sob_pressao":0,
+    "pe_direito":1,
+    "pe_esquerdo":0,
+    "def_mais_proximo":4.13,
+    "def_no_cone":3,
+    "gk_dist_gol":4.19,
+    "aliados_na_frente":2,
+    "angulo_abertura_gol":0.2870599644,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":51.06,
+    "xg_statsbomb":4.2,
+    "resultado":"Off T",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":117.7,
+        "y":43.5,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Martin Dúbravka"
+      },
+      {
+        "x":96.7,
+        "y":35.2,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Lukáš Haraslín"
+      },
+      {
+        "x":112.1,
+        "y":50.2,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Dávid Hancko"
+      },
+      {
+        "x":101.4,
+        "y":27.4,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Ivan Schranz"
+      },
+      {
+        "x":106.9,
+        "y":36.7,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Juraj Kucka"
+      },
+      {
+        "x":104.7,
+        "y":32.4,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Stanislav Lobotka"
+      },
+      {
+        "x":115.9,
+        "y":45.7,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Milan Škriniar"
+      },
+      {
+        "x":114.4,
+        "y":39.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Ondrej Duda"
+      },
+      {
+        "x":113.1,
+        "y":35.7,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Peter Pekarík"
+      },
+      {
+        "x":111.0,
+        "y":31.8,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Denis Vavro"
+      },
+      {
+        "x":113.0,
+        "y":42.6,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Denis Mihai Drăguş"
+      },
+      {
+        "x":100.9,
+        "y":20.6,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Nicușor Silviu Bancu"
+      },
+      {
+        "x":111.6,
+        "y":23.3,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Andrei Florin Ratiu"
+      },
+      {
+        "x":102.9,
+        "y":34.5,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Florinel Teodor Coman"
+      },
+      {
+        "x":101.5,
+        "y":41.6,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Nicolae Claudiu Stanciu"
+      }
+    ],
+    "prob_gol_ia":3.9,
+    "diff_xg":-0.3,
+    "melhor_aliado_nome":"Nicolae Claudiu Stanciu",
+    "prob_gol_se_passe":8.8,
+    "prob_passe_ok":77.0,
+    "dist_passe":14.7,
+    "delta_passe_chute":4.9,
+    "recomendacao_ia":"PASSE"
+  },
+  {
+    "competicao":"Copa América 2024",
+    "match_id":3939969,
+    "jogo":"Argentina vs Canada",
+    "minuto":85,
+    "time":"Argentina",
+    "jogador":"Nicolás Hernán Otamendi",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":116.3,
+    "y":39.9,
+    "end_x":120.0,
+    "end_y":43.2,
+    "dist_gol":3.7,
+    "angulo_gol":1.55,
+    "sob_pressao":0,
+    "pe_direito":0,
+    "pe_esquerdo":1,
+    "def_mais_proximo":3.21,
+    "def_no_cone":1,
+    "gk_dist_gol":2.24,
+    "aliados_na_frente":0,
+    "angulo_abertura_gol":1.6483432115,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":3.7,
+    "xg_statsbomb":48.5,
+    "resultado":"Off T",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":101.4,
+        "y":34.3,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Lisandro Martínez"
+      },
+      {
+        "x":105.2,
+        "y":39.6,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Cristian Gabriel Romero"
+      },
+      {
+        "x":92.1,
+        "y":48.7,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Lionel Andrés Messi Cuccittini"
+      },
+      {
+        "x":103.2,
+        "y":34.1,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Jacob Shaffelburg"
+      },
+      {
+        "x":102.6,
+        "y":46.8,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Giovani Lo Celso"
+      },
+      {
+        "x":112.0,
+        "y":37.8,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Alphonso Davies"
+      },
+      {
+        "x":111.7,
+        "y":36.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Derek Cornelius"
+      },
+      {
+        "x":108.7,
+        "y":38.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Jonathan Osorio"
+      },
+      {
+        "x":107.7,
+        "y":39.7,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Jacen Russell-Rowe"
+      },
+      {
+        "x":105.4,
+        "y":41.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Richie Laryea"
+      },
+      {
+        "x":96.0,
+        "y":47.1,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Jonathan David"
+      },
+      {
+        "x":117.8,
+        "y":39.6,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Maxime Crépeau"
+      },
+      {
+        "x":113.4,
+        "y":41.4,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Alexis Mac Allister"
+      },
+      {
+        "x":112.2,
+        "y":34.6,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Lautaro Javier Martínez"
+      },
+      {
+        "x":113.5,
+        "y":42.6,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Alistair Johnston"
+      },
+      {
+        "x":113.1,
+        "y":39.7,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Moise Bombito"
+      },
+      {
+        "x":108.3,
+        "y":45.7,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Stephen Antunes Eustáquio"
+      }
+    ],
+    "prob_gol_ia":74.6,
+    "diff_xg":26.1,
+    "melhor_aliado_nome":null,
+    "prob_gol_se_passe":null,
+    "prob_passe_ok":null,
+    "dist_passe":null,
+    "delta_passe_chute":null,
+    "recomendacao_ia":"CHUTE"
+  },
+  {
+    "competicao":"Copa América 2024",
+    "match_id":3939977,
+    "jogo":"Chile vs Argentina",
+    "minuto":87,
+    "time":"Argentina",
+    "jogador":"Giovani Lo Celso",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":118.1,
+    "y":41.4,
+    "end_x":118.9,
+    "end_y":41.1,
+    "dist_gol":2.36,
+    "angulo_gol":-36.38,
+    "sob_pressao":0,
+    "pe_direito":0,
+    "pe_esquerdo":1,
+    "def_mais_proximo":1.04,
+    "def_no_cone":1,
+    "gk_dist_gol":1.0,
+    "aliados_na_frente":1,
+    "angulo_abertura_gol":2.1721896436,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":2.36,
+    "xg_statsbomb":48.7,
+    "resultado":"Saved",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":112.8,
+        "y":62.8,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Víctor Alejandro Dávila Zavala"
+      },
+      {
+        "x":112.7,
+        "y":46.8,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Marcelino Ignacio Nuñez Espinoza"
+      },
+      {
+        "x":114.0,
+        "y":42.1,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Paulo César Díaz Huincales"
+      },
+      {
+        "x":116.4,
+        "y":42.3,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Igor Lichnovsky Osorio"
+      },
+      {
+        "x":118.3,
+        "y":48.8,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Marcos Nikolas Bolados Hidalgo"
+      },
+      {
+        "x":117.2,
+        "y":47.8,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Gabriel Alonso Suazo Urbina"
+      },
+      {
+        "x":118.7,
+        "y":43.7,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Ben Brereton Díaz"
+      },
+      {
+        "x":118.4,
+        "y":42.4,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Nicolás Esteban Fernández Muñoz"
+      },
+      {
+        "x":112.2,
+        "y":32.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Darío Esteban Osorio Osorio"
+      },
+      {
+        "x":116.1,
+        "y":37.2,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Rodrigo Eduardo Echeverría Sáez"
+      },
+      {
+        "x":119.0,
+        "y":77.3,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Lionel Andrés Messi Cuccittini"
+      },
+      {
+        "x":109.3,
+        "y":51.4,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Ángel Fabián Di María Hernández"
+      },
+      {
+        "x":115.4,
+        "y":48.7,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Alexis Mac Allister"
+      },
+      {
+        "x":114.2,
+        "y":35.1,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Lautaro Javier Martínez"
+      },
+      {
+        "x":116.7,
+        "y":33.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Rodrigo Javier De Paul"
+      },
+      {
+        "x":115.6,
+        "y":43.4,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Cristian Gabriel Romero"
+      },
+      {
+        "x":113.0,
+        "y":42.9,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Lisandro Martínez"
+      },
+      {
+        "x":119.4,
+        "y":40.8,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Claudio Andrés Bravo Muñoz"
+      }
+    ],
+    "prob_gol_ia":73.2,
+    "diff_xg":24.5,
+    "melhor_aliado_nome":null,
+    "prob_gol_se_passe":null,
+    "prob_passe_ok":null,
+    "dist_passe":null,
+    "delta_passe_chute":null,
+    "recomendacao_ia":"CHUTE"
+  },
+  {
+    "competicao":"Copa América 2024",
+    "match_id":3939990,
+    "jogo":"United States vs Uruguay",
+    "minuto":65,
+    "time":"Uruguay",
+    "jogador":"Mathías Olivera Miramontes",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":116.1,
+    "y":36.2,
+    "end_x":120.0,
+    "end_y":39.0,
+    "dist_gol":5.45,
+    "angulo_gol":44.26,
+    "sob_pressao":0,
+    "pe_direito":0,
+    "pe_esquerdo":1,
+    "def_mais_proximo":4.46,
+    "def_no_cone":1,
+    "gk_dist_gol":3.0,
+    "aliados_na_frente":1,
+    "angulo_abertura_gol":1.1583858852,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":5.45,
+    "xg_statsbomb":53.8,
+    "resultado":"Goal",
+    "sucesso":1,
+    "freeze_frame":[
+      {
+        "x":111.6,
+        "y":43.7,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Ricardo Daniel Pepi"
+      },
+      {
+        "x":103.7,
+        "y":50.3,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Yunus Dimoara Musah"
+      },
+      {
+        "x":111.7,
+        "y":36.9,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Chris Richards"
+      },
+      {
+        "x":110.0,
+        "y":40.3,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Antonee Robinson"
+      },
+      {
+        "x":110.9,
+        "y":39.4,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Tim Ream"
+      },
+      {
+        "x":112.7,
+        "y":32.3,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Giovanni Reyna"
+      },
+      {
+        "x":113.6,
+        "y":29.3,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Joseph Scally"
+      },
+      {
+        "x":109.7,
+        "y":34.3,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Weston McKennie"
+      },
+      {
+        "x":118.5,
+        "y":37.4,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Matthew Charles Turner"
+      },
+      {
+        "x":116.3,
+        "y":30.5,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Facundo Pellistri Rebollo"
+      },
+      {
+        "x":112.6,
+        "y":42.6,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Matías Nicolás Viña Susperreguy"
+      },
+      {
+        "x":112.9,
+        "y":39.8,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Ronald Federico Araújo da Silva"
+      },
+      {
+        "x":104.0,
+        "y":40.6,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Darwin Gabriel Núñez Ribeiro"
+      }
+    ],
+    "prob_gol_ia":64.2,
+    "diff_xg":10.4,
+    "melhor_aliado_nome":null,
+    "prob_gol_se_passe":null,
+    "prob_passe_ok":null,
+    "dist_passe":null,
+    "delta_passe_chute":null,
+    "recomendacao_ia":"CHUTE"
+  },
+  {
+    "competicao":"Copa América 2024",
+    "match_id":3939979,
+    "jogo":"Venezuela vs Mexico",
+    "minuto":18,
+    "time":"Mexico",
+    "jogador":"Santiago Tomás Giménez",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":104.9,
+    "y":37.4,
+    "end_x":108.1,
+    "end_y":38.5,
+    "dist_gol":15.32,
+    "angulo_gol":9.77,
+    "sob_pressao":0,
+    "pe_direito":0,
+    "pe_esquerdo":1,
+    "def_mais_proximo":5.36,
+    "def_no_cone":1,
+    "gk_dist_gol":12.02,
+    "aliados_na_frente":0,
+    "angulo_abertura_gol":0.5045139082,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":15.32,
+    "xg_statsbomb":31.4,
+    "resultado":"Saved",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":103.7,
+        "y":45.1,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Miguel Ángel Navarro Zárate"
+      },
+      {
+        "x":104.1,
+        "y":42.7,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Yordan Hernando Osorio Paredes"
+      },
+      {
+        "x":94.5,
+        "y":32.7,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Nahuel Adolfo Ferraresi Hernández"
+      },
+      {
+        "x":108.2,
+        "y":37.7,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Rafael Enrique Romo Pérez"
+      },
+      {
+        "x":100.2,
+        "y":51.5,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Carlos Uriel Antuna Romero"
+      }
+    ],
+    "prob_gol_ia":57.2,
+    "diff_xg":25.8,
+    "melhor_aliado_nome":null,
+    "prob_gol_se_passe":null,
+    "prob_passe_ok":null,
+    "dist_passe":null,
+    "delta_passe_chute":null,
+    "recomendacao_ia":"CHUTE"
+  },
+  {
+    "competicao":"Copa América 2024",
+    "match_id":3942229,
+    "jogo":"Venezuela vs Canada",
+    "minuto":25,
+    "time":"Canada",
+    "jogador":"Jonathan David",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":102.3,
+    "y":41.7,
+    "end_x":120.0,
+    "end_y":46.2,
+    "dist_gol":17.78,
+    "angulo_gol":-5.49,
+    "sob_pressao":1,
+    "pe_direito":1,
+    "pe_esquerdo":0,
+    "def_mais_proximo":1.12,
+    "def_no_cone":1,
+    "gk_dist_gol":14.32,
+    "aliados_na_frente":1,
+    "angulo_abertura_gol":0.4407662723,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":17.78,
+    "xg_statsbomb":34.9,
+    "resultado":"Off T",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":94.8,
+        "y":42.6,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Yordan Hernando Osorio Paredes"
+      },
+      {
+        "x":101.3,
+        "y":41.2,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Jon Mikel Aramburu Mejías"
+      },
+      {
+        "x":112.5,
+        "y":33.6,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Miguel Ángel Navarro Zárate"
+      },
+      {
+        "x":105.7,
+        "y":40.8,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Rafael Enrique Romo Pérez"
+      },
+      {
+        "x":114.5,
+        "y":18.5,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Jacob Shaffelburg"
+      }
+    ],
+    "prob_gol_ia":55.0,
+    "diff_xg":20.1,
+    "melhor_aliado_nome":null,
+    "prob_gol_se_passe":null,
+    "prob_passe_ok":null,
+    "dist_passe":null,
+    "delta_passe_chute":null,
+    "recomendacao_ia":"CHUTE"
+  },
+  {
+    "competicao":"Copa América 2024",
+    "match_id":3939983,
+    "jogo":"Paraguay vs Brazil",
+    "minuto":42,
+    "time":"Brazil",
+    "jogador":"Sávio Moreira de Oliveira",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":116.3,
+    "y":44.7,
+    "end_x":120.0,
+    "end_y":40.6,
+    "dist_gol":5.98,
+    "angulo_gol":-51.79,
+    "sob_pressao":0,
+    "pe_direito":0,
+    "pe_esquerdo":1,
+    "def_mais_proximo":3.22,
+    "def_no_cone":0,
+    "gk_dist_gol":2.91,
+    "aliados_na_frente":0,
+    "angulo_abertura_gol":0.9817030412,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":0.0,
+    "xg_statsbomb":59.0,
+    "resultado":"Goal",
+    "sucesso":1,
+    "freeze_frame":[
+      {
+        "x":107.5,
+        "y":44.4,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"João Victor Gomes da Silva"
+      },
+      {
+        "x":112.0,
+        "y":28.3,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Rodrygo Silva de Goes"
+      },
+      {
+        "x":103.0,
+        "y":32.6,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Wendell Nascimento Borges"
+      },
+      {
+        "x":105.7,
+        "y":18.6,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Vinícius José Paixão de Oliveira Júnior"
+      },
+      {
+        "x":107.3,
+        "y":32.3,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Adrián Andrés Cubas"
+      },
+      {
+        "x":99.7,
+        "y":39.6,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Mathías Adalberto Villasanti Rolón"
+      },
+      {
+        "x":93.0,
+        "y":52.1,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Miguel Ángel Almirón Rejala"
+      },
+      {
+        "x":112.6,
+        "y":29.8,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Fabián Cornelio Balbuena González"
+      },
+      {
+        "x":109.9,
+        "y":27.8,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Damián Josué Bobadilla Benítez"
+      },
+      {
+        "x":115.1,
+        "y":30.7,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Víctor Gustavo Velázquez Ramos"
+      },
+      {
+        "x":115.1,
+        "y":39.1,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Omar Federico Alderete Fernández"
+      },
+      {
+        "x":115.9,
+        "y":41.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Matías David Espinoza Acosta"
+      },
+      {
+        "x":117.4,
+        "y":38.7,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Rodrigo Mario Morínigo Acosta"
+      }
+    ],
+    "prob_gol_ia":54.5,
+    "diff_xg":-4.5,
+    "melhor_aliado_nome":"João Victor Gomes da Silva",
+    "prob_gol_se_passe":16.6,
+    "prob_passe_ok":80.7,
+    "dist_passe":8.8,
+    "delta_passe_chute":-37.9,
+    "recomendacao_ia":"CHUTE"
+  },
+  {
+    "competicao":"Copa América 2024",
+    "match_id":3939969,
+    "jogo":"Argentina vs Canada",
+    "minuto":64,
+    "time":"Argentina",
+    "jogador":"Lionel Andrés Messi Cuccittini",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":106.4,
+    "y":35.2,
+    "end_x":109.5,
+    "end_y":36.4,
+    "dist_gol":14.42,
+    "angulo_gol":19.44,
+    "sob_pressao":0,
+    "pe_direito":0,
+    "pe_esquerdo":1,
+    "def_mais_proximo":3.27,
+    "def_no_cone":1,
+    "gk_dist_gol":14.82,
+    "aliados_na_frente":0,
+    "angulo_abertura_gol":0.5155490075,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":14.42,
+    "xg_statsbomb":29.6,
+    "resultado":"Blocked",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":105.7,
+        "y":36.1,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Maxime Crépeau"
+      },
+      {
+        "x":109.4,
+        "y":36.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Derek Cornelius"
+      },
+      {
+        "x":96.3,
+        "y":43.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Moise Bombito"
+      },
+      {
+        "x":94.5,
+        "y":36.4,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Ismael Koné"
+      }
+    ],
+    "prob_gol_ia":53.3,
+    "diff_xg":23.7,
+    "melhor_aliado_nome":null,
+    "prob_gol_se_passe":null,
+    "prob_passe_ok":null,
+    "dist_passe":null,
+    "delta_passe_chute":null,
+    "recomendacao_ia":"CHUTE"
+  },
+  {
+    "competicao":"Copa América 2024",
+    "match_id":3939982,
+    "jogo":"Uruguay vs Bolivia",
+    "minuto":7,
+    "time":"Uruguay",
+    "jogador":"Facundo Pellistri Rebollo",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":118.1,
+    "y":42.3,
+    "end_x":120.0,
+    "end_y":41.0,
+    "dist_gol":2.98,
+    "angulo_gol":-50.44,
+    "sob_pressao":0,
+    "pe_direito":0,
+    "pe_esquerdo":0,
+    "def_mais_proximo":1.46,
+    "def_no_cone":1,
+    "gk_dist_gol":0.45,
+    "aliados_na_frente":2,
+    "angulo_abertura_gol":2.0077835874,
+    "eh_cabeca_outro":1,
+    "dist_x_cone":2.98,
+    "xg_statsbomb":72.8,
+    "resultado":"Goal",
+    "sucesso":1,
+    "freeze_frame":[
+      {
+        "x":119.6,
+        "y":39.8,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Guillermo Viscarra Bruckner"
+      },
+      {
+        "x":102.0,
+        "y":36.6,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Ramiro Vaca Ponce"
+      },
+      {
+        "x":103.2,
+        "y":31.3,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Boris Cespedes"
+      },
+      {
+        "x":117.8,
+        "y":44.6,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Roberto Carlos Fernández Toro"
+      },
+      {
+        "x":116.7,
+        "y":42.7,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"José Manuel Sagredo Chávez"
+      },
+      {
+        "x":116.0,
+        "y":38.9,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Carmelo Algarañaz Añez"
+      },
+      {
+        "x":114.0,
+        "y":35.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Héctor Manuel Cuellar Rosales"
+      },
+      {
+        "x":119.0,
+        "y":37.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Gabriel Alejandro Villamíl Cortéz"
+      },
+      {
+        "x":109.5,
+        "y":21.2,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Yomar Rene Rocha Rodriguez"
+      },
+      {
+        "x":119.0,
+        "y":25.7,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Luis Fernando Haquín Lopez"
+      },
+      {
+        "x":120.0,
+        "y":35.5,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Mathías Olivera Miramontes"
+      },
+      {
+        "x":107.9,
+        "y":39.1,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Darwin Gabriel Núñez Ribeiro"
+      },
+      {
+        "x":103.9,
+        "y":22.3,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Matías Nicolás Viña Susperreguy"
+      },
+      {
+        "x":120.0,
+        "y":27.5,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Ronald Federico Araújo da Silva"
+      }
+    ],
+    "prob_gol_ia":52.8,
+    "diff_xg":-20.0,
+    "melhor_aliado_nome":null,
+    "prob_gol_se_passe":null,
+    "prob_passe_ok":null,
+    "dist_passe":null,
+    "delta_passe_chute":null,
+    "recomendacao_ia":"CHUTE"
+  },
+  {
+    "competicao":"Copa América 2024",
+    "match_id":3942229,
+    "jogo":"Venezuela vs Canada",
+    "minuto":11,
+    "time":"Canada",
+    "jogador":"Cyle Larin",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":111.3,
+    "y":54.7,
+    "end_x":116.4,
+    "end_y":47.6,
+    "dist_gol":17.08,
+    "angulo_gol":-59.38,
+    "sob_pressao":0,
+    "pe_direito":1,
+    "pe_esquerdo":0,
+    "def_mais_proximo":5.52,
+    "def_no_cone":1,
+    "gk_dist_gol":12.71,
+    "aliados_na_frente":0,
+    "angulo_abertura_gol":0.2472127818,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":17.08,
+    "xg_statsbomb":5.4,
+    "resultado":"Blocked",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":91.2,
+        "y":40.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"José Andrés Martínez Torres"
+      },
+      {
+        "x":112.7,
+        "y":50.4,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Rafael Enrique Romo Pérez"
+      },
+      {
+        "x":115.8,
+        "y":47.1,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Jon Mikel Aramburu Mejías"
+      },
+      {
+        "x":116.0,
+        "y":43.9,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Nahuel Adolfo Ferraresi Hernández"
+      },
+      {
+        "x":107.4,
+        "y":50.8,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Yordan Hernando Osorio Paredes"
+      },
+      {
+        "x":98.5,
+        "y":50.7,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Cristian Sleiker Cásseres Yepes"
+      },
+      {
+        "x":90.2,
+        "y":59.3,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Miguel Ángel Navarro Zárate"
+      },
+      {
+        "x":108.0,
+        "y":34.4,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Jacob Shaffelburg"
+      },
+      {
+        "x":91.1,
+        "y":66.8,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Richie Laryea"
+      }
+    ],
+    "prob_gol_ia":8.3,
+    "diff_xg":2.9,
+    "melhor_aliado_nome":"Jacob Shaffelburg",
+    "prob_gol_se_passe":36.7,
+    "prob_passe_ok":56.9,
+    "dist_passe":20.6,
+    "delta_passe_chute":28.4,
+    "recomendacao_ia":"PASSE"
+  },
+  {
+    "competicao":"Copa América 2024",
+    "match_id":3939969,
+    "jogo":"Argentina vs Canada",
+    "minuto":45,
+    "time":"Argentina",
+    "jogador":"Julián Álvarez",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":110.9,
+    "y":20.2,
+    "end_x":111.7,
+    "end_y":24.2,
+    "dist_gol":21.79,
+    "angulo_gol":65.32,
+    "sob_pressao":0,
+    "pe_direito":0,
+    "pe_esquerdo":1,
+    "def_mais_proximo":7.0,
+    "def_no_cone":0,
+    "gk_dist_gol":18.08,
+    "aliados_na_frente":0,
+    "angulo_abertura_gol":0.1573460119,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":0.0,
+    "xg_statsbomb":4.6,
+    "resultado":"Wayward",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":97.0,
+        "y":37.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Stephen Antunes Eustáquio"
+      },
+      {
+        "x":86.4,
+        "y":27.4,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Tajon Buchanan"
+      },
+      {
+        "x":99.7,
+        "y":45.6,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Alphonso Davies"
+      },
+      {
+        "x":99.6,
+        "y":23.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Alistair Johnston"
+      },
+      {
+        "x":109.5,
+        "y":38.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Derek Cornelius"
+      },
+      {
+        "x":110.8,
+        "y":27.2,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Moise Bombito"
+      },
+      {
+        "x":110.7,
+        "y":24.5,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Maxime Crépeau"
+      },
+      {
+        "x":100.1,
+        "y":55.5,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Ángel Fabián Di María Hernández"
+      },
+      {
+        "x":92.8,
+        "y":33.9,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Lionel Andrés Messi Cuccittini"
+      },
+      {
+        "x":92.8,
+        "y":29.8,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Alexis Mac Allister"
+      }
+    ],
+    "prob_gol_ia":7.5,
+    "diff_xg":2.9,
+    "melhor_aliado_nome":"Lionel Andrés Messi Cuccittini",
+    "prob_gol_se_passe":20.8,
+    "prob_passe_ok":64.9,
+    "dist_passe":22.7,
+    "delta_passe_chute":13.3,
+    "recomendacao_ia":"PASSE"
+  },
+  {
+    "competicao":"Copa América 2024",
+    "match_id":3942416,
+    "jogo":"Colombia vs Panama",
+    "minuto":83,
+    "time":"Panama",
+    "jogador":"Abdiel Armando Ayarza Cocanegra",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":101.6,
+    "y":44.7,
+    "end_x":120.0,
+    "end_y":39.8,
+    "dist_gol":18.99,
+    "angulo_gol":-14.33,
+    "sob_pressao":0,
+    "pe_direito":0,
+    "pe_esquerdo":1,
+    "def_mais_proximo":2.69,
+    "def_no_cone":4,
+    "gk_dist_gol":1.7,
+    "aliados_na_frente":6,
+    "angulo_abertura_gol":0.403647984,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":75.96,
+    "xg_statsbomb":4.7,
+    "resultado":"Off T",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":99.3,
+        "y":21.4,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Juan Fernando Quintero Paniagua"
+      },
+      {
+        "x":108.8,
+        "y":56.8,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Michael Amir Murillo Bermudez"
+      },
+      {
+        "x":104.0,
+        "y":44.5,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"José Ángel Córdoba Chambers"
+      },
+      {
+        "x":106.4,
+        "y":46.5,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Carlos Miguel Harvey Cesneros"
+      },
+      {
+        "x":110.4,
+        "y":49.4,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Edgardo Isaac Fariña Wynter"
+      },
+      {
+        "x":111.7,
+        "y":48.7,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"José Fajardo Nelson"
+      },
+      {
+        "x":109.6,
+        "y":33.7,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Eduardo Antonio Guerrero Lozcano"
+      },
+      {
+        "x":103.6,
+        "y":54.3,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Jorge Andrés Carrascal Guardo"
+      },
+      {
+        "x":104.2,
+        "y":45.4,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Miguel Ángel Borja Hernández"
+      },
+      {
+        "x":111.3,
+        "y":50.7,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Johan Andrés Mojica Palacio"
+      },
+      {
+        "x":109.3,
+        "y":43.1,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Davinson Sánchez Mina"
+      },
+      {
+        "x":111.9,
+        "y":46.1,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Richard Rios Montoya"
+      },
+      {
+        "x":109.2,
+        "y":41.4,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Andrés Mateus Uribe Villa"
+      },
+      {
+        "x":111.5,
+        "y":42.1,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Carlos Eccehomo Cuesta Figueroa"
+      },
+      {
+        "x":112.4,
+        "y":38.8,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Santiago Arias Naranjo"
+      },
+      {
+        "x":119.2,
+        "y":41.5,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Camilo Andrés Vargas Gil"
+      }
+    ],
+    "prob_gol_ia":3.1,
+    "diff_xg":-1.6,
+    "melhor_aliado_nome":"Eduardo Antonio Guerrero Lozcano",
+    "prob_gol_se_passe":13.3,
+    "prob_passe_ok":69.9,
+    "dist_passe":13.6,
+    "delta_passe_chute":10.2,
+    "recomendacao_ia":"PASSE"
+  },
+  {
+    "competicao":"Copa América 2024",
+    "match_id":3939973,
+    "jogo":"Uruguay vs Panama",
+    "minuto":0,
+    "time":"Uruguay",
+    "jogador":"Giorgian Daniel De Arrascaeta Benedetti",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":98.4,
+    "y":25.0,
+    "end_x":120.0,
+    "end_y":34.3,
+    "dist_gol":26.3,
+    "angulo_gol":34.78,
+    "sob_pressao":0,
+    "pe_direito":1,
+    "pe_esquerdo":0,
+    "def_mais_proximo":4.47,
+    "def_no_cone":2,
+    "gk_dist_gol":2.98,
+    "aliados_na_frente":4,
+    "angulo_abertura_gol":0.2504185338,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":52.6,
+    "xg_statsbomb":2.7,
+    "resultado":"Off T",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":117.7,
+        "y":38.1,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Orlando Mosquera"
+      },
+      {
+        "x":97.7,
+        "y":50.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Erick Javier Davis Grajales"
+      },
+      {
+        "x":95.2,
+        "y":37.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Adalberto Eliécer Carrasquilla Alcázar"
+      },
+      {
+        "x":94.4,
+        "y":23.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Cristian Jesús Martínez"
+      },
+      {
+        "x":106.1,
+        "y":48.4,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Roderick Alonso Miller Molina"
+      },
+      {
+        "x":90.6,
+        "y":10.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"José Luis Rodríguez Francis"
+      },
+      {
+        "x":104.9,
+        "y":36.3,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"José Ángel Córdoba Chambers"
+      },
+      {
+        "x":103.5,
+        "y":28.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Edgardo Isaac Fariña Wynter"
+      },
+      {
+        "x":103.1,
+        "y":24.6,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Michael Amir Murillo Bermudez"
+      },
+      {
+        "x":92.9,
+        "y":32.9,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Federico Santiago Valverde Dipetta"
+      },
+      {
+        "x":99.1,
+        "y":49.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Facundo Pellistri Rebollo"
+      },
+      {
+        "x":102.9,
+        "y":40.9,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Darwin Gabriel Núñez Ribeiro"
+      },
+      {
+        "x":101.0,
+        "y":31.3,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Maximiliano Javier Araújo Vilches"
+      },
+      {
+        "x":99.0,
+        "y":19.3,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Manuel Ugarte Ribeiro"
+      },
+      {
+        "x":93.6,
+        "y":14.5,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Matías Nicolás Viña Susperreguy"
+      }
+    ],
+    "prob_gol_ia":2.4,
+    "diff_xg":-0.3,
+    "melhor_aliado_nome":"Darwin Gabriel Núñez Ribeiro",
+    "prob_gol_se_passe":11.5,
+    "prob_passe_ok":71.5,
+    "dist_passe":16.5,
+    "delta_passe_chute":9.1,
+    "recomendacao_ia":"PASSE"
+  },
+  {
+    "competicao":"Copa América 2024",
+    "match_id":3943077,
+    "jogo":"Argentina vs Colombia",
+    "minuto":47,
+    "time":"Colombia",
+    "jogador":"Santiago Arias Naranjo",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":105.5,
+    "y":57.6,
+    "end_x":120.0,
+    "end_y":34.7,
+    "dist_gol":22.8,
+    "angulo_gol":-50.52,
+    "sob_pressao":0,
+    "pe_direito":1,
+    "pe_esquerdo":0,
+    "def_mais_proximo":8.41,
+    "def_no_cone":1,
+    "gk_dist_gol":3.53,
+    "aliados_na_frente":1,
+    "angulo_abertura_gol":0.2262148012,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":22.8,
+    "xg_statsbomb":2.2,
+    "resultado":"Off T",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":109.0,
+        "y":41.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Jhon Andrés Córdoba Copete"
+      },
+      {
+        "x":103.3,
+        "y":6.2,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Johan Andrés Mojica Palacio"
+      },
+      {
+        "x":118.5,
+        "y":43.2,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Damián Emiliano Martínez"
+      },
+      {
+        "x":101.4,
+        "y":38.2,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Alexis Mac Allister"
+      },
+      {
+        "x":96.2,
+        "y":22.2,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Rodrigo Javier De Paul"
+      },
+      {
+        "x":109.5,
+        "y":50.2,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Nicolás Alejandro Tagliafico"
+      },
+      {
+        "x":101.6,
+        "y":28.1,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Enzo Fernandez"
+      },
+      {
+        "x":110.7,
+        "y":42.1,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Lisandro Martínez"
+      },
+      {
+        "x":108.5,
+        "y":35.9,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Cristian Gabriel Romero"
+      },
+      {
+        "x":107.5,
+        "y":22.9,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Gonzalo Ariel Montiel"
+      },
+      {
+        "x":94.3,
+        "y":33.5,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Jhon Adolfo Arias Andrade"
+      },
+      {
+        "x":103.1,
+        "y":46.3,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Richard Rios Montoya"
+      },
+      {
+        "x":95.4,
+        "y":21.3,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Luis Fernando Díaz Marulanda"
+      },
+      {
+        "x":94.3,
+        "y":14.8,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"James David Rodríguez Rubio"
+      }
+    ],
+    "prob_gol_ia":1.8,
+    "diff_xg":-0.4,
+    "melhor_aliado_nome":"Richard Rios Montoya",
+    "prob_gol_se_passe":9.3,
+    "prob_passe_ok":85.6,
+    "dist_passe":11.6,
+    "delta_passe_chute":7.5,
+    "recomendacao_ia":"PASSE"
+  },
+  {
+    "competicao":"Copa América 2024",
+    "match_id":3939973,
+    "jogo":"Uruguay vs Panama",
+    "minuto":18,
+    "time":"Uruguay",
+    "jogador":"Manuel Ugarte Ribeiro",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":103.3,
+    "y":36.1,
+    "end_x":108.3,
+    "end_y":37.7,
+    "dist_gol":17.15,
+    "angulo_gol":13.14,
+    "sob_pressao":0,
+    "pe_direito":1,
+    "pe_esquerdo":0,
+    "def_mais_proximo":5.25,
+    "def_no_cone":6,
+    "gk_dist_gol":5.41,
+    "aliados_na_frente":5,
+    "angulo_abertura_gol":0.4478472423,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":102.9,
+    "xg_statsbomb":8.5,
+    "resultado":"Blocked",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":110.0,
+        "y":47.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Erick Javier Davis Grajales"
+      },
+      {
+        "x":108.3,
+        "y":37.7,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"José Ángel Córdoba Chambers"
+      },
+      {
+        "x":113.0,
+        "y":39.3,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Adalberto Eliécer Carrasquilla Alcázar"
+      },
+      {
+        "x":105.6,
+        "y":27.2,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"José Luis Rodríguez Francis"
+      },
+      {
+        "x":113.8,
+        "y":36.3,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Edgardo Isaac Fariña Wynter"
+      },
+      {
+        "x":119.2,
+        "y":42.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Roderick Alonso Miller Molina"
+      },
+      {
+        "x":118.0,
+        "y":36.2,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Cristian Jesús Martínez"
+      },
+      {
+        "x":114.7,
+        "y":26.4,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Michael Amir Murillo Bermudez"
+      },
+      {
+        "x":114.9,
+        "y":38.2,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Orlando Mosquera"
+      },
+      {
+        "x":102.9,
+        "y":41.9,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Federico Santiago Valverde Dipetta"
+      },
+      {
+        "x":114.0,
+        "y":47.5,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Facundo Pellistri Rebollo"
+      },
+      {
+        "x":111.3,
+        "y":41.4,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Giorgian Daniel De Arrascaeta Benedetti"
+      },
+      {
+        "x":115.9,
+        "y":31.2,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Maximiliano Javier Araújo Vilches"
+      },
+      {
+        "x":114.4,
+        "y":24.6,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Darwin Gabriel Núñez Ribeiro"
+      },
+      {
+        "x":103.7,
+        "y":22.6,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Matías Nicolás Viña Susperreguy"
+      }
+    ],
+    "prob_gol_ia":2.5,
+    "diff_xg":-6.0,
+    "melhor_aliado_nome":"Federico Santiago Valverde Dipetta",
+    "prob_gol_se_passe":9.8,
+    "prob_passe_ok":91.8,
+    "dist_passe":5.8,
+    "delta_passe_chute":7.3,
+    "recomendacao_ia":"PASSE"
+  },
+  {
+    "competicao":"Copa América 2024",
+    "match_id":3939975,
+    "jogo":"Colombia vs Paraguay",
+    "minuto":60,
+    "time":"Paraguay",
+    "jogador":"Mathías Adalberto Villasanti Rolón",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":100.2,
+    "y":50.0,
+    "end_x":120.0,
+    "end_y":40.5,
+    "dist_gol":22.18,
+    "angulo_gol":-26.8,
+    "sob_pressao":0,
+    "pe_direito":1,
+    "pe_esquerdo":0,
+    "def_mais_proximo":6.86,
+    "def_no_cone":3,
+    "gk_dist_gol":1.86,
+    "aliados_na_frente":8,
+    "angulo_abertura_gol":0.3212210937,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":66.54,
+    "xg_statsbomb":2.3,
+    "resultado":"Off T",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":108.8,
+        "y":41.9,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Matías David Espinoza Acosta"
+      },
+      {
+        "x":110.4,
+        "y":38.7,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Alex Adrián Arce Barrios"
+      },
+      {
+        "x":107.7,
+        "y":43.2,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Richard Rios Montoya"
+      },
+      {
+        "x":110.8,
+        "y":37.4,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Daniel Muñoz Mejía"
+      },
+      {
+        "x":118.9,
+        "y":41.5,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Camilo Andrés Vargas Gil"
+      },
+      {
+        "x":93.7,
+        "y":47.8,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Luis Fernando Díaz Marulanda"
+      },
+      {
+        "x":100.1,
+        "y":40.3,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"James David Rodríguez Rubio"
+      },
+      {
+        "x":109.1,
+        "y":57.3,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Davinson Sánchez Mina"
+      },
+      {
+        "x":110.7,
+        "y":51.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Rafael Santos Borré Amaury"
+      },
+      {
+        "x":107.2,
+        "y":50.8,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Johan Andrés Mojica Palacio"
+      },
+      {
+        "x":109.5,
+        "y":50.1,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Jhon Adolfo Arias Andrade"
+      },
+      {
+        "x":107.4,
+        "y":46.5,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Yerry Fernando Mina González"
+      },
+      {
+        "x":109.3,
+        "y":46.1,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Jefferson Andrés Lerma Solís"
+      },
+      {
+        "x":106.1,
+        "y":51.7,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Fabián Cornelio Balbuena González"
+      },
+      {
+        "x":106.0,
+        "y":53.3,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Omar Federico Alderete Fernández"
+      },
+      {
+        "x":104.2,
+        "y":65.8,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Julio César Enciso Espínola"
+      },
+      {
+        "x":103.9,
+        "y":41.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Víctor Gustavo Velázquez Ramos"
+      },
+      {
+        "x":101.3,
+        "y":32.2,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Damián Josué Bobadilla Benítez"
+      },
+      {
+        "x":110.3,
+        "y":31.7,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Ramón Sosa Acosta"
+      }
+    ],
+    "prob_gol_ia":4.5,
+    "diff_xg":2.2,
+    "melhor_aliado_nome":"Ramón Sosa Acosta",
+    "prob_gol_se_passe":11.5,
+    "prob_passe_ok":66.3,
+    "dist_passe":20.9,
+    "delta_passe_chute":7.0,
+    "recomendacao_ia":"PASSE"
+  },
+  {
+    "competicao":"Copa América 2024",
+    "match_id":3939991,
+    "jogo":"Brazil vs Colombia",
+    "minuto":46,
+    "time":"Colombia",
+    "jogador":"Luis Fernando Díaz Marulanda",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":101.0,
+    "y":28.7,
+    "end_x":110.7,
+    "end_y":34.7,
+    "dist_gol":22.11,
+    "angulo_gol":30.74,
+    "sob_pressao":0,
+    "pe_direito":1,
+    "pe_esquerdo":0,
+    "def_mais_proximo":6.92,
+    "def_no_cone":1,
+    "gk_dist_gol":10.3,
+    "aliados_na_frente":1,
+    "angulo_abertura_gol":0.3111208555,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":22.11,
+    "xg_statsbomb":13.9,
+    "resultado":"Saved",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":86.2,
+        "y":26.2,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Jhon Adolfo Arias Andrade"
+      },
+      {
+        "x":89.7,
+        "y":37.1,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"James David Rodríguez Rubio"
+      },
+      {
+        "x":107.8,
+        "y":28.3,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Jhon Andrés Córdoba Copete"
+      },
+      {
+        "x":94.1,
+        "y":28.2,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Danilo Luiz da Silva"
+      },
+      {
+        "x":98.8,
+        "y":35.4,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"João Victor Gomes da Silva"
+      },
+      {
+        "x":110.2,
+        "y":45.2,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Marcos Aoás Corrêa"
+      },
+      {
+        "x":109.9,
+        "y":22.3,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Éder Gabriel Militão"
+      },
+      {
+        "x":110.6,
+        "y":35.8,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Alisson Ramsés Becker"
+      }
+    ],
+    "prob_gol_ia":16.7,
+    "diff_xg":2.8,
+    "melhor_aliado_nome":"Jhon Andrés Córdoba Copete",
+    "prob_gol_se_passe":23.6,
+    "prob_passe_ok":92.6,
+    "dist_passe":6.8,
+    "delta_passe_chute":6.9,
+    "recomendacao_ia":"PASSE"
+  },
+  {
+    "competicao":"Copa 2018",
+    "match_id":7539,
+    "jogo":"Poland vs Senegal",
+    "minuto":59,
+    "time":"Senegal",
+    "jogador":"M'Baye Babacar Niang",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":113.0,
+    "y":40.0,
+    "end_x":120.0,
+    "end_y":39.9,
+    "dist_gol":7.0,
+    "angulo_gol":0.0,
+    "sob_pressao":0,
+    "pe_direito":1,
+    "pe_esquerdo":0,
+    "def_mais_proximo":7.62,
+    "def_no_cone":0,
+    "gk_dist_gol":34.48,
+    "aliados_na_frente":0,
+    "angulo_abertura_gol":1.0382922285,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":0.0,
+    "xg_statsbomb":99.1,
+    "resultado":"Goal",
+    "sucesso":1,
+    "freeze_frame":[
+      {
+        "x":106.0,
+        "y":43.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Jan Bednarek"
+      },
+      {
+        "x":87.0,
+        "y":50.0,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Wojciech Szczęsny"
+      }
+    ],
+    "prob_gol_ia":99.6,
+    "diff_xg":0.5,
+    "melhor_aliado_nome":null,
+    "prob_gol_se_passe":null,
+    "prob_passe_ok":null,
+    "dist_passe":null,
+    "delta_passe_chute":null,
+    "recomendacao_ia":"CHUTE"
+  },
+  {
+    "competicao":"Copa 2018",
+    "match_id":7567,
+    "jogo":"South Korea vs Germany",
+    "minuto":95,
+    "time":"South Korea",
+    "jogador":"Heung-Min Son",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":116.0,
+    "y":32.0,
+    "end_x":120.0,
+    "end_y":44.0,
+    "dist_gol":8.94,
+    "angulo_gol":63.43,
+    "sob_pressao":0,
+    "pe_direito":0,
+    "pe_esquerdo":1,
+    "def_mais_proximo":12.04,
+    "def_no_cone":0,
+    "gk_dist_gol":58.01,
+    "aliados_na_frente":0,
+    "angulo_abertura_gol":0.463647609,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":0.0,
+    "xg_statsbomb":92.3,
+    "resultado":"Goal",
+    "sucesso":1,
+    "freeze_frame":[
+      {
+        "x":62.0,
+        "y":41.0,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Manuel Neuer"
+      },
+      {
+        "x":107.0,
+        "y":40.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Niklas Süle"
+      }
+    ],
+    "prob_gol_ia":92.5,
+    "diff_xg":0.2,
+    "melhor_aliado_nome":null,
+    "prob_gol_se_passe":null,
+    "prob_passe_ok":null,
+    "dist_passe":null,
+    "delta_passe_chute":null,
+    "recomendacao_ia":"CHUTE"
+  },
+  {
+    "competicao":"Copa 2018",
+    "match_id":7583,
+    "jogo":"Brazil vs Mexico",
+    "minuto":87,
+    "time":"Brazil",
+    "jogador":"Roberto Firmino Barbosa de Oliveira",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":119.0,
+    "y":43.0,
+    "end_x":120.0,
+    "end_y":40.3,
+    "dist_gol":3.16,
+    "angulo_gol":-71.57,
+    "sob_pressao":0,
+    "pe_direito":1,
+    "pe_esquerdo":0,
+    "def_mais_proximo":2.83,
+    "def_no_cone":0,
+    "gk_dist_gol":5.83,
+    "aliados_na_frente":1,
+    "angulo_abertura_gol":2.2142974356,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":0.0,
+    "xg_statsbomb":92.2,
+    "resultado":"Goal",
+    "sucesso":1,
+    "freeze_frame":[
+      {
+        "x":104.0,
+        "y":25.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Miguel Arturo Layún Prado"
+      },
+      {
+        "x":102.0,
+        "y":29.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Hugo Ayala Castro"
+      },
+      {
+        "x":106.0,
+        "y":39.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Fernando Luiz Roza"
+      },
+      {
+        "x":120.0,
+        "y":32.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Neymar da Silva Santos Junior"
+      },
+      {
+        "x":119.0,
+        "y":30.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"José Andrés Guardado Hernández"
+      },
+      {
+        "x":115.0,
+        "y":37.0,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Francisco Guillermo Ochoa Magaña"
+      },
+      {
+        "x":117.0,
+        "y":41.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Carlos Joel Salcedo Hernández"
+      },
+      {
+        "x":114.0,
+        "y":43.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Jesús Daniel Gallardo Vasconcelos"
+      }
+    ],
+    "prob_gol_ia":91.2,
+    "diff_xg":-1.0,
+    "melhor_aliado_nome":null,
+    "prob_gol_se_passe":null,
+    "prob_passe_ok":null,
+    "dist_passe":null,
+    "delta_passe_chute":null,
+    "recomendacao_ia":"CHUTE"
+  },
+  {
+    "competicao":"Copa 2018",
+    "match_id":7552,
+    "jogo":"Belgium vs Tunisia",
+    "minuto":50,
+    "time":"Belgium",
+    "jogador":"Eden Hazard",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":109.0,
+    "y":38.0,
+    "end_x":120.0,
+    "end_y":37.6,
+    "dist_gol":11.18,
+    "angulo_gol":10.3,
+    "sob_pressao":0,
+    "pe_direito":0,
+    "pe_esquerdo":1,
+    "def_mais_proximo":3.16,
+    "def_no_cone":0,
+    "gk_dist_gol":17.46,
+    "aliados_na_frente":0,
+    "angulo_abertura_gol":0.6792002215,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":0.0,
+    "xg_statsbomb":97.9,
+    "resultado":"Goal",
+    "sucesso":1,
+    "freeze_frame":[
+      {
+        "x":103.0,
+        "y":36.0,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Farouk Ben Mustapha"
+      },
+      {
+        "x":110.0,
+        "y":43.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Yohan Benalouane"
+      },
+      {
+        "x":110.0,
+        "y":35.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Hamdi Nagguez"
+      }
+    ],
+    "prob_gol_ia":89.2,
+    "diff_xg":-8.7,
+    "melhor_aliado_nome":null,
+    "prob_gol_se_passe":null,
+    "prob_passe_ok":null,
+    "dist_passe":null,
+    "delta_passe_chute":null,
+    "recomendacao_ia":"CHUTE"
+  },
+  {
+    "competicao":"Copa 2018",
+    "match_id":7569,
+    "jogo":"Panama vs Tunisia",
+    "minuto":65,
+    "time":"Tunisia",
+    "jogador":"Wahbi Khazri",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":117.0,
+    "y":43.0,
+    "end_x":120.0,
+    "end_y":40.3,
+    "dist_gol":4.24,
+    "angulo_gol":-45.0,
+    "sob_pressao":0,
+    "pe_direito":1,
+    "pe_esquerdo":0,
+    "def_mais_proximo":3.16,
+    "def_no_cone":0,
+    "gk_dist_gol":8.94,
+    "aliados_na_frente":0,
+    "angulo_abertura_gol":1.4876550949,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":0.0,
+    "xg_statsbomb":76.3,
+    "resultado":"Goal",
+    "sucesso":1,
+    "freeze_frame":[
+      {
+        "x":105.0,
+        "y":29.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Harold Oshkaly Cummings Segura"
+      },
+      {
+        "x":113.0,
+        "y":29.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Adolfo Abdiel Machado"
+      },
+      {
+        "x":112.0,
+        "y":46.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"José Luis Rodríguez Francis"
+      },
+      {
+        "x":104.0,
+        "y":33.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Gabriel Enrique Gómez Girón"
+      },
+      {
+        "x":104.0,
+        "y":37.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Ricardo Guardia Avila"
+      },
+      {
+        "x":104.0,
+        "y":35.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Naïm Sliti"
+      },
+      {
+        "x":110.0,
+        "y":42.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Fakhreddine Ben Youssef"
+      },
+      {
+        "x":109.0,
+        "y":26.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Anice Badri"
+      },
+      {
+        "x":114.0,
+        "y":32.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Oussama Haddadi"
+      },
+      {
+        "x":116.0,
+        "y":34.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Fidel Escobar Mendieta"
+      },
+      {
+        "x":116.0,
+        "y":32.0,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Jaime Manuel Penedo Cano"
+      },
+      {
+        "x":118.0,
+        "y":40.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Luis Carlos Ovalle Victoria"
+      }
+    ],
+    "prob_gol_ia":89.2,
+    "diff_xg":12.9,
+    "melhor_aliado_nome":null,
+    "prob_gol_se_passe":null,
+    "prob_passe_ok":null,
+    "dist_passe":null,
+    "delta_passe_chute":null,
+    "recomendacao_ia":"CHUTE"
+  },
+  {
+    "competicao":"Copa 2018",
+    "match_id":7548,
+    "jogo":"Brazil vs Costa Rica",
+    "minuto":96,
+    "time":"Brazil",
+    "jogador":"Neymar da Silva Santos Junior",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":115.0,
+    "y":42.0,
+    "end_x":120.0,
+    "end_y":36.6,
+    "dist_gol":5.39,
+    "angulo_gol":-21.8,
+    "sob_pressao":0,
+    "pe_direito":0,
+    "pe_esquerdo":1,
+    "def_mais_proximo":5.0,
+    "def_no_cone":0,
+    "gk_dist_gol":6.4,
+    "aliados_na_frente":0,
+    "angulo_abertura_gol":1.2565644277,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":0.0,
+    "xg_statsbomb":83.8,
+    "resultado":"Goal",
+    "sucesso":1,
+    "freeze_frame":[
+      {
+        "x":116.0,
+        "y":45.0,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Keylor Navas Gamboa"
+      },
+      {
+        "x":112.0,
+        "y":47.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Bryan Oviedo"
+      },
+      {
+        "x":108.0,
+        "y":43.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Yeltsin Ignacio Tejeda Valverde"
+      },
+      {
+        "x":115.0,
+        "y":48.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Francisco Javier Calvo Quesada"
+      },
+      {
+        "x":109.0,
+        "y":34.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Giancarlo González Castro"
+      },
+      {
+        "x":109.0,
+        "y":33.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Roberto Firmino Barbosa de Oliveira"
+      },
+      {
+        "x":111.0,
+        "y":39.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Johnny Acosta Zamora"
+      },
+      {
+        "x":115.0,
+        "y":52.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Douglas Costa de Souza"
+      }
+    ],
+    "prob_gol_ia":86.9,
+    "diff_xg":3.1,
+    "melhor_aliado_nome":null,
+    "prob_gol_se_passe":null,
+    "prob_passe_ok":null,
+    "dist_passe":null,
+    "delta_passe_chute":null,
+    "recomendacao_ia":"CHUTE"
+  },
+  {
+    "competicao":"Copa 2018",
+    "match_id":7535,
+    "jogo":"Costa Rica vs Serbia",
+    "minuto":75,
+    "time":"Serbia",
+    "jogador":"Filip Kostić",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":118.0,
+    "y":42.0,
+    "end_x":112.0,
+    "end_y":45.0,
+    "dist_gol":2.83,
+    "angulo_gol":-45.0,
+    "sob_pressao":0,
+    "pe_direito":1,
+    "pe_esquerdo":0,
+    "def_mais_proximo":4.47,
+    "def_no_cone":0,
+    "gk_dist_gol":5.39,
+    "aliados_na_frente":0,
+    "angulo_abertura_gol":2.0344439358,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":0.0,
+    "xg_statsbomb":89.5,
+    "resultado":"Wayward",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":115.0,
+        "y":37.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Giancarlo González Castro"
+      },
+      {
+        "x":115.0,
+        "y":32.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Cristian Gamboa Luna"
+      },
+      {
+        "x":118.0,
+        "y":45.0,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Keylor Navas Gamboa"
+      },
+      {
+        "x":116.0,
+        "y":53.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Francisco Javier Calvo Quesada"
+      },
+      {
+        "x":115.0,
+        "y":57.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Dušan Tadić"
+      },
+      {
+        "x":108.0,
+        "y":38.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Sergej Milinković-Savić"
+      },
+      {
+        "x":107.0,
+        "y":42.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Aleksandar Mitrović"
+      },
+      {
+        "x":109.0,
+        "y":41.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Celso Borges Mora"
+      },
+      {
+        "x":114.0,
+        "y":45.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Johnny Acosta Zamora"
+      },
+      {
+        "x":114.0,
+        "y":40.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Óscar Esau Duarte Gaitán"
+      }
+    ],
+    "prob_gol_ia":86.5,
+    "diff_xg":-3.0,
+    "melhor_aliado_nome":null,
+    "prob_gol_se_passe":null,
+    "prob_passe_ok":null,
+    "dist_passe":null,
+    "delta_passe_chute":null,
+    "recomendacao_ia":"CHUTE"
+  },
+  {
+    "competicao":"Copa 2018",
+    "match_id":7546,
+    "jogo":"France vs Peru",
+    "minuto":33,
+    "time":"France",
+    "jogador":"Kylian Mbappé Lottin",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":119.0,
+    "y":41.0,
+    "end_x":120.0,
+    "end_y":40.5,
+    "dist_gol":1.41,
+    "angulo_gol":-45.0,
+    "sob_pressao":0,
+    "pe_direito":1,
+    "pe_esquerdo":0,
+    "def_mais_proximo":5.0,
+    "def_no_cone":0,
+    "gk_dist_gol":3.61,
+    "aliados_na_frente":0,
+    "angulo_abertura_gol":2.6224465393,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":0.0,
+    "xg_statsbomb":92.9,
+    "resultado":"Goal",
+    "sucesso":1,
+    "freeze_frame":[
+      {
+        "x":106.0,
+        "y":34.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Paul Pogba"
+      },
+      {
+        "x":99.0,
+        "y":48.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Antoine Griezmann"
+      },
+      {
+        "x":113.0,
+        "y":26.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Olivier Giroud"
+      },
+      {
+        "x":104.0,
+        "y":32.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Pedro Jesús Aquino Sánchez"
+      },
+      {
+        "x":110.0,
+        "y":24.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Luis Jan Piers Advíncula Castrillón"
+      },
+      {
+        "x":114.0,
+        "y":26.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Alberto Junior Rodríguez Valdelomar"
+      },
+      {
+        "x":113.0,
+        "y":36.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Christian Guillermo Martín Ramos Garagay"
+      },
+      {
+        "x":117.0,
+        "y":38.0,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Pedro David Gallese Quiróz"
+      },
+      {
+        "x":114.0,
+        "y":41.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Miguel Ángel Trauco Saavedra"
+      }
+    ],
+    "prob_gol_ia":85.7,
+    "diff_xg":-7.2,
+    "melhor_aliado_nome":null,
+    "prob_gol_se_passe":null,
+    "prob_passe_ok":null,
+    "dist_passe":null,
+    "delta_passe_chute":null,
+    "recomendacao_ia":"CHUTE"
+  },
+  {
+    "competicao":"Copa 2018",
+    "match_id":8655,
+    "jogo":"France vs Belgium",
+    "minuto":38,
+    "time":"France",
+    "jogador":"Benjamin Pavard",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":114.0,
+    "y":53.0,
+    "end_x":117.0,
+    "end_y":37.4,
+    "dist_gol":14.32,
+    "angulo_gol":-65.22,
+    "sob_pressao":0,
+    "pe_direito":1,
+    "pe_esquerdo":0,
+    "def_mais_proximo":3.61,
+    "def_no_cone":1,
+    "gk_dist_gol":7.62,
+    "aliados_na_frente":0,
+    "angulo_abertura_gol":0.2487099891,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":14.32,
+    "xg_statsbomb":7.4,
+    "resultado":"Saved",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":112.0,
+        "y":40.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Toby Alderweireld"
+      },
+      {
+        "x":113.0,
+        "y":48.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Vincent Kompany"
+      },
+      {
+        "x":107.0,
+        "y":44.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Antoine Griezmann"
+      },
+      {
+        "x":107.0,
+        "y":38.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Olivier Giroud"
+      },
+      {
+        "x":109.0,
+        "y":36.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Nacer Chadli"
+      },
+      {
+        "x":99.0,
+        "y":49.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Marouane Fellaini-Bakkioui"
+      },
+      {
+        "x":104.0,
+        "y":52.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Kylian Mbappé Lottin"
+      },
+      {
+        "x":106.0,
+        "y":53.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Mousa Sidi Yaya Dembélé"
+      },
+      {
+        "x":101.0,
+        "y":56.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Axel Witsel"
+      },
+      {
+        "x":104.0,
+        "y":59.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Eden Hazard"
+      },
+      {
+        "x":111.0,
+        "y":55.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Jan Vertonghen"
+      },
+      {
+        "x":117.0,
+        "y":47.0,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Thibaut Courtois"
+      }
+    ],
+    "prob_gol_ia":7.8,
+    "diff_xg":0.4,
+    "melhor_aliado_nome":"Antoine Griezmann",
+    "prob_gol_se_passe":32.4,
+    "prob_passe_ok":70.3,
+    "dist_passe":11.4,
+    "delta_passe_chute":24.6,
+    "recomendacao_ia":"PASSE"
+  },
+  {
+    "competicao":"Copa 2018",
+    "match_id":7537,
+    "jogo":"Tunisia vs England",
+    "minuto":42,
+    "time":"England",
+    "jogador":"Jesse Lingard",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":106.0,
+    "y":41.0,
+    "end_x":113.0,
+    "end_y":41.0,
+    "dist_gol":14.04,
+    "angulo_gol":-4.09,
+    "sob_pressao":0,
+    "pe_direito":0,
+    "pe_esquerdo":1,
+    "def_mais_proximo":3.16,
+    "def_no_cone":3,
+    "gk_dist_gol":2.24,
+    "aliados_na_frente":4,
+    "angulo_abertura_gol":0.5541172736,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":42.12,
+    "xg_statsbomb":13.1,
+    "resultado":"Blocked",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":115.0,
+        "y":34.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Harry Kane"
+      },
+      {
+        "x":112.0,
+        "y":51.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Ellyes Joris Skhiri"
+      },
+      {
+        "x":108.0,
+        "y":50.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Fakhreddine Ben Youssef"
+      },
+      {
+        "x":112.0,
+        "y":52.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Harry Maguire"
+      },
+      {
+        "x":115.0,
+        "y":45.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"John Stones"
+      },
+      {
+        "x":116.0,
+        "y":41.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Syam Ben Youssef"
+      },
+      {
+        "x":115.0,
+        "y":44.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Yassine Meriah"
+      },
+      {
+        "x":112.0,
+        "y":41.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Dylan Daniel Mahmoud Bronn"
+      },
+      {
+        "x":116.0,
+        "y":39.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Raheem Sterling"
+      },
+      {
+        "x":104.0,
+        "y":56.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Bamidele Alli"
+      },
+      {
+        "x":98.0,
+        "y":34.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Jordan Brian Henderson"
+      },
+      {
+        "x":91.0,
+        "y":30.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Anice Badri"
+      },
+      {
+        "x":93.0,
+        "y":40.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Wahbi Khazri"
+      },
+      {
+        "x":104.0,
+        "y":47.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Ali Maâloul"
+      },
+      {
+        "x":103.0,
+        "y":40.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Ferjani Sassi"
+      },
+      {
+        "x":118.0,
+        "y":41.0,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Farouk Ben Mustapha"
+      }
+    ],
+    "prob_gol_ia":10.0,
+    "diff_xg":-3.1,
+    "melhor_aliado_nome":"Harry Kane",
+    "prob_gol_se_passe":29.0,
+    "prob_passe_ok":77.5,
+    "dist_passe":11.4,
+    "delta_passe_chute":19.0,
+    "recomendacao_ia":"PASSE"
+  },
+  {
+    "competicao":"Copa 2018",
+    "match_id":7569,
+    "jogo":"Panama vs Tunisia",
+    "minuto":45,
+    "time":"Tunisia",
+    "jogador":"Wahbi Khazri",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":105.0,
+    "y":54.0,
+    "end_x":110.0,
+    "end_y":51.0,
+    "dist_gol":20.52,
+    "angulo_gol":-43.03,
+    "sob_pressao":0,
+    "pe_direito":1,
+    "pe_esquerdo":0,
+    "def_mais_proximo":5.66,
+    "def_no_cone":1,
+    "gk_dist_gol":5.39,
+    "aliados_na_frente":1,
+    "angulo_abertura_gol":0.2880554471,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":20.52,
+    "xg_statsbomb":4.8,
+    "resultado":"Blocked",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":95.0,
+        "y":59.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Fakhreddine Ben Youssef"
+      },
+      {
+        "x":118.0,
+        "y":52.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Hamdi Nagguez"
+      },
+      {
+        "x":91.0,
+        "y":24.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Oussama Haddadi"
+      },
+      {
+        "x":103.0,
+        "y":41.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Naïm Sliti"
+      },
+      {
+        "x":96.0,
+        "y":22.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"José Luis Rodríguez Francis"
+      },
+      {
+        "x":88.0,
+        "y":40.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Aníbal Cesis Godoy"
+      },
+      {
+        "x":99.0,
+        "y":62.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Ricardo Guardia Avila"
+      },
+      {
+        "x":101.0,
+        "y":50.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Gabriel Enrique Gómez Girón"
+      },
+      {
+        "x":106.0,
+        "y":33.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Adolfo Abdiel Machado"
+      },
+      {
+        "x":111.0,
+        "y":46.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Román Aureliano Torres Morcillo"
+      },
+      {
+        "x":112.0,
+        "y":50.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Fidel Escobar Mendieta"
+      },
+      {
+        "x":114.0,
+        "y":54.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Luis Carlos Ovalle Victoria"
+      },
+      {
+        "x":118.0,
+        "y":45.0,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Jaime Manuel Penedo Cano"
+      }
+    ],
+    "prob_gol_ia":4.9,
+    "diff_xg":0.1,
+    "melhor_aliado_nome":"Naïm Sliti",
+    "prob_gol_se_passe":20.4,
+    "prob_passe_ok":76.5,
+    "dist_passe":13.2,
+    "delta_passe_chute":15.5,
+    "recomendacao_ia":"PASSE"
+  },
+  {
+    "competicao":"Copa 2018",
+    "match_id":7570,
+    "jogo":"England vs Belgium",
+    "minuto":26,
+    "time":"Belgium",
+    "jogador":"Michy Batshuayi Tunga",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":109.0,
+    "y":55.0,
+    "end_x":111.0,
+    "end_y":52.0,
+    "dist_gol":18.6,
+    "angulo_gol":-53.75,
+    "sob_pressao":0,
+    "pe_direito":1,
+    "pe_esquerdo":0,
+    "def_mais_proximo":2.83,
+    "def_no_cone":2,
+    "gk_dist_gol":5.1,
+    "aliados_na_frente":0,
+    "angulo_abertura_gol":0.2606023917,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":37.2,
+    "xg_statsbomb":3.8,
+    "resultado":"Blocked",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":101.0,
+        "y":51.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Eric Dier"
+      },
+      {
+        "x":84.0,
+        "y":41.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Youri Tielemans"
+      },
+      {
+        "x":100.0,
+        "y":56.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Adnan Januzaj"
+      },
+      {
+        "x":108.0,
+        "y":63.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Nacer Chadli"
+      },
+      {
+        "x":98.0,
+        "y":56.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Fabian Delph"
+      },
+      {
+        "x":104.0,
+        "y":45.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Marouane Fellaini-Bakkioui"
+      },
+      {
+        "x":105.0,
+        "y":28.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Thorgan Hazard"
+      },
+      {
+        "x":88.0,
+        "y":37.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Ruben Loftus-Cheek"
+      },
+      {
+        "x":95.0,
+        "y":65.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Danny Rose"
+      },
+      {
+        "x":109.0,
+        "y":37.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Trent Alexander-Arnold"
+      },
+      {
+        "x":110.0,
+        "y":47.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Phil Jones"
+      },
+      {
+        "x":111.0,
+        "y":53.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"John Stones"
+      },
+      {
+        "x":110.0,
+        "y":50.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Gary Cahill"
+      },
+      {
+        "x":119.0,
+        "y":45.0,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Jordan Pickford"
+      }
+    ],
+    "prob_gol_ia":3.2,
+    "diff_xg":-0.6,
+    "melhor_aliado_nome":"Marouane Fellaini-Bakkioui",
+    "prob_gol_se_passe":17.4,
+    "prob_passe_ok":74.2,
+    "dist_passe":11.2,
+    "delta_passe_chute":14.2,
+    "recomendacao_ia":"PASSE"
+  },
+  {
+    "competicao":"Copa 2018",
+    "match_id":7543,
+    "jogo":"Iran vs Spain",
+    "minuto":3,
+    "time":"Spain",
+    "jogador":"Daniel Carvajal Ramos",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":101.0,
+    "y":62.0,
+    "end_x":120.0,
+    "end_y":45.4,
+    "dist_gol":29.07,
+    "angulo_gol":-49.18,
+    "sob_pressao":0,
+    "pe_direito":1,
+    "pe_esquerdo":0,
+    "def_mais_proximo":7.81,
+    "def_no_cone":2,
+    "gk_dist_gol":4.0,
+    "aliados_na_frente":4,
+    "angulo_abertura_gol":0.1813392251,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":58.14,
+    "xg_statsbomb":0.6,
+    "resultado":"Off T",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":102.0,
+        "y":27.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Francisco Román Alarcón Suárez"
+      },
+      {
+        "x":115.0,
+        "y":47.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Seyed Majid Hosseini"
+      },
+      {
+        "x":107.0,
+        "y":57.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Karim Ansarifard"
+      },
+      {
+        "x":114.0,
+        "y":44.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Morteza Pouraliganji"
+      },
+      {
+        "x":120.0,
+        "y":44.0,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Alireza Safar Beiranvand"
+      },
+      {
+        "x":112.0,
+        "y":42.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Saeid Ezatolahi Afagh"
+      },
+      {
+        "x":111.0,
+        "y":53.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Lucas Vázquez Iglesias"
+      },
+      {
+        "x":113.0,
+        "y":51.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Ehsan Hajsafi"
+      },
+      {
+        "x":98.0,
+        "y":34.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Sardar Azmoun"
+      },
+      {
+        "x":100.0,
+        "y":49.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Vahid Amiri"
+      },
+      {
+        "x":105.0,
+        "y":40.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"David Josué Jiménez Silva"
+      },
+      {
+        "x":94.0,
+        "y":48.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Sergio Busquets i Burgos"
+      },
+      {
+        "x":104.0,
+        "y":49.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Diego da Silva Costa"
+      }
+    ],
+    "prob_gol_ia":1.1,
+    "diff_xg":0.5,
+    "melhor_aliado_nome":"David Josué Jiménez Silva",
+    "prob_gol_se_passe":14.9,
+    "prob_passe_ok":65.2,
+    "dist_passe":22.4,
+    "delta_passe_chute":13.8,
+    "recomendacao_ia":"PASSE"
+  },
+  {
+    "competicao":"Copa 2018",
+    "match_id":7569,
+    "jogo":"Panama vs Tunisia",
+    "minuto":95,
+    "time":"Panama",
+    "jogador":"Edgar Yoel Bárcenas Herrera",
+    "tipo_chute":"Free Kick",
+    "eh_penalti":0,
+    "x":94.0,
+    "y":50.0,
+    "end_x":117.0,
+    "end_y":43.2,
+    "dist_gol":27.86,
+    "angulo_gol":-21.04,
+    "sob_pressao":0,
+    "pe_direito":1,
+    "pe_esquerdo":0,
+    "def_mais_proximo":13.04,
+    "def_no_cone":3,
+    "gk_dist_gol":2.83,
+    "aliados_na_frente":8,
+    "angulo_abertura_gol":0.2671425209,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":83.58,
+    "xg_statsbomb":5.2,
+    "resultado":"Saved",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":107.0,
+        "y":46.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Oussama Haddadi"
+      },
+      {
+        "x":107.0,
+        "y":48.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Rami Bedoui"
+      },
+      {
+        "x":107.0,
+        "y":47.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Fakhreddine Ben Youssef"
+      },
+      {
+        "x":107.0,
+        "y":49.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Hamdi Nagguez"
+      },
+      {
+        "x":108.0,
+        "y":50.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Ahmed Khalil"
+      },
+      {
+        "x":107.0,
+        "y":52.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Anice Badri"
+      },
+      {
+        "x":104.0,
+        "y":43.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Luis Carlos Ovalle Victoria"
+      },
+      {
+        "x":105.0,
+        "y":44.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"José Luis Rodríguez Francis"
+      },
+      {
+        "x":106.0,
+        "y":44.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Gabriel Enrique Gómez Girón"
+      },
+      {
+        "x":108.0,
+        "y":42.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Yassine Meriah"
+      },
+      {
+        "x":107.0,
+        "y":43.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Luis Carlos Tejada Hansell"
+      },
+      {
+        "x":107.0,
+        "y":53.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Adolfo Abdiel Machado"
+      },
+      {
+        "x":106.0,
+        "y":33.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Bassem Srarfi"
+      },
+      {
+        "x":105.0,
+        "y":30.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Ghilane Chalali"
+      },
+      {
+        "x":118.0,
+        "y":42.0,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Aymen Mathlouthi"
+      },
+      {
+        "x":105.0,
+        "y":25.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Ellyes Joris Skhiri"
+      },
+      {
+        "x":105.0,
+        "y":23.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Aníbal Cesis Godoy"
+      },
+      {
+        "x":107.0,
+        "y":27.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Abdiel Arroyo Molinar"
+      },
+      {
+        "x":105.0,
+        "y":32.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Harold Oshkaly Cummings Segura"
+      },
+      {
+        "x":87.0,
+        "y":57.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Fidel Escobar Mendieta"
+      }
+    ],
+    "prob_gol_ia":6.0,
+    "diff_xg":0.8,
+    "melhor_aliado_nome":"Fidel Escobar Mendieta",
+    "prob_gol_se_passe":19.0,
+    "prob_passe_ok":90.9,
+    "dist_passe":9.9,
+    "delta_passe_chute":13.0,
+    "recomendacao_ia":"PASSE"
+  },
+  {
+    "competicao":"Copa 2018",
+    "match_id":7559,
+    "jogo":"Saudi Arabia vs Egypt",
+    "minuto":40,
+    "time":"Saudi Arabia",
+    "jogador":"Abdullah Ibrahim Otayf",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":104.0,
+    "y":45.0,
+    "end_x":108.0,
+    "end_y":44.0,
+    "dist_gol":16.76,
+    "angulo_gol":-17.35,
+    "sob_pressao":0,
+    "pe_direito":1,
+    "pe_esquerdo":0,
+    "def_mais_proximo":6.4,
+    "def_no_cone":4,
+    "gk_dist_gol":3.61,
+    "aliados_na_frente":6,
+    "angulo_abertura_gol":0.4499706503,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":67.04,
+    "xg_statsbomb":11.2,
+    "resultado":"Blocked",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":110.0,
+        "y":39.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Ahmed Fathy Abdel Meneim Ibrahim"
+      },
+      {
+        "x":119.0,
+        "y":38.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Ali Gabr"
+      },
+      {
+        "x":116.0,
+        "y":41.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Ahmed Elsayed Ali Elsayed Hegazy"
+      },
+      {
+        "x":111.0,
+        "y":34.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Marwan Mohsen"
+      },
+      {
+        "x":111.0,
+        "y":22.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Mohamed Abdul Shafy Sayed Abouezeid"
+      },
+      {
+        "x":106.0,
+        "y":33.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Mahmoud Ibrahim Hassan"
+      },
+      {
+        "x":111.0,
+        "y":43.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Tarek Hamed"
+      },
+      {
+        "x":109.0,
+        "y":41.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Mohamed Naser Elsayed Elneny"
+      },
+      {
+        "x":117.0,
+        "y":38.0,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Essam Kamal Tawfik El Hadary"
+      },
+      {
+        "x":97.0,
+        "y":44.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Mohamed Salah"
+      },
+      {
+        "x":105.0,
+        "y":39.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Motaz Ali Hassan Hawsawi"
+      },
+      {
+        "x":114.0,
+        "y":30.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Salman Mohammed Al Faraj"
+      },
+      {
+        "x":115.0,
+        "y":34.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Osama Abdulrezag Hawsawi"
+      },
+      {
+        "x":111.0,
+        "y":50.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Hussain Al Mogahwi"
+      },
+      {
+        "x":113.0,
+        "y":48.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Fahad Mosaed Al Muwallad Al Harbi"
+      },
+      {
+        "x":120.0,
+        "y":11.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Hattan Babhir"
+      },
+      {
+        "x":95.0,
+        "y":43.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Mohammed Al Burayk"
+      }
+    ],
+    "prob_gol_ia":8.0,
+    "diff_xg":-3.2,
+    "melhor_aliado_nome":"Fahad Mosaed Al Muwallad Al Harbi",
+    "prob_gol_se_passe":20.5,
+    "prob_passe_ok":84.5,
+    "dist_passe":9.5,
+    "delta_passe_chute":12.5,
+    "recomendacao_ia":"PASSE"
+  },
+  {
+    "competicao":"Copa 2018",
+    "match_id":8650,
+    "jogo":"Brazil vs Belgium",
+    "minuto":74,
+    "time":"Brazil",
+    "jogador":"Neymar da Silva Santos Junior",
+    "tipo_chute":"Open Play",
+    "eh_penalti":0,
+    "x":109.0,
+    "y":45.0,
+    "end_x":114.0,
+    "end_y":43.0,
+    "dist_gol":12.08,
+    "angulo_gol":-24.44,
+    "sob_pressao":0,
+    "pe_direito":1,
+    "pe_esquerdo":0,
+    "def_mais_proximo":4.12,
+    "def_no_cone":2,
+    "gk_dist_gol":4.24,
+    "aliados_na_frente":3,
+    "angulo_abertura_gol":0.5950696237,
+    "eh_cabeca_outro":0,
+    "dist_x_cone":24.16,
+    "xg_statsbomb":15.5,
+    "resultado":"Blocked",
+    "sucesso":0,
+    "freeze_frame":[
+      {
+        "x":111.0,
+        "y":34.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Philippe Coutinho Correia"
+      },
+      {
+        "x":111.0,
+        "y":41.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Renato Soares de Oliveira Augusto"
+      },
+      {
+        "x":116.0,
+        "y":56.0,
+        "aliado":true,
+        "goleiro":false,
+        "nome":"Douglas Costa de Souza"
+      },
+      {
+        "x":114.0,
+        "y":53.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Jan Vertonghen"
+      },
+      {
+        "x":117.0,
+        "y":51.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Vincent Kompany"
+      },
+      {
+        "x":114.0,
+        "y":40.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Thomas Meunier"
+      },
+      {
+        "x":117.0,
+        "y":43.0,
+        "aliado":false,
+        "goleiro":true,
+        "nome":"Thibaut Courtois"
+      },
+      {
+        "x":105.0,
+        "y":43.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Marouane Fellaini-Bakkioui"
+      },
+      {
+        "x":105.0,
+        "y":46.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Axel Witsel"
+      },
+      {
+        "x":110.0,
+        "y":49.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Nacer Chadli"
+      },
+      {
+        "x":114.0,
+        "y":44.0,
+        "aliado":false,
+        "goleiro":false,
+        "nome":"Toby Alderweireld"
+      }
+    ],
+    "prob_gol_ia":18.0,
+    "diff_xg":2.5,
+    "melhor_aliado_nome":"Philippe Coutinho Correia",
+    "prob_gol_se_passe":29.5,
+    "prob_passe_ok":82.1,
+    "dist_passe":11.2,
+    "delta_passe_chute":11.5,
+    "recomendacao_ia":"PASSE"
+  }
+]

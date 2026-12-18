@@ -1,0 +1,1033 @@
+﻿minuto,time,jogador,tipo,x,y,dist_gol,angulo_gol,parte_corpo,sob_pressao,xg_statsbomb,resultado,sucesso
+0,South Korea,Gue-Sung Cho,Pass,60.0,40.0,60.0,0.0,Destro (Direito),0,0.0,Complete,1
+0,South Korea,Woo-Young Jung,Pass,39.7,30.0,80.92,7.1,Destro (Direito),0,0.0,Complete,1
+0,South Korea,Young-Gwon Kim,Pass,37.4,8.9,88.26,20.63,Canhoto (Esquerdo),0,0.0,Complete,1
+0,South Korea,Jin-Su Kim,Pass,42.1,3.4,86.07,25.17,Canhoto (Esquerdo),0,0.0,Complete,1
+0,South Korea,Young-Gwon Kim,Pass,30.6,4.1,96.34,21.88,Canhoto (Esquerdo),0,0.0,Complete,1
+0,South Korea,Heung-Min Son,Pass,57.6,21.3,65.14,16.68,Destro (Direito),1,0.0,Complete,1
+0,South Korea,Kang-In Lee,Pass,62.1,10.3,65.07,27.16,Canhoto (Esquerdo),0,0.0,Incomplete,0
+0,South Korea,Kang-In Lee,Pass,70.1,33.0,50.39,7.99,Destro (Direito),0,0.0,Complete,1
+0,South Korea,Woo-Young Jung,Pass,65.1,29.3,55.93,11.03,Destro (Direito),0,0.0,Complete,1
+0,South Korea,In-Beom Hwang,Pass,63.7,38.0,56.34,2.03,Canhoto (Esquerdo),0,0.0,Complete,1
+0,South Korea,Kyung-Won Kwon,Pass,48.1,59.3,74.45,-15.03,Canhoto (Esquerdo),0,0.0,Complete,1
+0,South Korea,Moon-Hwan Kim,Pass,52.2,69.6,73.98,-23.59,Destro (Direito),0,0.0,Complete,1
+0,South Korea,Kyung-Won Kwon,Pass,33.9,59.4,88.26,-12.7,Canhoto (Esquerdo),0,0.0,Complete,1
+0,South Korea,Young-Gwon Kim,Pass,43.5,9.9,82.21,21.48,Canhoto (Esquerdo),0,0.0,Complete,1
+0,South Korea,Kang-In Lee,Pass,55.3,14.9,69.4,21.2,Canhoto (Esquerdo),0,0.0,Complete,1
+0,South Korea,Young-Gwon Kim,Pass,46.0,8.0,80.62,23.39,Canhoto (Esquerdo),0,0.0,Complete,1
+0,South Korea,Seung-Gyu Kim,Pass,14.5,28.3,106.15,6.33,Destro (Direito),0,0.0,Complete,1
+1,South Korea,Young-Gwon Kim,Pass,33.4,3.1,94.13,23.08,Canhoto (Esquerdo),0,0.0,Complete,1
+1,South Korea,Woo-Young Jung,Pass,28.3,12.8,95.65,16.52,Destro (Direito),0,0.0,Complete,1
+1,South Korea,Young-Gwon Kim,Pass,39.5,2.3,88.89,25.09,Canhoto (Esquerdo),0,0.0,Complete,1
+1,South Korea,Jae-Sung Lee,Pass,93.5,28.2,29.01,24.0,Canhoto (Esquerdo),0,0.0,Complete,1
+1,South Korea,Heung-Min Son,Pass,112.3,71.3,32.23,-76.18,Destro (Direito),0,0.0,Complete,1
+1,South Korea,Moon-Hwan Kim,Pass,98.0,72.3,39.08,-55.74,Destro (Direito),0,0.0,Complete,1
+1,South Korea,In-Beom Hwang,Pass,92.0,67.5,39.25,-44.48,Destro (Direito),1,0.0,Unknown,0
+1,Portugal,João Pedro Cavaco Cancelo,Pass,17.5,16.1,105.25,13.13,Destro (Direito),1,0.0,Unknown,0
+1,Portugal,Rúben Diogo Da Silva Neves,Pass,19.3,16.6,103.38,13.08,Destro (Direito),0,0.0,Complete,1
+1,Portugal,José Diogo Dalot Teixeira,Pass,30.9,69.8,93.95,-18.49,Destro (Direito),0,0.0,Complete,1
+1,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,27.6,27.4,93.26,7.77,Destro (Direito),0,0.0,Complete,1
+1,Portugal,João Pedro Cavaco Cancelo,Pass,36.8,16.6,86.43,15.71,Destro (Direito),0,0.0,Complete,1
+1,Portugal,Vitor Machado Ferreira,Pass,46.9,9.6,79.17,22.58,Destro (Direito),1,0.0,Complete,1
+1,Portugal,João Pedro Cavaco Cancelo,Pass,32.8,14.2,90.94,16.48,Destro (Direito),0,0.0,Complete,1
+1,Portugal,Rúben Diogo Da Silva Neves,Pass,38.1,50.8,82.61,-7.51,Destro (Direito),0,0.0,Complete,1
+1,Portugal,Kléper Laveran Lima Ferreira,Pass,36.8,74.9,90.22,-22.76,Destro (Direito),0,0.0,Complete,1
+2,Portugal,Rúben Diogo Da Silva Neves,Pass,43.8,57.8,78.25,-13.15,Destro (Direito),1,0.0,Complete,1
+2,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,56.1,19.4,67.14,17.87,Destro (Direito),0,0.0,Complete,1
+2,Portugal,João Mário Naval da Costa Eduardo,Pass,77.3,6.5,54.27,38.12,Destro (Direito),1,0.0,Complete,1
+2,Portugal,Vitor Machado Ferreira,Pass,75.7,15.8,50.48,28.65,Destro (Direito),1,0.0,Complete,1
+2,Portugal,João Pedro Cavaco Cancelo,Pass,61.5,8.6,66.39,28.22,Destro (Direito),0,0.0,Complete,1
+2,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,42.8,15.1,81.12,17.88,Destro (Direito),0,0.0,Complete,1
+2,Portugal,Kléper Laveran Lima Ferreira,Pass,42.8,53.7,78.41,-10.06,Destro (Direito),0,0.0,Complete,1
+2,Portugal,Vitor Machado Ferreira,Pass,50.1,22.4,72.08,14.13,Destro (Direito),0,0.0,Complete,1
+2,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,39.9,31.7,80.53,5.92,Destro (Direito),0,0.0,Complete,1
+2,Portugal,Vitor Machado Ferreira,Pass,57.0,14.1,68.12,22.35,Destro (Direito),0,0.0,Complete,1
+2,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,39.1,22.5,82.77,12.21,Destro (Direito),0,0.0,Complete,1
+2,Portugal,Vitor Machado Ferreira,Pass,53.6,12.0,72.06,22.86,Destro (Direito),0,0.0,Complete,1
+2,Portugal,João Pedro Cavaco Cancelo,Pass,66.2,10.6,61.31,28.66,Destro (Direito),0,0.0,Complete,1
+2,Portugal,Vitor Machado Ferreira,Pass,45.5,12.6,79.38,20.19,Destro (Direito),1,0.0,Complete,1
+2,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,31.6,29.4,89.03,6.84,Destro (Direito),0,0.0,Complete,1
+2,Portugal,Kléper Laveran Lima Ferreira,Pass,44.7,75.7,83.33,-25.37,Destro (Direito),1,0.0,Complete,1
+2,Portugal,José Diogo Dalot Teixeira,Pass,58.4,80.0,73.45,-33.0,nan,0,0.0,Complete,1
+3,Portugal,Cristiano Ronaldo dos Santos Aveiro,Pass,112.3,76.3,37.11,-78.02,Destro (Direito),0,0.0,Complete,1
+3,Portugal,José Diogo Dalot Teixeira,Pass,92.1,75.3,44.99,-51.68,Destro (Direito),0,0.0,Complete,1
+3,Portugal,Rúben Diogo Da Silva Neves,Pass,77.0,40.3,43.0,-0.4,Destro (Direito),0,0.0,Complete,1
+3,Portugal,João Pedro Cavaco Cancelo,Pass,93.1,10.0,40.29,48.12,Destro (Direito),0,0.0,Complete,1
+3,Portugal,João Mário Naval da Costa Eduardo,Pass,89.2,13.3,40.76,40.92,Destro (Direito),0,0.0,Complete,1
+3,Portugal,Rúben Diogo Da Silva Neves,Pass,65.8,46.0,54.53,-6.32,Destro (Direito),0,0.0,Complete,1
+3,Portugal,Matheus Luiz Nunes,Pass,91.3,77.1,46.91,-52.28,Destro (Direito),0,0.0,Incomplete,0
+3,South Korea,Seung-Gyu Kim,Pass,10.1,38.8,109.91,0.63,Keeper Arm,0,0.0,Complete,1
+3,South Korea,Kang-In Lee,Pass,33.4,7.3,92.57,20.69,Canhoto (Esquerdo),0,0.0,Complete,1
+3,South Korea,Jin-Su Kim,Pass,35.5,4.1,91.81,23.02,Canhoto (Esquerdo),0,0.0,Complete,1
+3,South Korea,Young-Gwon Kim,Pass,17.3,11.7,106.53,15.41,Canhoto (Esquerdo),0,0.0,Complete,1
+3,South Korea,Seung-Gyu Kim,Pass,6.8,43.9,113.27,-1.97,Destro (Direito),0,0.0,Complete,1
+3,South Korea,Kyung-Won Kwon,Pass,12.2,71.7,112.36,-16.39,Canhoto (Esquerdo),0,0.0,Complete,1
+4,South Korea,Seung-Gyu Kim,Pass,24.8,24.6,96.44,9.19,Destro (Direito),0,0.0,Complete,1
+4,South Korea,Woo-Young Jung,Pass,29.7,28.6,91.02,7.2,Destro (Direito),0,0.0,Complete,1
+4,South Korea,Gue-Sung Cho,Pass,74.7,45.1,45.59,-6.42,Cabeça,0,0.0,Out,0
+4,Portugal,Diogo Meireles Costa,Pass,7.0,36.1,113.07,1.98,Destro (Direito),0,0.0,Complete,1
+4,Portugal,Rúben Diogo Da Silva Neves,Pass,29.1,51.9,91.68,-7.46,Destro (Direito),0,0.0,Complete,1
+4,Portugal,João Pedro Cavaco Cancelo,Pass,48.3,8.4,78.35,23.78,Canhoto (Esquerdo),0,0.0,Complete,1
+4,Portugal,Vitor Machado Ferreira,Pass,47.7,16.2,76.12,18.22,Destro (Direito),0,0.0,Complete,1
+4,Portugal,João Pedro Cavaco Cancelo,Pass,43.7,10.6,81.77,21.07,Destro (Direito),1,0.0,Complete,1
+4,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,20.7,27.1,100.13,7.4,Destro (Direito),0,0.0,Complete,1
+4,Portugal,Kléper Laveran Lima Ferreira,Pass,38.6,66.2,85.51,-17.84,Destro (Direito),0,0.0,Complete,1
+4,Portugal,José Diogo Dalot Teixeira,Pass,117.5,55.5,15.7,-80.84,Destro (Direito),0,0.0,Complete,1
+5,South Korea,Gue-Sung Cho,Pass,60.0,40.0,60.0,0.0,Destro (Direito),0,0.0,Complete,1
+6,South Korea,Woo-Young Jung,Pass,35.3,17.7,87.59,14.75,Destro (Direito),0,0.0,Complete,1
+6,South Korea,Jin-Su Kim,Pass,36.0,38.3,84.02,1.16,Canhoto (Esquerdo),0,0.0,Complete,1
+6,South Korea,Gue-Sung Cho,Pass,89.2,24.6,34.44,26.57,nan,1,0.0,Complete,1
+6,South Korea,Jae-Sung Lee,Pass,113.9,7.8,32.77,79.27,Destro (Direito),0,0.0,Complete,1
+6,South Korea,Jin-Su Kim,Pass,99.7,3.0,42.2,61.25,Canhoto (Esquerdo),0,0.0,Complete,1
+6,South Korea,Woo-Young Jung,Pass,79.2,7.1,52.41,38.88,Destro (Direito),0,0.0,Complete,1
+6,South Korea,Kang-In Lee,Pass,86.5,3.6,49.47,47.38,Canhoto (Esquerdo),0,0.0,Complete,1
+6,South Korea,Jae-Sung Lee,Pass,99.0,2.2,43.24,60.95,Canhoto (Esquerdo),0,0.0,Incomplete,0
+6,South Korea,Woo-Young Jung,Pass,84.8,13.6,44.0,36.87,Cabeça,0,0.0,Complete,1
+6,South Korea,Kang-In Lee,Pass,84.5,3.1,51.2,46.11,Canhoto (Esquerdo),0,0.0,Complete,1
+6,South Korea,Woo-Young Jung,Pass,60.7,10.8,66.1,26.22,Destro (Direito),0,0.0,Complete,1
+6,South Korea,Kyung-Won Kwon,Pass,49.8,58.0,72.47,-14.38,Destro (Direito),0,0.0,Complete,1
+6,South Korea,Seung-Gyu Kim,Pass,25.6,31.8,94.76,4.96,Destro (Direito),0,0.0,Complete,1
+6,South Korea,Young-Gwon Kim,Pass,44.8,7.2,82.04,23.57,Canhoto (Esquerdo),0,0.0,Complete,1
+6,South Korea,Seung-Gyu Kim,Pass,19.3,45.6,100.86,-3.18,Destro (Direito),0,0.0,Complete,1
+6,South Korea,Kyung-Won Kwon,Pass,27.7,62.6,95.03,-13.76,Canhoto (Esquerdo),0,0.0,Complete,1
+6,South Korea,In-Beom Hwang,Pass,33.9,53.4,87.14,-8.85,Destro (Direito),0,0.0,Complete,1
+6,South Korea,Kyung-Won Kwon,Pass,26.0,65.3,97.35,-15.06,Canhoto (Esquerdo),0,0.0,Complete,1
+6,South Korea,Moon-Hwan Kim,Pass,39.3,72.3,86.92,-21.81,Destro (Direito),0,0.0,Complete,1
+7,South Korea,Woo-Young Jung,Pass,38.5,60.0,83.92,-13.79,Destro (Direito),0,0.0,Incomplete,0
+7,South Korea,Moon-Hwan Kim,Pass,92.8,80.0,48.37,-55.78,nan,0,0.0,Complete,1
+7,South Korea,Gue-Sung Cho,Pass,99.4,69.4,35.9,-54.98,Canhoto (Esquerdo),0,0.0,Complete,1
+7,South Korea,In-Beom Hwang,Pass,88.9,72.9,45.27,-46.61,Destro (Direito),0,0.0,Complete,1
+7,South Korea,Moon-Hwan Kim,Pass,96.4,73.7,41.14,-55.0,Destro (Direito),0,0.0,Complete,1
+7,South Korea,Moon-Hwan Kim,Pass,99.9,55.4,25.32,-37.46,Destro (Direito),0,0.0,Complete,1
+7,South Korea,Kang-In Lee,Pass,87.9,37.4,32.21,4.63,Canhoto (Esquerdo),0,0.0,Complete,1
+7,South Korea,Jin-Su Kim,Pass,107.6,19.0,24.39,59.44,Canhoto (Esquerdo),0,0.0,Incomplete,0
+7,Portugal,Diogo Meireles Costa,Pass,7.0,44.1,113.07,-2.08,Destro (Direito),0,0.0,Complete,1
+7,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,7.4,28.1,113.23,6.03,Canhoto (Esquerdo),0,0.0,Complete,1
+7,Portugal,Diogo Meireles Costa,Pass,9.4,47.6,110.86,-3.93,Destro (Direito),0,0.0,Incomplete,0
+8,South Korea,Seung-Gyu Kim,Pass,15.4,42.3,104.63,-1.26,Keeper Arm,0,0.0,Complete,1
+8,South Korea,Young-Gwon Kim,Pass,25.6,9.9,99.08,17.69,Canhoto (Esquerdo),0,0.0,Complete,1
+8,South Korea,Seung-Gyu Kim,Pass,10.8,36.0,109.27,2.1,Destro (Direito),0,0.0,Complete,1
+8,South Korea,Young-Gwon Kim,Pass,34.4,5.0,92.48,22.24,Canhoto (Esquerdo),0,0.0,Complete,1
+8,South Korea,Moon-Hwan Kim,Pass,79.6,74.7,53.26,-40.66,Destro (Direito),0,0.0,Complete,1
+8,South Korea,Jae-Sung Lee,Pass,111.8,72.7,33.71,-75.92,Canhoto (Esquerdo),0,0.0,Complete,1
+8,South Korea,In-Beom Hwang,Pass,93.9,70.9,40.45,-49.81,Destro (Direito),0,0.0,Incomplete,0
+8,South Korea,In-Beom Hwang,Pass,84.7,65.7,43.66,-36.06,nan,1,0.0,Complete,1
+8,South Korea,Jae-Sung Lee,Pass,95.2,70.8,39.54,-51.16,Other,0,0.0,Complete,1
+8,South Korea,Moon-Hwan Kim,Pass,92.5,63.9,36.43,-40.99,Destro (Direito),1,0.0,Complete,1
+8,South Korea,Jae-Sung Lee,Pass,91.4,70.9,42.1,-47.21,Destro (Direito),0,0.0,Complete,1
+8,South Korea,Woo-Young Jung,Pass,80.2,65.9,47.49,-33.05,Destro (Direito),0,0.0,Complete,1
+8,South Korea,In-Beom Hwang,Pass,73.3,72.7,57.01,-35.0,Canhoto (Esquerdo),0,0.0,Complete,1
+8,South Korea,Jin-Su Kim,Pass,99.2,15.3,32.29,49.9,Cabeça,0,0.0,Incomplete,0
+8,Portugal,Diogo Meireles Costa,Pass,10.8,45.0,109.31,-2.62,Keeper Arm,0,0.0,Complete,1
+9,Portugal,João Pedro Cavaco Cancelo,Pass,26.9,17.3,95.83,13.7,Canhoto (Esquerdo),0,0.0,Complete,1
+9,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,14.7,32.0,105.6,4.34,Destro (Direito),0,0.0,Complete,1
+9,Portugal,José Diogo Dalot Teixeira,Pass,38.5,75.6,88.94,-23.6,Destro (Direito),0,0.0,Incomplete,0
+9,South Korea,Young-Gwon Kim,Pass,54.0,28.6,66.98,9.8,Cabeça,0,0.0,Complete,1
+9,South Korea,Woo-Young Jung,Pass,66.5,34.1,53.82,6.29,Destro (Direito),0,0.0,Complete,1
+9,South Korea,Jae-Sung Lee,Pass,79.2,49.8,41.96,-13.51,Canhoto (Esquerdo),0,0.0,Complete,1
+9,South Korea,In-Beom Hwang,Pass,68.2,49.3,52.63,-10.18,Destro (Direito),0,0.0,Out,0
+10,Portugal,José Diogo Dalot Teixeira,Pass,8.8,80.0,118.18,-19.78,nan,0,0.0,Complete,1
+10,Portugal,Cristiano Ronaldo dos Santos Aveiro,Pass,28.1,76.3,98.81,-21.55,nan,1,0.0,Incomplete,0
+10,South Korea,Young-Gwon Kim,Pass,64.4,6.8,64.76,30.84,Canhoto (Esquerdo),0,0.0,Complete,1
+10,South Korea,Kyung-Won Kwon,Pass,39.9,20.1,82.53,13.95,Canhoto (Esquerdo),0,0.0,Complete,1
+10,South Korea,Seung-Gyu Kim,Pass,11.9,27.8,108.79,6.44,Destro (Direito),0,0.0,Complete,1
+10,South Korea,Woo-Young Jung,Pass,28.8,17.8,93.86,13.68,Canhoto (Esquerdo),0,0.0,Complete,1
+10,South Korea,Seung-Gyu Kim,Pass,10.8,22.3,110.63,9.21,Destro (Direito),0,0.0,Complete,1
+10,South Korea,Kang-In Lee,Pass,63.1,6.8,65.88,30.26,Canhoto (Esquerdo),0,0.0,Incomplete,0
+10,Portugal,João Pedro Cavaco Cancelo,Pass,39.5,28.8,81.28,7.92,Destro (Direito),0,0.0,Incomplete,0
+10,South Korea,Moon-Hwan Kim,Pass,39.3,66.3,84.88,-18.05,Canhoto (Esquerdo),0,0.0,Complete,1
+10,South Korea,Seung-Gyu Kim,Pass,17.6,42.1,102.42,-1.17,Canhoto (Esquerdo),0,0.0,Complete,1
+10,South Korea,Woo-Young Jung,Pass,38.5,56.3,83.11,-11.31,Destro (Direito),0,0.0,Incomplete,0
+10,Portugal,João Pedro Cavaco Cancelo,Pass,29.8,23.5,91.7,10.37,Destro (Direito),0,0.0,Complete,1
+11,Portugal,Matheus Luiz Nunes,Pass,41.3,35.0,78.86,3.64,Destro (Direito),0,0.0,Complete,1
+11,Portugal,Rúben Diogo Da Silva Neves,Pass,23.9,53.6,97.06,-8.05,Destro (Direito),0,0.0,Complete,1
+11,Portugal,José Diogo Dalot Teixeira,Pass,35.6,73.5,90.81,-21.65,Destro (Direito),0,0.0,Complete,1
+11,Portugal,Rúben Diogo Da Silva Neves,Pass,29.5,65.6,94.05,-15.79,Destro (Direito),0,0.0,Complete,1
+11,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,52.4,14.8,72.14,20.44,Destro (Direito),0,0.0,Complete,1
+11,Portugal,Vitor Machado Ferreira,Pass,64.0,15.2,61.25,23.89,Destro (Direito),0,0.0,Complete,1
+11,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,48.7,11.9,76.64,21.51,Destro (Direito),0,0.0,Complete,1
+11,Portugal,Diogo Meireles Costa,Pass,13.9,35.4,106.2,2.48,Destro (Direito),0,0.0,Complete,1
+11,Portugal,Kléper Laveran Lima Ferreira,Pass,22.1,56.1,99.22,-9.34,Destro (Direito),0,0.0,Complete,1
+11,Portugal,Vitor Machado Ferreira,Pass,26.2,41.0,93.81,-0.61,Destro (Direito),0,0.0,Complete,1
+11,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,41.3,10.5,84.05,20.55,Destro (Direito),0,0.0,Complete,1
+11,Portugal,Cristiano Ronaldo dos Santos Aveiro,Pass,55.7,5.7,72.88,28.08,Canhoto (Esquerdo),0,0.0,Complete,1
+11,Portugal,João Pedro Cavaco Cancelo,Pass,52.9,7.2,74.69,26.05,Destro (Direito),1,0.0,Complete,1
+11,Portugal,Vitor Machado Ferreira,Pass,44.1,10.2,81.54,21.44,Destro (Direito),0,0.0,Complete,1
+11,Portugal,Rúben Diogo Da Silva Neves,Pass,38.2,39.3,81.8,0.49,Destro (Direito),0,0.0,Complete,1
+11,Portugal,José Diogo Dalot Teixeira,Pass,47.9,76.3,80.72,-26.72,Destro (Direito),0,0.0,Complete,1
+11,Portugal,Matheus Luiz Nunes,Pass,64.3,77.4,67.09,-33.88,Destro (Direito),0,0.0,Complete,1
+11,Portugal,José Diogo Dalot Teixeira,Pass,51.4,75.6,77.29,-27.43,Destro (Direito),0,0.0,Complete,1
+12,Portugal,Kléper Laveran Lima Ferreira,Pass,43.8,70.2,81.97,-21.62,Canhoto (Esquerdo),0,0.0,Complete,1
+12,Portugal,Rúben Diogo Da Silva Neves,Pass,51.1,66.5,73.82,-21.04,Destro (Direito),0,0.0,Complete,1
+12,Portugal,José Diogo Dalot Teixeira,Pass,51.4,76.7,77.8,-28.15,Destro (Direito),0,0.0,Complete,1
+12,Portugal,Kléper Laveran Lima Ferreira,Pass,42.7,67.4,82.01,-19.52,Destro (Direito),0,0.0,Complete,1
+12,Portugal,João Pedro Cavaco Cancelo,Pass,86.2,9.2,45.73,42.34,Destro (Direito),0,0.0,Out,0
+12,South Korea,Seung-Gyu Kim,Pass,6.0,44.0,114.07,-2.01,Destro (Direito),0,0.0,Complete,1
+12,South Korea,Kyung-Won Kwon,Pass,12.9,59.8,108.91,-10.47,Canhoto (Esquerdo),0,0.0,Complete,1
+12,Portugal,João Mário Naval da Costa Eduardo,Pass,105.0,6.5,36.7,65.88,Destro (Direito),1,0.0,Incomplete,0
+12,South Korea,Woo-Young Jung,Pass,21.0,60.4,101.08,-11.64,Destro (Direito),0,0.0,Complete,1
+12,South Korea,In-Beom Hwang,Pass,33.0,72.9,93.01,-20.71,Destro (Direito),0,0.0,Complete,1
+12,South Korea,Moon-Hwan Kim,Pass,49.0,69.1,76.73,-22.29,Destro (Direito),0,0.0,Incomplete,0
+12,Portugal,João Pedro Cavaco Cancelo,Pass,62.4,0.1,70.07,34.71,nan,0,0.0,Complete,1
+12,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,31.6,10.7,93.13,18.34,Destro (Direito),0,0.0,Complete,1
+12,Portugal,Kléper Laveran Lima Ferreira,Pass,31.6,43.6,88.47,-2.33,Destro (Direito),0,0.0,Complete,1
+13,Portugal,José Diogo Dalot Teixeira,Pass,42.7,74.6,84.69,-24.11,Destro (Direito),0,0.0,Complete,1
+13,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,39.1,26.3,82.05,9.61,Canhoto (Esquerdo),0,0.0,Complete,1
+13,Portugal,Vitor Machado Ferreira,Pass,55.2,28.4,65.83,10.15,Destro (Direito),0,0.0,Complete,1
+13,Portugal,Rúben Diogo Da Silva Neves,Pass,53.2,44.9,66.98,-4.2,Destro (Direito),1,0.0,Complete,1
+13,Portugal,José Diogo Dalot Teixeira,Pass,50.7,76.1,78.14,-27.52,Destro (Direito),0,0.0,Complete,1
+13,Portugal,Rúben Diogo Da Silva Neves,Pass,55.7,63.7,68.53,-20.23,Canhoto (Esquerdo),0,0.0,Complete,1
+13,Portugal,José Diogo Dalot Teixeira,Pass,50.5,74.6,77.64,-26.47,Destro (Direito),0,0.0,Complete,1
+13,Portugal,Ricardo Jorge Luz Horta,Pass,60.5,78.1,70.65,-32.63,Destro (Direito),0,0.0,Complete,1
+13,Portugal,José Diogo Dalot Teixeira,Pass,49.3,76.3,79.47,-27.18,Destro (Direito),0,0.0,Complete,1
+13,Portugal,Vitor Machado Ferreira,Pass,57.5,74.2,71.25,-28.69,Destro (Direito),0,0.0,Complete,1
+13,Portugal,José Diogo Dalot Teixeira,Pass,48.7,73.9,78.95,-25.43,Destro (Direito),0,0.0,Complete,1
+13,Portugal,Kléper Laveran Lima Ferreira,Pass,40.5,68.4,84.42,-19.66,Destro (Direito),0,0.0,Complete,1
+13,Portugal,Matheus Luiz Nunes,Pass,56.1,17.6,67.71,19.32,Destro (Direito),0,0.0,Complete,1
+13,Portugal,João Pedro Cavaco Cancelo,Pass,55.6,9.1,71.43,25.63,Destro (Direito),0,0.0,Complete,1
+13,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,32.8,12.4,91.46,17.56,Destro (Direito),0,0.0,Complete,1
+13,Portugal,Matheus Luiz Nunes,Pass,43.3,7.9,83.15,22.71,Destro (Direito),1,0.0,Complete,1
+13,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,26.6,16.9,96.21,13.89,Canhoto (Esquerdo),0,0.0,Complete,1
+13,Portugal,Diogo Meireles Costa,Pass,7.4,41.3,112.61,-0.66,Destro (Direito),0,0.0,Complete,1
+13,Portugal,Kléper Laveran Lima Ferreira,Pass,20.2,51.5,100.46,-6.57,Destro (Direito),0,0.0,Complete,1
+13,Portugal,Rúben Diogo Da Silva Neves,Pass,42.0,71.6,84.16,-22.05,Destro (Direito),0,0.0,Complete,1
+14,Portugal,Matheus Luiz Nunes,Pass,103.2,6.8,37.21,63.16,Destro (Direito),0,0.0,Complete,1
+14,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,68.7,17.0,56.22,24.15,Destro (Direito),0,0.0,Complete,1
+14,Portugal,Rúben Diogo Da Silva Neves,Pass,71.7,41.3,48.32,-1.54,Canhoto (Esquerdo),0,0.0,Complete,1
+14,Portugal,Kléper Laveran Lima Ferreira,Pass,55.7,46.3,64.61,-5.6,Destro (Direito),0,0.0,Pass Offside,0
+15,South Korea,Seung-Gyu Kim,Pass,26.4,63.9,96.6,-14.32,Destro (Direito),0,0.0,Incomplete,0
+15,South Korea,Jae-Sung Lee,Pass,102.2,72.6,37.14,-61.36,Canhoto (Esquerdo),0,0.0,Complete,1
+15,South Korea,Moon-Hwan Kim,Pass,81.3,71.9,50.15,-39.5,Destro (Direito),0,0.0,Complete,1
+15,South Korea,Woo-Young Jung,Pass,75.0,57.5,48.28,-21.25,Destro (Direito),0,0.0,Complete,1
+15,South Korea,Kang-In Lee,Pass,89.3,16.3,38.78,37.67,Canhoto (Esquerdo),0,0.0,Complete,1
+15,South Korea,Woo-Young Jung,Pass,84.3,27.2,37.93,19.72,Destro (Direito),0,0.0,Complete,1
+15,South Korea,Gue-Sung Cho,Pass,94.2,22.5,31.18,34.15,Canhoto (Esquerdo),0,0.0,Complete,1
+15,South Korea,Kang-In Lee,Pass,86.4,12.2,43.61,39.6,Canhoto (Esquerdo),0,0.0,Complete,1
+16,South Korea,Heung-Min Son,Pass,120.0,0.1,39.9,90.0,Destro (Direito),0,0.0,Complete,1
+16,South Korea,Kang-In Lee,Pass,93.4,8.7,41.08,49.64,Canhoto (Esquerdo),0,0.0,Complete,1
+16,South Korea,Heung-Min Son,Pass,103.4,3.1,40.46,65.78,Destro (Direito),0,0.0,Complete,1
+16,Portugal,Diogo Meireles Costa,Pass,4.3,37.1,115.74,1.44,Destro (Direito),0,0.0,Complete,1
+16,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,7.6,27.5,113.09,6.35,Destro (Direito),0,0.0,Complete,1
+16,Portugal,Rúben Diogo Da Silva Neves,Pass,22.3,31.6,98.06,4.91,Destro (Direito),0,0.0,Complete,1
+16,Portugal,João Pedro Cavaco Cancelo,Pass,22.5,6.8,103.0,18.8,Destro (Direito),0,0.0,Incomplete,0
+17,Portugal,João Pedro Cavaco Cancelo,Pass,68.0,0.1,65.54,37.5,nan,0,0.0,Complete,1
+17,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,40.6,10.6,84.67,20.32,Canhoto (Esquerdo),0,0.0,Complete,1
+17,Portugal,Kléper Laveran Lima Ferreira,Pass,37.7,46.4,82.55,-4.45,Destro (Direito),0,0.0,Complete,1
+17,Portugal,Rúben Diogo Da Silva Neves,Pass,46.8,51.1,74.04,-8.62,Destro (Direito),0,0.0,Complete,1
+17,Portugal,Kléper Laveran Lima Ferreira,Pass,34.9,45.0,85.25,-3.36,Destro (Direito),0,0.0,Complete,1
+17,Portugal,Matheus Luiz Nunes,Pass,37.8,47.1,82.51,-4.94,Destro (Direito),0,0.0,Complete,1
+17,Portugal,Rúben Diogo Da Silva Neves,Pass,33.2,69.3,91.61,-18.65,Destro (Direito),1,0.0,Complete,1
+17,Portugal,Diogo Meireles Costa,Pass,5.6,46.9,114.61,-3.45,Destro (Direito),0,0.0,Incomplete,0
+17,South Korea,Young-Gwon Kim,Pass,50.0,22.3,72.2,14.19,Cabeça,0,0.0,Incomplete,0
+17,Portugal,Kléper Laveran Lima Ferreira,Pass,42.3,46.3,77.95,-4.64,Destro (Direito),0,0.0,Out,0
+17,South Korea,Moon-Hwan Kim,Pass,44.5,80.0,85.44,-27.91,nan,0,0.0,Complete,1
+18,South Korea,In-Beom Hwang,Pass,57.1,62.2,66.7,-19.44,Destro (Direito),0,0.0,Complete,1
+18,South Korea,Kyung-Won Kwon,Pass,33.7,54.5,87.51,-9.54,Canhoto (Esquerdo),0,0.0,Complete,1
+18,South Korea,Young-Gwon Kim,Pass,34.8,7.8,91.08,20.7,Canhoto (Esquerdo),0,0.0,Complete,1
+18,South Korea,Kang-In Lee,Pass,47.2,4.8,80.86,25.8,Canhoto (Esquerdo),0,0.0,Complete,1
+18,South Korea,Young-Gwon Kim,Pass,29.7,8.6,95.6,19.17,Canhoto (Esquerdo),0,0.0,Complete,1
+18,South Korea,Jin-Su Kim,Pass,56.3,3.0,73.67,30.15,Canhoto (Esquerdo),0,0.0,Complete,1
+18,South Korea,Kang-In Lee,Pass,39.5,3.4,88.43,24.45,Canhoto (Esquerdo),0,0.0,Complete,1
+18,South Korea,Young-Gwon Kim,Pass,28.7,33.0,91.57,4.38,Canhoto (Esquerdo),0,0.0,Complete,1
+18,South Korea,Woo-Young Jung,Pass,30.6,4.8,96.08,21.49,Destro (Direito),0,0.0,Complete,1
+18,South Korea,Seung-Gyu Kim,Pass,4.6,49.9,115.82,-4.9,Destro (Direito),0,0.0,Out,0
+18,Portugal,João Pedro Cavaco Cancelo,Pass,72.2,0.1,62.26,39.85,nan,0,0.0,Complete,1
+18,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,50.0,20.8,72.59,15.34,Canhoto (Esquerdo),0,0.0,Complete,1
+18,Portugal,Kléper Laveran Lima Ferreira,Pass,41.3,57.6,80.64,-12.61,Destro (Direito),0,0.0,Complete,1
+19,Portugal,Vitor Machado Ferreira,Pass,47.5,45.9,72.74,-4.65,Destro (Direito),0,0.0,Complete,1
+19,Portugal,Kléper Laveran Lima Ferreira,Pass,29.0,46.4,91.22,-4.02,Destro (Direito),0,0.0,Complete,1
+19,Portugal,Diogo Meireles Costa,Pass,3.8,46.7,116.39,-3.3,Destro (Direito),0,0.0,Incomplete,0
+19,South Korea,Young-Gwon Kim,Pass,38.9,11.7,85.9,19.24,Canhoto (Esquerdo),0,0.0,Complete,1
+19,South Korea,Woo-Young Jung,Pass,49.5,19.2,73.5,16.44,Destro (Direito),0,0.0,Complete,1
+19,South Korea,Jin-Su Kim,Pass,56.1,2.7,73.99,30.27,Destro (Direito),0,0.0,Complete,1
+19,South Korea,Woo-Young Jung,Pass,48.6,9.0,77.84,23.47,Destro (Direito),0,0.0,Out,0
+19,Portugal,Diogo Meireles Costa,Pass,7.0,36.1,113.07,1.98,Destro (Direito),0,0.0,Incomplete,0
+19,South Korea,Moon-Hwan Kim,Pass,33.0,71.7,92.6,-20.02,Cabeça,0,0.0,Complete,1
+19,South Korea,Seung-Gyu Kim,Pass,15.5,37.3,104.53,1.48,Keeper Arm,0,0.0,Complete,1
+20,South Korea,Young-Gwon Kim,Pass,23.2,11.3,100.96,16.51,Canhoto (Esquerdo),0,0.0,Complete,1
+20,South Korea,Woo-Young Jung,Pass,38.8,11.0,86.22,19.65,Destro (Direito),0,0.0,Complete,1
+20,South Korea,Kang-In Lee,Pass,50.2,46.7,70.12,-5.48,Canhoto (Esquerdo),0,0.0,Complete,1
+20,South Korea,Moon-Hwan Kim,Pass,52.1,74.0,75.94,-26.6,Destro (Direito),0,0.0,Complete,1
+20,South Korea,Jae-Sung Lee,Pass,64.4,70.3,63.32,-28.59,Canhoto (Esquerdo),0,0.0,Complete,1
+20,South Korea,In-Beom Hwang,Pass,57.1,58.2,65.48,-16.14,Destro (Direito),0,0.0,Complete,1
+20,South Korea,Heung-Min Son,Pass,99.9,11.3,35.04,54.99,Destro (Direito),0,0.0,Complete,1
+20,South Korea,Kang-In Lee,Pass,87.5,19.1,38.64,32.74,Canhoto (Esquerdo),0,0.0,Complete,1
+20,South Korea,Jin-Su Kim,Pass,100.2,4.5,40.65,60.85,Canhoto (Esquerdo),0,0.0,Incomplete,0
+20,Portugal,Ricardo Jorge Luz Horta,Pass,5.6,76.0,119.93,-17.47,Cabeça,0,0.0,Incomplete,0
+20,South Korea,Heung-Min Son,Pass,98.0,3.1,42.96,59.2,Destro (Direito),0,0.0,Complete,1
+20,South Korea,Woo-Young Jung,Pass,83.8,6.4,49.39,42.87,Canhoto (Esquerdo),0,0.0,Complete,1
+20,South Korea,Kang-In Lee,Pass,80.9,16.7,45.52,30.79,Destro (Direito),0,0.0,Complete,1
+20,South Korea,Woo-Young Jung,Pass,80.6,5.5,52.37,41.21,Canhoto (Esquerdo),0,0.0,Complete,1
+20,South Korea,Kang-In Lee,Pass,88.3,26.9,34.3,22.45,Canhoto (Esquerdo),0,0.0,Complete,1
+20,South Korea,In-Beom Hwang,Pass,84.3,51.6,37.54,-18.0,Destro (Direito),0,0.0,Complete,1
+20,South Korea,Kang-In Lee,Pass,71.2,21.1,52.33,21.17,Canhoto (Esquerdo),0,0.0,Complete,1
+20,South Korea,Woo-Young Jung,Pass,70.4,4.8,60.82,35.36,Destro (Direito),0,0.0,Complete,1
+21,South Korea,Jin-Su Kim,Pass,92.9,7.2,42.55,50.44,Destro (Direito),0,0.0,Complete,1
+21,South Korea,Heung-Min Son,Pass,99.9,3.0,42.11,61.49,Canhoto (Esquerdo),1,0.0,Complete,1
+21,South Korea,Jin-Su Kim,Pass,88.5,3.8,47.99,48.97,Canhoto (Esquerdo),0,0.0,Complete,1
+21,South Korea,Woo-Young Jung,Pass,79.2,5.9,53.17,39.89,Destro (Direito),0,0.0,Complete,1
+21,South Korea,In-Beom Hwang,Pass,82.9,19.1,42.58,29.39,Canhoto (Esquerdo),0,0.0,Complete,1
+21,South Korea,Woo-Young Jung,Pass,75.9,9.9,53.39,34.32,Destro (Direito),0,0.0,Complete,1
+21,South Korea,Kyung-Won Kwon,Pass,66.5,52.6,54.96,-13.25,Canhoto (Esquerdo),0,0.0,Complete,1
+21,South Korea,In-Beom Hwang,Pass,64.7,39.8,55.3,0.21,Destro (Direito),0,0.0,Complete,1
+21,South Korea,Kyung-Won Kwon,Pass,48.4,65.4,75.97,-19.53,Canhoto (Esquerdo),0,0.0,Complete,1
+21,South Korea,Moon-Hwan Kim,Pass,55.3,74.7,73.42,-28.21,Destro (Direito),0,0.0,Complete,1
+21,South Korea,Kyung-Won Kwon,Pass,22.9,69.9,101.6,-17.12,Canhoto (Esquerdo),0,0.0,Complete,1
+21,South Korea,Woo-Young Jung,Pass,42.5,59.6,79.94,-14.19,Destro (Direito),0,0.0,Complete,1
+21,Portugal,Ricardo Jorge Luz Horta,Pass,19.9,75.1,106.08,-19.32,Destro (Direito),1,0.0,Complete,1
+21,Portugal,José Diogo Dalot Teixeira,Pass,13.3,65.6,109.73,-13.49,Destro (Direito),0,0.0,Incomplete,0
+21,South Korea,Kyung-Won Kwon,Pass,60.5,45.8,59.78,-5.57,nan,1,0.0,Incomplete,0
+21,Portugal,Vitor Machado Ferreira,Pass,45.5,55.0,76.0,-11.38,Destro (Direito),0,0.0,Complete,1
+22,Portugal,Rúben Diogo Da Silva Neves,Pass,38.5,39.0,81.51,0.7,Destro (Direito),0,0.0,Complete,1
+22,Portugal,João Pedro Cavaco Cancelo,Pass,40.0,14.1,84.09,17.94,Destro (Direito),0,0.0,Complete,1
+22,Portugal,Rúben Diogo Da Silva Neves,Pass,33.2,27.4,87.71,8.26,Destro (Direito),0,0.0,Complete,1
+22,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,25.5,27.4,95.34,7.59,Destro (Direito),0,0.0,Complete,1
+22,Portugal,Kléper Laveran Lima Ferreira,Pass,23.4,56.0,97.92,-9.4,Destro (Direito),0,0.0,Complete,1
+22,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,21.6,31.2,98.79,5.11,Destro (Direito),0,0.0,Complete,1
+22,Portugal,Matheus Luiz Nunes,Pass,46.3,35.4,73.84,3.57,Destro (Direito),0,0.0,Complete,1
+22,Portugal,José Diogo Dalot Teixeira,Pass,97.7,70.2,37.54,-53.56,Destro (Direito),0,0.0,Complete,1
+22,Portugal,João Pedro Cavaco Cancelo,Pass,112.0,7.2,33.76,76.29,Destro (Direito),0,0.0,Complete,1
+22,Portugal,Matheus Luiz Nunes,Pass,96.0,15.6,34.23,45.47,Destro (Direito),0,0.0,Incomplete,0
+23,Portugal,João Pedro Cavaco Cancelo,Pass,111.4,0.1,40.82,77.84,nan,0,0.0,Complete,1
+23,South Korea,Moon-Hwan Kim,Pass,17.3,80.0,110.21,-21.28,nan,0,0.0,Incomplete,0
+23,Portugal,João Pedro Cavaco Cancelo,Pass,82.7,9.6,48.12,39.18,nan,1,0.0,Complete,1
+23,Portugal,Vitor Machado Ferreira,Pass,76.2,27.1,45.66,16.41,Destro (Direito),0,0.0,Complete,1
+23,Portugal,Kléper Laveran Lima Ferreira,Pass,45.1,30.9,75.45,6.93,Canhoto (Esquerdo),0,0.0,Complete,1
+23,Portugal,José Diogo Dalot Teixeira,Pass,37.4,63.7,85.93,-16.01,Destro (Direito),0,0.0,Incomplete,0
+23,Portugal,Rúben Diogo Da Silva Neves,Pass,43.7,50.9,77.07,-8.13,Cabeça,0,0.0,Complete,1
+23,Portugal,Diogo Meireles Costa,Pass,11.5,31.7,108.82,4.37,Canhoto (Esquerdo),0,0.0,Complete,1
+23,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,30.2,22.9,91.41,10.78,Destro (Direito),0,0.0,Complete,1
+23,Portugal,João Pedro Cavaco Cancelo,Pass,32.2,10.0,92.78,18.86,Canhoto (Esquerdo),0,0.0,Complete,1
+23,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,26.3,19.7,95.87,12.22,Destro (Direito),0,0.0,Complete,1
+23,Portugal,Rúben Diogo Da Silva Neves,Pass,26.2,51.3,94.48,-6.87,Destro (Direito),0,0.0,Complete,1
+24,Portugal,Kléper Laveran Lima Ferreira,Pass,35.3,73.5,91.08,-21.58,Destro (Direito),0,0.0,Complete,1
+24,Portugal,Rúben Diogo Da Silva Neves,Pass,29.1,63.7,93.94,-14.61,Destro (Direito),0,0.0,Complete,1
+24,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,44.2,12.6,80.6,19.87,Destro (Direito),0,0.0,Complete,1
+24,South Korea,Moon-Hwan Kim,Pass,62.3,80.0,70.21,-34.73,nan,0,0.0,Complete,1
+24,South Korea,Gue-Sung Cho,Pass,85.1,69.6,45.76,-40.3,nan,1,0.0,Incomplete,0
+24,Portugal,Kléper Laveran Lima Ferreira,Pass,18.9,32.0,101.42,4.52,Canhoto (Esquerdo),0,0.0,Complete,1
+24,Portugal,Diogo Meireles Costa,Pass,5.7,57.9,115.69,-8.9,Destro (Direito),0,0.0,Incomplete,0
+24,South Korea,Young-Gwon Kim,Pass,52.1,30.0,68.63,8.38,Cabeça,0,0.0,Complete,1
+24,South Korea,Kang-In Lee,Pass,70.8,38.4,49.23,1.86,Cabeça,0,0.0,Complete,1
+24,South Korea,Woo-Young Jung,Pass,56.3,36.6,63.79,3.06,Destro (Direito),0,0.0,Complete,1
+24,South Korea,Moon-Hwan Kim,Pass,56.3,71.9,71.24,-26.6,Destro (Direito),0,0.0,Complete,1
+24,South Korea,Kyung-Won Kwon,Pass,37.8,61.7,85.02,-14.79,Canhoto (Esquerdo),0,0.0,Complete,1
+24,South Korea,Woo-Young Jung,Pass,52.1,47.4,68.3,-6.22,Destro (Direito),0,0.0,Complete,1
+24,South Korea,Young-Gwon Kim,Pass,55.3,10.0,71.32,24.88,Destro (Direito),0,0.0,Complete,1
+25,South Korea,Jin-Su Kim,Pass,63.5,4.5,66.73,32.14,Canhoto (Esquerdo),0,0.0,Complete,1
+25,South Korea,Woo-Young Jung,Pass,56.8,17.3,67.15,19.76,Destro (Direito),0,0.0,Complete,1
+25,South Korea,Young-Gwon Kim,Pass,66.2,4.0,64.73,33.79,Canhoto (Esquerdo),0,0.0,Complete,1
+25,South Korea,Gue-Sung Cho,Pass,104.4,22.2,23.67,48.77,nan,1,0.0,Complete,1
+25,South Korea,Jin-Su Kim,Pass,102.0,5.0,39.36,62.78,Destro (Direito),0,0.0,Complete,1
+25,South Korea,Heung-Min Son,Pass,98.5,2.7,43.05,60.04,Destro (Direito),0,0.0,Complete,1
+25,South Korea,Woo-Young Jung,Pass,78.8,5.9,53.48,39.61,Destro (Direito),0,0.0,Complete,1
+26,South Korea,Kang-In Lee,Pass,84.9,46.5,35.7,-10.49,Canhoto (Esquerdo),0,0.0,Incomplete,0
+26,South Korea,Kang-In Lee,Pass,120.0,0.1,39.9,90.0,Canhoto (Esquerdo),0,0.0,Incomplete,0
+27,Portugal,Cristiano Ronaldo dos Santos Aveiro,Pass,61.0,40.1,59.0,-0.1,Destro (Direito),0,0.0,Complete,1
+27,Portugal,Matheus Luiz Nunes,Pass,35.6,52.6,85.34,-8.49,Destro (Direito),0,0.0,Incomplete,0
+27,South Korea,Heung-Min Son,Pass,76.8,17.3,48.8,27.72,Cabeça,0,0.0,Complete,1
+27,South Korea,In-Beom Hwang,Pass,64.4,24.6,57.69,15.48,Cabeça,0,0.0,Incomplete,0
+27,Portugal,José Diogo Dalot Teixeira,Pass,34.0,65.9,89.82,-16.76,Cabeça,0,0.0,Complete,1
+27,Portugal,Rúben Diogo Da Silva Neves,Pass,41.0,62.0,82.01,-15.56,Destro (Direito),1,0.0,Complete,1
+27,Portugal,Cristiano Ronaldo dos Santos Aveiro,Pass,59.4,36.6,60.7,3.21,Other,1,0.0,Complete,1
+28,Portugal,Vitor Machado Ferreira,Pass,53.6,37.8,66.44,1.9,Destro (Direito),1,0.0,Complete,1
+28,Portugal,João Mário Naval da Costa Eduardo,Pass,46.5,8.4,80.01,23.26,Destro (Direito),0,0.0,Complete,1
+28,Portugal,João Pedro Cavaco Cancelo,Pass,32.2,12.6,91.98,17.33,Canhoto (Esquerdo),1,0.0,Complete,1
+28,Portugal,Diogo Meireles Costa,Pass,12.2,44.6,107.9,-2.44,Destro (Direito),1,0.0,Complete,1
+28,Portugal,José Diogo Dalot Teixeira,Pass,67.2,65.2,58.51,-25.51,Destro (Direito),0,0.0,Complete,1
+28,Portugal,Kléper Laveran Lima Ferreira,Pass,50.5,57.9,71.77,-14.44,Destro (Direito),0,0.0,Complete,1
+28,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,62.4,25.3,59.45,14.32,Destro (Direito),0,0.0,Complete,1
+28,Portugal,João Mário Naval da Costa Eduardo,Pass,83.4,6.1,49.89,42.81,Destro (Direito),0,0.0,Complete,1
+29,Portugal,João Pedro Cavaco Cancelo,Pass,75.7,22.6,47.59,21.44,Destro (Direito),0,0.0,Complete,1
+29,Portugal,José Diogo Dalot Teixeira,Pass,87.1,77.1,49.59,-48.43,Destro (Direito),0,0.0,Complete,1
+29,Portugal,Vitor Machado Ferreira,Pass,78.5,72.1,52.47,-37.72,Destro (Direito),0,0.0,Complete,1
+29,Portugal,Rúben Diogo Da Silva Neves,Pass,75.2,59.2,48.74,-23.2,Destro (Direito),0,0.0,Complete,1
+29,Portugal,Vitor Machado Ferreira,Pass,75.3,73.5,55.86,-36.85,Destro (Direito),0,0.0,Complete,1
+29,Portugal,Ricardo Jorge Luz Horta,Pass,70.6,77.0,61.72,-36.83,Destro (Direito),1,0.0,Complete,1
+29,Portugal,Kléper Laveran Lima Ferreira,Pass,52.9,64.6,71.47,-20.13,Destro (Direito),1,0.0,Pass Offside,0
+30,South Korea,Seung-Gyu Kim,Pass,26.2,21.1,95.69,11.39,Destro (Direito),0,0.0,Complete,1
+30,South Korea,Gue-Sung Cho,Pass,92.4,16.3,36.38,40.65,Other,0,0.0,Complete,1
+30,South Korea,Jin-Su Kim,Pass,85.7,6.8,47.74,44.07,Canhoto (Esquerdo),0,0.0,Complete,1
+30,South Korea,Woo-Young Jung,Pass,77.7,16.4,48.44,29.16,Destro (Direito),0,0.0,Complete,1
+30,South Korea,In-Beom Hwang,Pass,89.6,19.1,36.89,34.51,Canhoto (Esquerdo),1,0.0,Complete,1
+30,South Korea,Woo-Young Jung,Pass,75.4,21.1,48.44,22.97,Destro (Direito),0,0.0,Incomplete,0
+30,South Korea,Jin-Su Kim,Pass,94.2,0.1,47.51,57.11,nan,0,0.0,Complete,1
+30,South Korea,Woo-Young Jung,Pass,74.0,5.0,57.8,37.27,Destro (Direito),0,0.0,Complete,1
+30,South Korea,In-Beom Hwang,Pass,73.1,15.0,53.15,28.06,Destro (Direito),0,0.0,Complete,1
+30,South Korea,Young-Gwon Kim,Pass,48.8,6.4,78.73,25.26,Canhoto (Esquerdo),0,0.0,Complete,1
+30,South Korea,Seung-Gyu Kim,Pass,24.3,36.5,95.76,2.09,Destro (Direito),0,0.0,Complete,1
+31,South Korea,Gue-Sung Cho,Pass,84.1,57.7,40.03,-26.24,nan,1,0.0,Complete,1
+31,South Korea,Moon-Hwan Kim,Pass,90.3,71.9,43.59,-47.05,Destro (Direito),0,0.0,Complete,1
+31,South Korea,Kang-In Lee,Pass,74.5,75.1,57.47,-37.65,Canhoto (Esquerdo),0,0.0,Complete,1
+31,South Korea,Kyung-Won Kwon,Pass,50.4,72.9,76.98,-25.3,Canhoto (Esquerdo),0,0.0,Complete,1
+31,South Korea,Woo-Young Jung,Pass,51.8,49.8,68.9,-8.18,Canhoto (Esquerdo),0,0.0,Complete,1
+31,South Korea,Kyung-Won Kwon,Pass,55.7,69.1,70.58,-24.35,Canhoto (Esquerdo),0,0.0,Complete,1
+31,Portugal,Rúben Diogo Da Silva Neves,Pass,43.1,20.3,79.38,14.37,Destro (Direito),0,0.0,Complete,1
+31,Portugal,Cristiano Ronaldo dos Santos Aveiro,Pass,64.0,24.3,58.16,15.66,Destro (Direito),0,0.0,Complete,1
+31,Portugal,João Mário Naval da Costa Eduardo,Pass,57.0,22.6,65.36,15.44,Canhoto (Esquerdo),0,0.0,Complete,1
+31,Portugal,Cristiano Ronaldo dos Santos Aveiro,Pass,62.4,27.1,59.03,12.62,Destro (Direito),0,0.0,Complete,1
+31,Portugal,Vitor Machado Ferreira,Pass,57.1,40.3,62.9,-0.27,Destro (Direito),0,0.0,Complete,1
+31,Portugal,José Diogo Dalot Teixeira,Pass,75.9,75.7,56.74,-38.99,Destro (Direito),0,0.0,Complete,1
+31,Portugal,Vitor Machado Ferreira,Pass,69.7,70.1,58.62,-30.9,Destro (Direito),0,0.0,Complete,1
+31,Portugal,Ricardo Jorge Luz Horta,Pass,81.2,68.8,48.32,-36.59,Destro (Direito),0,0.0,Complete,1
+31,Portugal,Vitor Machado Ferreira,Pass,74.5,69.8,54.39,-33.22,Destro (Direito),0,0.0,Complete,1
+31,Portugal,José Diogo Dalot Teixeira,Pass,81.8,77.1,53.25,-44.16,Destro (Direito),0,0.0,Complete,1
+31,Portugal,Kléper Laveran Lima Ferreira,Pass,68.7,73.0,61.0,-32.75,Destro (Direito),0,0.0,Complete,1
+31,Portugal,Rúben Diogo Da Silva Neves,Pass,63.0,42.1,57.04,-2.11,Destro (Direito),0,0.0,Complete,1
+31,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,64.7,25.3,57.22,14.89,Destro (Direito),0,0.0,Complete,1
+31,Portugal,Rúben Diogo Da Silva Neves,Pass,51.5,35.8,68.63,3.51,Destro (Direito),0,0.0,Complete,1
+31,Portugal,Kléper Laveran Lima Ferreira,Pass,56.1,63.4,68.05,-20.11,Destro (Direito),0,0.0,Incomplete,0
+32,South Korea,Seung-Gyu Kim,Pass,13.1,38.8,106.91,0.64,Destro (Direito),0,0.0,Complete,1
+32,South Korea,Young-Gwon Kim,Pass,15.9,17.4,106.52,12.25,Canhoto (Esquerdo),0,0.0,Complete,1
+32,South Korea,Woo-Young Jung,Pass,30.2,21.1,91.77,11.89,Destro (Direito),0,0.0,Complete,1
+32,South Korea,In-Beom Hwang,Pass,40.6,23.6,81.08,11.67,Destro (Direito),0,0.0,Complete,1
+32,South Korea,Woo-Young Jung,Pass,36.0,16.9,87.12,15.38,Destro (Direito),0,0.0,Complete,1
+32,South Korea,In-Beom Hwang,Pass,40.6,39.7,79.4,0.22,Destro (Direito),0,0.0,Incomplete,0
+32,Portugal,João Pedro Cavaco Cancelo,Pass,31.6,28.5,89.14,7.41,Destro (Direito),0,0.0,Complete,1
+32,Portugal,Matheus Luiz Nunes,Pass,45.9,25.6,75.49,11.0,Destro (Direito),1,0.0,Incomplete,0
+32,Portugal,João Pedro Cavaco Cancelo,Pass,48.3,21.2,74.12,14.69,Destro (Direito),0,0.0,Out,0
+32,South Korea,Moon-Hwan Kim,Pass,27.7,80.0,100.59,-23.43,nan,0,0.0,Complete,1
+32,South Korea,Woo-Young Jung,Pass,27.4,51.3,93.29,-6.96,Destro (Direito),0,0.0,Incomplete,0
+33,Portugal,Kléper Laveran Lima Ferreira,Pass,30.9,40.8,89.1,-0.51,Canhoto (Esquerdo),0,0.0,Complete,1
+33,Portugal,Diogo Meireles Costa,Pass,8.0,42.2,112.02,-1.13,Destro (Direito),0,0.0,Complete,1
+33,Portugal,João Mário Naval da Costa Eduardo,Pass,44.9,9.1,81.21,22.36,Destro (Direito),0,0.0,Complete,1
+33,Portugal,João Pedro Cavaco Cancelo,Pass,36.8,13.3,87.38,17.79,Destro (Direito),0,0.0,Complete,1
+33,Portugal,Cristiano Ronaldo dos Santos Aveiro,Pass,56.8,21.5,65.85,16.32,Destro (Direito),0,0.0,Complete,1
+33,Portugal,João Mário Naval da Costa Eduardo,Pass,44.2,7.2,82.59,23.4,Destro (Direito),0,0.0,Complete,1
+33,Portugal,João Pedro Cavaco Cancelo,Pass,37.4,14.7,86.39,17.03,Canhoto (Esquerdo),0,0.0,Complete,1
+33,Portugal,Rúben Diogo Da Silva Neves,Pass,54.7,70.5,72.07,-25.04,Destro (Direito),0,0.0,Complete,1
+33,Portugal,Vitor Machado Ferreira,Pass,58.7,58.3,63.97,-16.62,Destro (Direito),0,0.0,Complete,1
+33,Portugal,Rúben Diogo Da Silva Neves,Pass,54.7,63.7,69.47,-19.95,Destro (Direito),0,0.0,Complete,1
+33,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,64.3,18.3,59.78,21.29,Destro (Direito),0,0.0,Complete,1
+33,Portugal,Vitor Machado Ferreira,Pass,64.8,27.7,56.55,12.56,Destro (Direito),1,0.0,Complete,1
+33,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,52.9,21.7,69.55,15.26,Destro (Direito),1,0.0,Complete,1
+33,Portugal,Diogo Meireles Costa,Pass,15.4,36.6,104.66,1.86,Destro (Direito),0,0.0,Complete,1
+34,Portugal,João Mário Naval da Costa Eduardo,Pass,120.0,0.1,39.9,90.0,Destro (Direito),0,0.0,Incomplete,0
+34,South Korea,Seung-Gyu Kim,Pass,10.1,35.6,109.99,2.29,Keeper Arm,0,0.0,Complete,1
+34,South Korea,Woo-Young Jung,Pass,37.9,5.2,89.17,22.97,Destro (Direito),0,0.0,Complete,1
+34,South Korea,In-Beom Hwang,Pass,43.1,13.6,81.31,18.95,Destro (Direito),0,0.0,Complete,1
+34,South Korea,Kyung-Won Kwon,Pass,37.9,59.8,84.45,-13.56,Destro (Direito),0,0.0,Complete,1
+35,South Korea,In-Beom Hwang,Pass,51.8,48.4,68.72,-7.02,Destro (Direito),0,0.0,Complete,1
+35,South Korea,Moon-Hwan Kim,Pass,59.9,72.2,68.18,-28.18,Other,0,0.0,Complete,1
+35,South Korea,In-Beom Hwang,Pass,57.2,56.2,64.86,-14.46,Destro (Direito),0,0.0,Complete,1
+35,South Korea,Woo-Young Jung,Pass,52.2,36.6,67.89,2.87,Canhoto (Esquerdo),0,0.0,Complete,1
+35,South Korea,Young-Gwon Kim,Pass,56.3,8.6,71.02,26.24,Canhoto (Esquerdo),0,0.0,Complete,1
+35,South Korea,In-Beom Hwang,Pass,63.0,26.9,58.49,12.94,Canhoto (Esquerdo),0,0.0,Complete,1
+35,South Korea,Young-Gwon Kim,Pass,57.7,4.5,71.7,29.68,Canhoto (Esquerdo),0,0.0,Complete,1
+35,South Korea,Woo-Young Jung,Pass,54.3,24.7,67.46,13.11,Destro (Direito),0,0.0,Complete,1
+35,South Korea,Moon-Hwan Kim,Pass,93.4,75.0,43.96,-52.77,Cabeça,0,0.0,Incomplete,0
+35,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,20.2,28.8,100.43,6.4,Cabeça,0,0.0,Complete,1
+35,South Korea,In-Beom Hwang,Pass,92.5,33.4,28.28,13.5,Canhoto (Esquerdo),0,0.0,Complete,1
+35,South Korea,Jin-Su Kim,Pass,96.7,8.6,39.1,53.42,Destro (Direito),0,0.0,Incomplete,0
+35,Portugal,Diogo Meireles Costa,Pass,12.9,38.6,107.11,0.75,Keeper Arm,0,0.0,Complete,1
+36,Portugal,Kléper Laveran Lima Ferreira,Pass,33.0,42.8,87.05,-1.84,Destro (Direito),0,0.0,Complete,1
+36,Portugal,Rúben Diogo Da Silva Neves,Pass,57.1,61.4,66.44,-18.79,Destro (Direito),0,0.0,Complete,1
+36,Portugal,Kléper Laveran Lima Ferreira,Pass,44.9,66.2,79.54,-19.23,Destro (Direito),0,0.0,Complete,1
+36,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,43.5,35.0,76.66,3.74,Destro (Direito),0,0.0,Complete,1
+36,Portugal,Kléper Laveran Lima Ferreira,Pass,48.3,67.9,76.94,-21.26,Destro (Direito),0,0.0,Complete,1
+36,Portugal,José Diogo Dalot Teixeira,Pass,103.7,77.8,41.16,-66.67,Destro (Direito),0,0.0,Complete,1
+36,Portugal,Ricardo Jorge Luz Horta,Pass,107.0,49.0,15.81,-34.7,Destro (Direito),0,0.0,Complete,1
+36,Portugal,Matheus Luiz Nunes,Pass,96.5,75.3,42.41,-56.35,Cabeça,1,0.0,Complete,1
+36,Portugal,José Diogo Dalot Teixeira,Pass,104.6,77.1,40.17,-67.46,Destro (Direito),0,0.0,Complete,1
+36,Portugal,Matheus Luiz Nunes,Pass,93.1,76.1,45.02,-53.31,Destro (Direito),0,0.0,Complete,1
+36,Portugal,Kléper Laveran Lima Ferreira,Pass,64.7,64.2,60.36,-23.63,Destro (Direito),0,0.0,Complete,1
+36,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,64.7,35.8,55.46,4.34,Destro (Direito),0,0.0,Complete,1
+36,Portugal,João Pedro Cavaco Cancelo,Pass,69.3,17.5,55.47,23.93,Destro (Direito),0,0.0,Complete,1
+36,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,63.8,35.4,56.39,4.68,Canhoto (Esquerdo),0,0.0,Complete,1
+37,Portugal,Kléper Laveran Lima Ferreira,Pass,69.3,65.1,56.57,-26.34,Destro (Direito),0,0.0,Complete,1
+37,Portugal,José Diogo Dalot Teixeira,Pass,71.1,75.7,60.55,-36.13,Destro (Direito),0,0.0,Complete,1
+37,Portugal,Kléper Laveran Lima Ferreira,Pass,64.4,70.1,63.22,-28.43,Destro (Direito),0,0.0,Complete,1
+37,Portugal,Vitor Machado Ferreira,Pass,71.3,63.7,54.16,-25.95,Destro (Direito),0,0.0,Complete,1
+37,Portugal,José Diogo Dalot Teixeira,Pass,69.0,76.5,62.72,-35.59,Destro (Direito),0,0.0,Complete,1
+37,Portugal,Kléper Laveran Lima Ferreira,Pass,57.5,69.5,69.11,-25.27,Destro (Direito),0,0.0,Complete,1
+37,Portugal,Vitor Machado Ferreira,Pass,71.1,47.3,49.44,-8.49,Destro (Direito),0,0.0,Complete,1
+37,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,57.0,31.7,63.54,7.51,Destro (Direito),0,0.0,Complete,1
+37,Portugal,Rúben Diogo Da Silva Neves,Pass,57.8,24.5,64.1,13.99,Destro (Direito),0,0.0,Complete,1
+37,Portugal,Kléper Laveran Lima Ferreira,Pass,57.4,49.1,63.26,-8.27,Destro (Direito),0,0.0,Complete,1
+37,Portugal,Vitor Machado Ferreira,Pass,78.5,49.7,42.62,-13.16,No Touch,0,0.0,Complete,1
+37,Portugal,Cristiano Ronaldo dos Santos Aveiro,Pass,83.9,43.2,36.24,-5.07,Destro (Direito),0,0.0,Complete,1
+37,Portugal,Vitor Machado Ferreira,Pass,87.4,52.7,34.99,-21.28,Destro (Direito),1,0.0,Complete,1
+37,Portugal,Cristiano Ronaldo dos Santos Aveiro,Pass,88.6,44.9,31.78,-8.87,Destro (Direito),0,0.0,Incomplete,0
+38,South Korea,Seung-Gyu Kim,Pass,5.0,22.7,116.29,8.56,Destro (Direito),0,0.0,Incomplete,0
+38,Portugal,Kléper Laveran Lima Ferreira,Pass,38.6,70.9,87.07,-20.79,Destro (Direito),0,0.0,Complete,1
+38,Portugal,Rúben Diogo Da Silva Neves,Pass,39.2,65.5,84.73,-17.52,Destro (Direito),0,0.0,Incomplete,0
+38,Portugal,João Pedro Cavaco Cancelo,Pass,74.5,0.1,60.52,41.25,nan,0,0.0,Complete,1
+38,South Korea,In-Beom Hwang,Pass,9.2,66.4,113.9,-13.4,Destro (Direito),0,0.0,Out,0
+38,Portugal,João Pedro Cavaco Cancelo,Pass,79.8,0.1,56.64,44.79,nan,0,0.0,Complete,1
+38,Portugal,João Mário Naval da Costa Eduardo,Pass,88.2,8.8,44.55,44.45,Destro (Direito),0,0.0,Complete,1
+38,Portugal,João Pedro Cavaco Cancelo,Pass,82.3,5.4,51.17,42.54,Destro (Direito),0,0.0,Complete,1
+38,South Korea,Jae-Sung Lee,Pass,33.9,71.0,91.51,-19.8,Canhoto (Esquerdo),0,0.0,Complete,1
+38,South Korea,Kang-In Lee,Pass,54.0,61.4,69.38,-17.96,Canhoto (Esquerdo),0,0.0,Complete,1
+39,South Korea,Moon-Hwan Kim,Pass,99.9,80.0,44.77,-63.32,nan,0,0.0,Complete,1
+39,South Korea,Gue-Sung Cho,Pass,108.3,67.7,30.07,-67.1,Canhoto (Esquerdo),0,0.0,Out,0
+39,Portugal,João Pedro Cavaco Cancelo,Pass,16.5,0.1,110.92,21.08,nan,0,0.0,Complete,1
+39,Portugal,Cristiano Ronaldo dos Santos Aveiro,Pass,33.8,7.0,92.3,20.95,Cabeça,0,0.0,Incomplete,0
+39,Portugal,Diogo Meireles Costa,Pass,8.4,47.6,111.86,-3.9,Keeper Arm,0,0.0,Complete,1
+40,Portugal,Ricardo Jorge Luz Horta,Pass,36.8,68.8,88.04,-19.09,Destro (Direito),1,0.0,Complete,1
+40,Portugal,José Diogo Dalot Teixeira,Pass,63.4,75.6,66.86,-32.17,Destro (Direito),0,0.0,Complete,1
+40,Portugal,João Mário Naval da Costa Eduardo,Pass,94.5,16.2,34.88,43.03,Destro (Direito),0,0.0,Complete,1
+40,Portugal,Vitor Machado Ferreira,Pass,88.9,22.1,35.88,29.92,Destro (Direito),0,0.0,Complete,1
+40,Portugal,Matheus Luiz Nunes,Pass,83.6,39.0,36.41,1.57,Destro (Direito),0,0.0,Complete,1
+40,Portugal,Rúben Diogo Da Silva Neves,Pass,79.0,30.6,42.06,12.91,Destro (Direito),0,0.0,Complete,1
+40,Portugal,Vitor Machado Ferreira,Pass,84.4,22.1,39.85,26.69,Destro (Direito),0,0.0,Complete,1
+40,Portugal,João Pedro Cavaco Cancelo,Pass,101.9,7.4,37.29,60.96,Destro (Direito),0,0.0,Complete,1
+40,Portugal,Vitor Machado Ferreira,Pass,89.0,14.7,40.01,39.22,Destro (Direito),0,0.0,Complete,1
+40,Portugal,João Mário Naval da Costa Eduardo,Pass,88.2,29.2,33.58,18.76,Destro (Direito),1,0.0,Complete,1
+40,Portugal,Rúben Diogo Da Silva Neves,Pass,78.0,24.5,44.77,20.26,Destro (Direito),0,0.0,Complete,1
+40,South Korea,Seung-Gyu Kim,Pass,6.0,36.0,114.07,2.01,Canhoto (Esquerdo),0,0.0,Complete,1
+40,South Korea,Kyung-Won Kwon,Pass,22.2,65.4,101.04,-14.56,Canhoto (Esquerdo),0,0.0,Complete,1
+41,Portugal,João Pedro Cavaco Cancelo,Pass,78.8,0.1,57.35,44.08,nan,0,0.0,Complete,1
+41,Portugal,Cristiano Ronaldo dos Santos Aveiro,Pass,84.1,10.5,46.47,39.41,Other,0,0.0,Complete,1
+41,Portugal,João Pedro Cavaco Cancelo,Pass,79.4,6.1,52.89,39.86,Destro (Direito),1,0.0,Complete,1
+41,Portugal,João Mário Naval da Costa Eduardo,Pass,93.2,12.6,38.33,45.63,Destro (Direito),0,0.0,Complete,1
+41,Portugal,João Pedro Cavaco Cancelo,Pass,103.7,7.0,36.81,63.71,Destro (Direito),0,0.0,Complete,1
+41,Portugal,Vitor Machado Ferreira,Pass,85.7,8.8,46.37,42.29,Destro (Direito),0,0.0,Complete,1
+41,Portugal,José Diogo Dalot Teixeira,Pass,74.9,74.2,56.6,-37.17,Destro (Direito),0,0.0,Complete,1
+41,Portugal,Ricardo Jorge Luz Horta,Pass,109.6,69.1,30.9,-70.33,Destro (Direito),0,0.0,Incomplete,0
+42,South Korea,Seung-Gyu Kim,Pass,6.0,44.0,114.07,-2.01,Destro (Direito),0,0.0,Incomplete,0
+42,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,29.8,26.7,91.18,8.39,nan,1,0.0,Complete,1
+42,Portugal,Diogo Meireles Costa,Pass,8.5,33.1,111.71,3.54,Destro (Direito),0,0.0,Complete,1
+42,Portugal,Kléper Laveran Lima Ferreira,Pass,21.7,67.4,102.05,-15.58,Destro (Direito),0,0.0,Complete,1
+42,Portugal,José Diogo Dalot Teixeira,Pass,35.6,77.1,92.19,-23.73,Destro (Direito),0,0.0,Complete,1
+42,Portugal,Kléper Laveran Lima Ferreira,Pass,37.4,69.5,87.71,-19.65,Destro (Direito),0,0.0,Complete,1
+42,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,45.1,29.5,75.63,7.98,Destro (Direito),0,0.0,Complete,1
+42,Portugal,Kléper Laveran Lima Ferreira,Pass,48.6,65.5,75.82,-19.65,Destro (Direito),0,0.0,Complete,1
+42,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,43.3,41.4,76.71,-1.05,Destro (Direito),0,0.0,Complete,1
+42,Portugal,Vitor Machado Ferreira,Pass,45.1,20.5,77.4,14.59,Destro (Direito),0,0.0,Complete,1
+42,Portugal,Rúben Diogo Da Silva Neves,Pass,46.3,31.6,74.18,6.5,Destro (Direito),0,0.0,Complete,1
+43,Portugal,Vitor Machado Ferreira,Pass,44.9,14.2,79.41,18.96,Destro (Direito),0,0.0,Complete,1
+43,Portugal,Rúben Diogo Da Silva Neves,Pass,43.3,30.9,77.24,6.77,Destro (Direito),0,0.0,Complete,1
+43,Portugal,Kléper Laveran Lima Ferreira,Pass,39.1,71.9,86.96,-21.52,Destro (Direito),0,0.0,Complete,1
+43,Portugal,José Diogo Dalot Teixeira,Pass,70.1,76.0,61.53,-35.81,Destro (Direito),0,0.0,Complete,1
+43,Portugal,Rúben Diogo Da Silva Neves,Pass,63.4,56.1,58.85,-15.88,Destro (Direito),0,0.0,Complete,1
+43,Portugal,Cristiano Ronaldo dos Santos Aveiro,Pass,74.1,59.5,49.87,-23.02,Canhoto (Esquerdo),0,0.0,Complete,1
+43,Portugal,José Diogo Dalot Teixeira,Pass,78.1,76.0,55.24,-40.67,Destro (Direito),0,0.0,Complete,1
+43,South Korea,Jin-Su Kim,Pass,6.7,25.4,114.24,7.34,Destro (Direito),0,0.0,Incomplete,0
+43,Portugal,Kléper Laveran Lima Ferreira,Pass,75.2,73.3,55.82,-36.62,Destro (Direito),0,0.0,Complete,1
+43,Portugal,João Mário Naval da Costa Eduardo,Pass,98.6,76.5,42.31,-59.62,Destro (Direito),0,0.0,Complete,1
+43,Portugal,José Diogo Dalot Teixeira,Pass,101.5,60.2,27.39,-47.52,Destro (Direito),0,0.0,Complete,1
+43,Portugal,Vitor Machado Ferreira,Pass,99.5,56.9,26.57,-39.5,Destro (Direito),0,0.0,Complete,1
+43,Portugal,José Diogo Dalot Teixeira,Pass,105.8,63.7,27.63,-59.07,Destro (Direito),0,0.0,Complete,1
+45,South Korea,Seung-Gyu Kim,Pass,21.1,52.7,99.71,-7.32,Destro (Direito),0,0.0,Complete,1
+45,South Korea,Gue-Sung Cho,Pass,87.9,63.2,39.61,-35.86,nan,1,0.0,Incomplete,0
+45,South Korea,Gue-Sung Cho,Pass,89.6,54.4,33.64,-25.35,nan,1,0.0,Incomplete,0
+45,Portugal,Kléper Laveran Lima Ferreira,Pass,18.3,42.5,101.73,-1.41,Cabeça,0,0.0,Incomplete,0
+45,South Korea,In-Beom Hwang,Pass,108.3,4.8,37.09,71.61,Destro (Direito),0,0.0,Complete,1
+45,South Korea,Jin-Su Kim,Pass,88.5,6.2,46.2,47.02,Destro (Direito),0,0.0,Complete,1
+45,South Korea,Jae-Sung Lee,Pass,96.0,20.1,31.18,39.66,Canhoto (Esquerdo),0,0.0,Complete,1
+45,South Korea,In-Beom Hwang,Pass,92.1,5.2,44.6,51.28,Destro (Direito),0,0.0,Out,0
+46,Portugal,Diogo Meireles Costa,Pass,7.0,36.1,113.07,1.98,Destro (Direito),0,0.0,Incomplete,0
+46,South Korea,Young-Gwon Kim,Pass,22.9,33.0,97.35,4.12,Cabeça,0,0.0,Incomplete,0
+46,Portugal,João Mário Naval da Costa Eduardo,Pass,120.0,80.0,40.0,-90.0,Destro (Direito),0,0.0,Complete,1
+46,Portugal,Rúben Diogo Da Silva Neves,Pass,94.1,17.4,34.37,41.11,Destro (Direito),0,0.0,Complete,1
+46,Portugal,Vitor Machado Ferreira,Pass,81.6,22.9,42.04,24.0,Destro (Direito),0,0.0,Complete,1
+46,Portugal,Matheus Luiz Nunes,Pass,117.5,57.4,17.58,-81.82,Canhoto (Esquerdo),0,0.0,Incomplete,0
+46,South Korea,Heung-Min Son,Pass,3.2,9.2,120.79,14.77,Destro (Direito),0,0.0,Out,0
+45,Portugal,Cristiano Ronaldo dos Santos Aveiro,Pass,60.0,40.0,60.0,0.0,Destro (Direito),0,0.0,Complete,1
+45,Portugal,Rúben Diogo Da Silva Neves,Pass,45.4,45.3,74.79,-4.06,Destro (Direito),0,0.0,Complete,1
+45,Portugal,José Diogo Dalot Teixeira,Pass,51.0,71.5,75.85,-24.54,Destro (Direito),1,0.0,Complete,1
+45,Portugal,Kléper Laveran Lima Ferreira,Pass,39.2,71.2,86.61,-21.11,Destro (Direito),0,0.0,Complete,1
+45,Portugal,Vitor Machado Ferreira,Pass,63.6,40.2,56.4,-0.2,Destro (Direito),1,0.0,Complete,1
+45,Portugal,Matheus Luiz Nunes,Pass,67.4,43.6,52.72,-3.92,Canhoto (Esquerdo),0,0.0,Complete,1
+45,Portugal,João Mário Naval da Costa Eduardo,Pass,81.0,24.1,42.12,22.18,Canhoto (Esquerdo),0,0.0,Complete,1
+45,Portugal,João Pedro Cavaco Cancelo,Pass,106.8,14.2,28.98,62.9,Canhoto (Esquerdo),0,0.0,Out,0
+45,South Korea,Seung-Gyu Kim,Pass,7.0,44.1,113.07,-2.08,Destro (Direito),0,0.0,Complete,1
+46,South Korea,Young-Gwon Kim,Pass,12.0,16.1,110.61,12.48,Canhoto (Esquerdo),0,0.0,Incomplete,0
+46,Portugal,Kléper Laveran Lima Ferreira,Pass,49.1,69.5,76.79,-22.59,Destro (Direito),0,0.0,Complete,1
+46,Portugal,Rúben Diogo Da Silva Neves,Pass,54.9,53.5,66.49,-11.72,Destro (Direito),1,0.0,Complete,1
+46,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,18.7,23.5,102.63,9.25,Destro (Direito),0,0.0,Complete,1
+46,Portugal,Rúben Diogo Da Silva Neves,Pass,36.8,39.9,83.2,0.07,Destro (Direito),0,0.0,Complete,1
+46,Portugal,Vitor Machado Ferreira,Pass,50.1,30.7,70.52,7.58,Destro (Direito),0,0.0,Complete,1
+46,Portugal,João Pedro Cavaco Cancelo,Pass,67.4,4.4,63.51,34.09,Destro (Direito),0,0.0,Complete,1
+46,Portugal,Vitor Machado Ferreira,Pass,56.9,19.8,66.25,17.75,Destro (Direito),0,0.0,Complete,1
+46,Portugal,Matheus Luiz Nunes,Pass,57.9,46.4,62.43,-5.88,Destro (Direito),0,0.0,Complete,1
+46,Portugal,Kléper Laveran Lima Ferreira,Pass,62.6,66.5,63.22,-24.78,Destro (Direito),0,0.0,Pass Offside,0
+47,South Korea,Seung-Gyu Kim,Pass,23.0,33.2,97.24,4.01,Destro (Direito),0,0.0,Complete,1
+47,South Korea,Gue-Sung Cho,Pass,86.4,6.6,47.38,44.83,nan,1,0.0,Incomplete,0
+47,Portugal,Kléper Laveran Lima Ferreira,Pass,20.4,67.5,103.33,-15.44,Destro (Direito),0,0.0,Complete,1
+47,Portugal,Rúben Diogo Da Silva Neves,Pass,25.6,62.0,96.93,-13.12,Destro (Direito),0,0.0,Incomplete,0
+47,South Korea,Young-Gwon Kim,Pass,54.0,13.3,71.2,22.03,Canhoto (Esquerdo),0,0.0,Complete,1
+47,South Korea,Kang-In Lee,Pass,70.7,9.3,58.08,31.91,Cabeça,0,0.0,Complete,1
+47,South Korea,Jin-Su Kim,Pass,62.8,3.1,68.07,32.83,Canhoto (Esquerdo),0,0.0,Complete,1
+47,South Korea,Young-Gwon Kim,Pass,51.0,5.4,77.19,26.63,Canhoto (Esquerdo),0,0.0,Incomplete,0
+47,Portugal,José Diogo Dalot Teixeira,Pass,43.5,72.9,83.27,-23.27,Canhoto (Esquerdo),1,0.0,Incomplete,0
+47,South Korea,Woo-Young Jung,Pass,58.0,14.6,67.0,22.28,Destro (Direito),0,0.0,Incomplete,0
+47,Portugal,Kléper Laveran Lima Ferreira,Pass,30.3,52.4,90.55,-7.87,Cabeça,0,0.0,Complete,1
+47,Portugal,Diogo Meireles Costa,Pass,12.9,37.2,107.14,1.5,Keeper Arm,0,0.0,Complete,1
+47,Portugal,João Pedro Cavaco Cancelo,Pass,40.8,12.4,83.87,19.21,Canhoto (Esquerdo),0,0.0,Complete,1
+47,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,31.7,20.3,90.47,12.58,Destro (Direito),0,0.0,Complete,1
+47,Portugal,Kléper Laveran Lima Ferreira,Pass,44.7,57.3,77.26,-12.94,Destro (Direito),0,0.0,Complete,1
+47,Portugal,Rúben Diogo Da Silva Neves,Pass,46.0,38.7,74.01,1.01,Destro (Direito),0,0.0,Complete,1
+47,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,62.1,20.3,61.16,18.79,Destro (Direito),0,0.0,Complete,1
+48,Portugal,Kléper Laveran Lima Ferreira,Pass,61.9,58.3,60.91,-17.48,Destro (Direito),0,0.0,Complete,1
+48,Portugal,Vitor Machado Ferreira,Pass,69.3,48.1,51.34,-9.08,Destro (Direito),0,0.0,Complete,1
+48,Portugal,Ricardo Jorge Luz Horta,Pass,75.6,48.9,45.28,-11.33,Destro (Direito),0,0.0,Complete,1
+48,Portugal,Vitor Machado Ferreira,Pass,73.3,50.7,47.91,-12.9,Destro (Direito),0,0.0,Complete,1
+48,Portugal,Matheus Luiz Nunes,Pass,75.3,61.7,49.69,-25.89,Destro (Direito),1,0.0,Complete,1
+48,Portugal,Kléper Laveran Lima Ferreira,Pass,57.2,56.1,64.83,-14.38,Destro (Direito),0,0.0,Complete,1
+48,Portugal,Rúben Diogo Da Silva Neves,Pass,77.4,24.5,45.33,19.99,Destro (Direito),0,0.0,Complete,1
+48,Portugal,João Pedro Cavaco Cancelo,Pass,94.4,2.2,45.65,55.89,Destro (Direito),0,0.0,Complete,1
+48,Portugal,Rúben Diogo Da Silva Neves,Pass,73.0,12.9,54.25,29.97,Destro (Direito),0,0.0,Complete,1
+48,Portugal,Kléper Laveran Lima Ferreira,Pass,63.6,44.3,56.56,-4.36,Destro (Direito),0,0.0,Complete,1
+48,Portugal,Matheus Luiz Nunes,Pass,71.8,62.0,52.98,-24.53,Destro (Direito),0,0.0,Complete,1
+48,Portugal,Kléper Laveran Lima Ferreira,Pass,56.6,52.4,64.6,-11.07,Canhoto (Esquerdo),0,0.0,Complete,1
+48,Portugal,Vitor Machado Ferreira,Pass,66.1,50.4,54.89,-10.92,Destro (Direito),0,0.0,Complete,1
+48,Portugal,Kléper Laveran Lima Ferreira,Pass,60.3,61.0,63.29,-19.38,Canhoto (Esquerdo),1,0.0,Out,0
+48,South Korea,Jin-Su Kim,Pass,62.9,0.1,69.66,34.94,nan,0,0.0,Complete,1
+48,South Korea,Woo-Young Jung,Pass,47.5,7.4,79.49,24.21,Destro (Direito),0,0.0,Complete,1
+48,South Korea,Young-Gwon Kim,Pass,25.0,6.1,100.87,19.64,Destro (Direito),0,0.0,Complete,1
+48,South Korea,Seung-Gyu Kim,Pass,13.0,34.5,107.14,2.94,Destro (Direito),0,0.0,Complete,1
+49,South Korea,Woo-Young Jung,Pass,26.0,35.5,94.11,2.74,Destro (Direito),0,0.0,Complete,1
+49,South Korea,Seung-Gyu Kim,Pass,7.3,32.7,112.94,3.71,Destro (Direito),0,0.0,Incomplete,0
+49,Portugal,Rúben Diogo Da Silva Neves,Pass,82.8,21.1,41.73,26.93,Destro (Direito),0,0.0,Complete,1
+49,Portugal,João Mário Naval da Costa Eduardo,Pass,101.3,13.9,32.11,54.38,Destro (Direito),0,0.0,Complete,1
+49,Portugal,João Pedro Cavaco Cancelo,Pass,94.8,9.8,39.33,50.16,Destro (Direito),0,0.0,Incomplete,0
+49,South Korea,Gue-Sung Cho,Pass,40.1,40.9,79.91,-0.65,Cabeça,0,0.0,Incomplete,0
+49,Portugal,Matheus Luiz Nunes,Pass,86.2,43.9,34.02,-6.58,Destro (Direito),0,0.0,Complete,1
+49,Portugal,Ricardo Jorge Luz Horta,Pass,93.4,39.9,26.6,0.22,Destro (Direito),0,0.0,Complete,1
+49,Portugal,Vitor Machado Ferreira,Pass,92.4,36.4,27.83,7.43,Destro (Direito),0,0.0,Complete,1
+49,Portugal,Ricardo Jorge Luz Horta,Pass,88.7,39.9,31.3,0.18,Canhoto (Esquerdo),0,0.0,Complete,1
+49,Portugal,João Pedro Cavaco Cancelo,Pass,101.3,21.5,26.3,44.69,Destro (Direito),0,0.0,Complete,1
+49,Portugal,João Mário Naval da Costa Eduardo,Pass,106.8,13.6,29.52,63.43,Destro (Direito),0,0.0,Complete,1
+49,Portugal,João Pedro Cavaco Cancelo,Pass,94.1,3.9,44.43,54.34,Destro (Direito),0,0.0,Complete,1
+49,Portugal,João Mário Naval da Costa Eduardo,Pass,82.0,14.9,45.54,33.45,Destro (Direito),0,0.0,Complete,1
+49,Portugal,Kléper Laveran Lima Ferreira,Pass,62.8,49.1,57.92,-9.04,Destro (Direito),0,0.0,Complete,1
+49,Portugal,José Diogo Dalot Teixeira,Pass,70.3,72.9,59.6,-33.5,Destro (Direito),0,0.0,Complete,1
+49,Portugal,Matheus Luiz Nunes,Pass,80.2,76.4,53.94,-42.45,Destro (Direito),0,0.0,Complete,1
+49,Portugal,José Diogo Dalot Teixeira,Pass,67.8,75.2,62.96,-33.99,Destro (Direito),1,0.0,Complete,1
+49,Portugal,Kléper Laveran Lima Ferreira,Pass,45.7,74.0,81.71,-24.59,Canhoto (Esquerdo),0,0.0,Complete,1
+49,Portugal,Diogo Meireles Costa,Pass,15.6,44.3,104.49,-2.36,Destro (Direito),1,0.0,Out,0
+50,South Korea,Moon-Hwan Kim,Pass,49.8,80.0,80.8,-29.67,nan,0,0.0,Complete,1
+50,South Korea,Jae-Sung Lee,Pass,55.7,69.0,70.54,-24.28,Destro (Direito),0,0.0,Complete,1
+50,South Korea,Moon-Hwan Kim,Pass,51.9,78.5,78.23,-29.48,Destro (Direito),0,0.0,Incomplete,0
+50,Portugal,Diogo Meireles Costa,Pass,19.9,26.9,100.95,7.46,Destro (Direito),1,0.0,Incomplete,0
+50,South Korea,Heung-Min Son,Pass,73.2,71.6,56.47,-34.03,nan,1,0.0,Complete,1
+50,South Korea,Jae-Sung Lee,Pass,76.1,61.3,48.79,-25.88,Cabeça,0,0.0,Incomplete,0
+50,Portugal,Vitor Machado Ferreira,Pass,53.2,16.9,70.68,19.08,Destro (Direito),0,0.0,Complete,1
+50,Portugal,Cristiano Ronaldo dos Santos Aveiro,Pass,79.5,11.4,49.58,35.23,Destro (Direito),0,0.0,Complete,1
+50,Portugal,Matheus Luiz Nunes,Pass,93.1,55.1,30.85,-29.31,Destro (Direito),0,0.0,Incomplete,0
+50,Portugal,José Diogo Dalot Teixeira,Pass,76.6,67.8,51.54,-32.64,Canhoto (Esquerdo),1,0.0,Complete,1
+50,Portugal,Rúben Diogo Da Silva Neves,Pass,76.3,53.4,45.71,-17.05,Destro (Direito),1,0.0,Complete,1
+50,Portugal,João Pedro Cavaco Cancelo,Pass,72.3,17.6,52.7,25.15,Destro (Direito),0,0.0,Complete,1
+50,Portugal,João Mário Naval da Costa Eduardo,Pass,97.1,12.1,36.09,50.62,Destro (Direito),0,0.0,Complete,1
+50,Portugal,João Pedro Cavaco Cancelo,Pass,91.0,15.9,37.71,39.73,Destro (Direito),0,0.0,Complete,1
+50,Portugal,Vitor Machado Ferreira,Pass,85.6,17.9,40.89,32.72,Destro (Direito),0,0.0,Complete,1
+51,Portugal,João Pedro Cavaco Cancelo,Pass,94.4,9.8,39.59,49.71,Destro (Direito),0,0.0,Incomplete,0
+51,Portugal,João Pedro Cavaco Cancelo,Pass,86.9,10.4,44.4,41.8,Destro (Direito),0,0.0,Complete,1
+51,Portugal,Vitor Machado Ferreira,Pass,80.8,5.0,52.55,41.76,Destro (Direito),0,0.0,Complete,1
+51,Portugal,João Pedro Cavaco Cancelo,Pass,74.7,20.6,49.28,23.18,Destro (Direito),0,0.0,Complete,1
+51,Portugal,Rúben Diogo Da Silva Neves,Pass,64.4,44.9,55.82,-5.04,Destro (Direito),0,0.0,Complete,1
+51,Portugal,José Diogo Dalot Teixeira,Pass,76.6,66.0,50.59,-30.92,Destro (Direito),0,0.0,Complete,1
+51,Portugal,Kléper Laveran Lima Ferreira,Pass,58.6,60.7,64.8,-18.63,Destro (Direito),0,0.0,Complete,1
+51,Portugal,Rúben Diogo Da Silva Neves,Pass,45.0,50.4,75.72,-7.89,Destro (Direito),0,0.0,Complete,1
+51,Portugal,Kléper Laveran Lima Ferreira,Pass,61.1,70.5,66.33,-27.38,Destro (Direito),0,0.0,Complete,1
+51,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,52.4,32.0,68.07,6.75,Destro (Direito),0,0.0,Complete,1
+51,Portugal,Vitor Machado Ferreira,Pass,70.8,21.8,52.46,20.3,Destro (Direito),0,0.0,Complete,1
+51,Portugal,João Pedro Cavaco Cancelo,Pass,100.3,11.1,34.98,55.72,Destro (Direito),0,0.0,Complete,1
+51,Portugal,Vitor Machado Ferreira,Pass,90.4,20.8,35.28,32.97,Destro (Direito),0,0.0,Pass Offside,0
+52,South Korea,Kyung-Won Kwon,Pass,15.1,41.9,104.92,-1.04,Destro (Direito),0,0.0,Complete,1
+52,South Korea,Moon-Hwan Kim,Pass,35.9,75.9,91.44,-23.12,Destro (Direito),0,0.0,Complete,1
+52,South Korea,Kyung-Won Kwon,Pass,16.1,56.7,105.23,-9.13,Canhoto (Esquerdo),0,0.0,Complete,1
+52,South Korea,Young-Gwon Kim,Pass,19.9,14.6,103.27,14.24,Canhoto (Esquerdo),0,0.0,Complete,1
+52,South Korea,Jin-Su Kim,Pass,50.6,3.7,78.32,27.61,Canhoto (Esquerdo),0,0.0,Complete,1
+52,South Korea,Gue-Sung Cho,Pass,109.9,8.2,33.37,72.38,Canhoto (Esquerdo),0,0.0,Complete,1
+52,South Korea,Jae-Sung Lee,Pass,100.2,26.0,24.25,35.26,Canhoto (Esquerdo),0,0.0,Incomplete,0
+52,Portugal,Ricardo Jorge Luz Horta,Pass,25.6,68.5,98.61,-16.8,Canhoto (Esquerdo),0,0.0,Incomplete,0
+54,South Korea,Jin-Su Kim,Pass,52.3,5.4,76.03,27.07,Canhoto (Esquerdo),0,0.0,Complete,1
+54,South Korea,Young-Gwon Kim,Pass,27.1,26.7,93.85,8.15,Destro (Direito),0,0.0,Complete,1
+54,South Korea,Kyung-Won Kwon,Pass,34.9,57.6,86.9,-11.68,Canhoto (Esquerdo),0,0.0,Complete,1
+54,South Korea,In-Beom Hwang,Pass,38.3,54.0,82.89,-9.72,Destro (Direito),0,0.0,Complete,1
+54,South Korea,Kyung-Won Kwon,Pass,41.1,75.4,86.48,-24.16,Canhoto (Esquerdo),0,0.0,Complete,1
+54,South Korea,In-Beom Hwang,Pass,37.6,68.7,87.26,-19.2,Canhoto (Esquerdo),0,0.0,Complete,1
+54,South Korea,Kyung-Won Kwon,Pass,39.6,78.5,89.14,-25.59,Canhoto (Esquerdo),0,0.0,Complete,1
+54,South Korea,In-Beom Hwang,Pass,27.1,60.3,95.09,-12.33,Destro (Direito),0,0.0,Complete,1
+54,South Korea,Seung-Gyu Kim,Pass,7.6,41.2,112.41,-0.61,Destro (Direito),0,0.0,Out,0
+54,Portugal,José Diogo Dalot Teixeira,Pass,91.0,80.0,49.41,-54.06,nan,0,0.0,Complete,1
+54,Portugal,Kléper Laveran Lima Ferreira,Pass,63.6,73.5,65.6,-30.71,Destro (Direito),0,0.0,Complete,1
+54,Portugal,Rúben Diogo Da Silva Neves,Pass,59.6,45.3,60.63,-5.01,Destro (Direito),0,0.0,Complete,1
+54,Portugal,Vitor Machado Ferreira,Pass,71.8,28.0,49.67,13.98,Destro (Direito),0,0.0,Complete,1
+54,Portugal,João Pedro Cavaco Cancelo,Pass,88.9,2.2,48.95,50.55,Canhoto (Esquerdo),0,0.0,Complete,1
+54,Portugal,Vitor Machado Ferreira,Pass,79.0,16.9,47.06,29.4,Destro (Direito),0,0.0,Complete,1
+54,Portugal,Rúben Diogo Da Silva Neves,Pass,85.9,58.9,38.99,-29.0,Canhoto (Esquerdo),1,0.0,Complete,1
+55,Portugal,José Diogo Dalot Teixeira,Pass,103.3,73.7,37.61,-63.64,Destro (Direito),0,0.0,Incomplete,0
+55,Portugal,Rúben Diogo Da Silva Neves,Pass,89.4,57.6,35.3,-29.91,Destro (Direito),0,0.0,Complete,1
+55,Portugal,João Pedro Cavaco Cancelo,Pass,115.3,18.8,21.71,77.5,Canhoto (Esquerdo),0,0.0,Complete,1
+55,Portugal,José Diogo Dalot Teixeira,Pass,97.9,72.7,39.47,-55.95,Destro (Direito),0,0.0,Incomplete,0
+55,South Korea,Jae-Sung Lee,Pass,24.3,15.8,98.71,14.19,Canhoto (Esquerdo),1,0.0,Complete,1
+55,South Korea,Gue-Sung Cho,Pass,35.2,22.5,86.59,11.66,Destro (Direito),0,0.0,Complete,1
+55,South Korea,Kang-In Lee,Pass,31.2,29.7,89.4,6.62,Canhoto (Esquerdo),0,0.0,Complete,1
+55,South Korea,In-Beom Hwang,Pass,55.7,48.8,64.9,-7.79,Destro (Direito),1,0.0,Complete,1
+55,South Korea,Gue-Sung Cho,Pass,72.8,33.0,47.72,8.44,Destro (Direito),0,0.0,Complete,1
+56,South Korea,Heung-Min Son,Pass,120.0,80.0,40.0,-90.0,Destro (Direito),0,0.0,Incomplete,0
+56,Portugal,Diogo Meireles Costa,Pass,6.0,36.0,114.07,2.01,Destro (Direito),0,0.0,Complete,1
+56,Portugal,Kléper Laveran Lima Ferreira,Pass,11.6,58.5,109.97,-9.69,Destro (Direito),0,0.0,Incomplete,0
+56,South Korea,Woo-Young Jung,Pass,62.7,44.2,57.45,-4.19,nan,1,0.0,Unknown,0
+57,South Korea,Kang-In Lee,Pass,79.2,31.7,41.64,11.5,Canhoto (Esquerdo),0,0.0,Out,0
+57,Portugal,Diogo Meireles Costa,Pass,6.0,36.0,114.07,2.01,Destro (Direito),0,0.0,Complete,1
+57,Portugal,Kléper Laveran Lima Ferreira,Pass,22.7,64.5,100.34,-14.13,Destro (Direito),0,0.0,Complete,1
+57,Portugal,Rúben Diogo Da Silva Neves,Pass,40.2,42.5,79.84,-1.79,Destro (Direito),0,0.0,Complete,1
+57,Portugal,João Pedro Cavaco Cancelo,Pass,55.9,20.8,66.91,16.67,Destro (Direito),0,0.0,Complete,1
+57,Portugal,Vitor Machado Ferreira,Pass,73.9,7.1,56.64,35.51,Destro (Direito),0,0.0,Complete,1
+57,Portugal,João Pedro Cavaco Cancelo,Pass,67.4,15.9,57.86,24.62,Destro (Direito),0,0.0,Complete,1
+58,Portugal,João Mário Naval da Costa Eduardo,Pass,67.8,27.2,53.75,13.78,Destro (Direito),0,0.0,Complete,1
+58,Portugal,Rúben Diogo Da Silva Neves,Pass,62.8,52.1,58.47,-11.94,Destro (Direito),0,0.0,Complete,1
+58,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,61.3,26.9,60.14,12.58,Destro (Direito),0,0.0,Complete,1
+58,Portugal,João Pedro Cavaco Cancelo,Pass,79.0,15.2,47.92,31.17,Destro (Direito),0,0.0,Complete,1
+58,Portugal,Vitor Machado Ferreira,Pass,86.6,7.7,46.46,44.04,Destro (Direito),0,0.0,Complete,1
+58,Portugal,João Mário Naval da Costa Eduardo,Pass,80.8,17.0,45.45,30.4,Destro (Direito),0,0.0,Complete,1
+58,Portugal,Vitor Machado Ferreira,Pass,79.7,18.3,45.77,28.3,Destro (Direito),0,0.0,Complete,1
+58,Portugal,João Mário Naval da Costa Eduardo,Pass,82.5,16.3,44.36,32.29,Destro (Direito),0,0.0,Complete,1
+58,Portugal,Cristiano Ronaldo dos Santos Aveiro,Pass,88.2,19.6,37.78,32.68,Destro (Direito),1,0.0,Complete,1
+58,Portugal,João Mário Naval da Costa Eduardo,Pass,79.3,12.4,49.18,34.14,Destro (Direito),0,0.0,Complete,1
+58,Portugal,Vitor Machado Ferreira,Pass,62.8,21.1,60.24,18.28,Destro (Direito),0,0.0,Complete,1
+58,Portugal,Kléper Laveran Lima Ferreira,Pass,55.6,50.7,65.28,-9.43,Destro (Direito),0,0.0,Complete,1
+58,Portugal,Matheus Luiz Nunes,Pass,79.3,43.5,40.85,-4.92,Destro (Direito),0,0.0,Complete,1
+58,Portugal,João Pedro Cavaco Cancelo,Pass,97.4,6.0,40.83,56.39,Destro (Direito),0,0.0,Complete,1
+58,South Korea,Heung-Min Son,Pass,21.2,76.7,105.4,-20.38,Destro (Direito),0,0.0,Incomplete,0
+58,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,74.0,2.7,59.22,39.04,Destro (Direito),0,0.0,Complete,1
+58,Portugal,Diogo Meireles Costa,Pass,33.0,33.0,87.28,4.6,Destro (Direito),0,0.0,Complete,1
+58,Portugal,Rúben Diogo Da Silva Neves,Pass,43.5,42.9,76.55,-2.17,Destro (Direito),0,0.0,Complete,1
+58,Portugal,Matheus Luiz Nunes,Pass,62.1,50.4,58.83,-10.18,Destro (Direito),0,0.0,Complete,1
+59,Portugal,José Diogo Dalot Teixeira,Pass,52.4,63.7,71.63,-19.32,Destro (Direito),1,0.0,Complete,1
+59,Portugal,Kléper Laveran Lima Ferreira,Pass,34.5,40.7,85.5,-0.47,Destro (Direito),0,0.0,Complete,1
+59,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,50.7,18.6,72.53,17.16,Destro (Direito),0,0.0,Complete,1
+59,Portugal,Vitor Machado Ferreira,Pass,54.9,24.5,66.92,13.39,Destro (Direito),0,0.0,Complete,1
+59,Portugal,Ricardo Jorge Luz Horta,Pass,100.3,68.1,34.32,-54.97,Destro (Direito),0,0.0,Out,0
+59,South Korea,Seung-Gyu Kim,Pass,7.0,44.1,113.07,-2.08,Destro (Direito),0,0.0,Complete,1
+59,South Korea,Young-Gwon Kim,Pass,4.8,24.5,116.24,7.66,Canhoto (Esquerdo),0,0.0,Complete,1
+59,South Korea,Jin-Su Kim,Pass,32.6,6.6,93.56,20.91,Canhoto (Esquerdo),0,0.0,Complete,1
+59,South Korea,Woo-Young Jung,Pass,23.7,20.5,98.25,11.45,Canhoto (Esquerdo),0,0.0,Complete,1
+59,South Korea,Young-Gwon Kim,Pass,17.5,12.9,106.02,14.81,Canhoto (Esquerdo),0,0.0,Incomplete,0
+60,Portugal,Matheus Luiz Nunes,Pass,21.1,39.7,98.9,0.17,Canhoto (Esquerdo),0,0.0,Complete,1
+60,Portugal,João Mário Naval da Costa Eduardo,Pass,52.7,2.2,77.19,29.32,Destro (Direito),0,0.0,Complete,1
+60,Portugal,Cristiano Ronaldo dos Santos Aveiro,Pass,58.6,4.2,71.07,30.24,Destro (Direito),0,0.0,Incomplete,0
+60,Portugal,João Pedro Cavaco Cancelo,Pass,68.1,0.1,65.46,37.55,nan,0,0.0,Complete,1
+60,Portugal,João Mário Naval da Costa Eduardo,Pass,75.3,3.2,57.9,39.46,Destro (Direito),0,0.0,Complete,1
+60,Portugal,Vitor Machado Ferreira,Pass,67.5,7.8,61.59,31.52,Destro (Direito),0,0.0,Complete,1
+60,Portugal,Rúben Diogo Da Silva Neves,Pass,62.6,26.5,58.97,13.23,Destro (Direito),0,0.0,Complete,1
+60,Portugal,Kléper Laveran Lima Ferreira,Pass,68.1,52.5,53.38,-13.54,Destro (Direito),0,0.0,Complete,1
+60,Portugal,Matheus Luiz Nunes,Pass,99.3,77.0,42.4,-60.77,Destro (Direito),0,0.0,Incomplete,0
+60,Portugal,José Diogo Dalot Teixeira,Pass,98.9,80.0,45.22,-62.19,nan,0,0.0,Complete,1
+60,Portugal,Rúben Diogo Da Silva Neves,Pass,82.5,62.7,43.84,-31.19,Destro (Direito),0,0.0,Complete,1
+60,Portugal,Kléper Laveran Lima Ferreira,Pass,67.5,69.9,60.42,-29.66,Destro (Direito),0,0.0,Complete,1
+60,Portugal,Rúben Diogo Da Silva Neves,Pass,75.3,54.4,46.96,-17.86,Destro (Direito),0,0.0,Complete,1
+60,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,69.3,28.8,51.92,12.46,Destro (Direito),0,0.0,Complete,1
+61,Portugal,João Mário Naval da Costa Eduardo,Pass,78.7,25.8,43.67,18.97,Destro (Direito),0,0.0,Complete,1
+61,Portugal,Vitor Machado Ferreira,Pass,87.2,48.9,33.99,-15.18,Destro (Direito),0,0.0,Complete,1
+61,Portugal,José Diogo Dalot Teixeira,Pass,79.0,60.0,45.62,-26.0,Canhoto (Esquerdo),1,0.0,Complete,1
+61,Portugal,Rúben Diogo Da Silva Neves,Pass,67.4,50.8,53.7,-11.6,Destro (Direito),0,0.0,Complete,1
+61,Portugal,Kléper Laveran Lima Ferreira,Pass,57.3,38.2,62.73,1.64,Destro (Direito),0,0.0,Complete,1
+61,Portugal,João Mário Naval da Costa Eduardo,Pass,67.5,36.4,52.62,3.92,Destro (Direito),0,0.0,Complete,1
+61,Portugal,Rúben Diogo Da Silva Neves,Pass,63.8,52.1,57.49,-12.15,Destro (Direito),0,0.0,Complete,1
+61,Portugal,José Diogo Dalot Teixeira,Pass,74.6,74.7,57.14,-37.39,Destro (Direito),0,0.0,Complete,1
+61,Portugal,Rúben Diogo Da Silva Neves,Pass,69.3,59.0,54.14,-20.54,Destro (Direito),0,0.0,Complete,1
+61,Portugal,João Pedro Cavaco Cancelo,Pass,111.8,22.3,19.51,65.14,Destro (Direito),0,0.0,Incomplete,0
+61,Portugal,Ricardo Jorge Luz Horta,Pass,100.6,29.7,21.96,27.97,Destro (Direito),1,0.0,Complete,1
+61,Portugal,Cristiano Ronaldo dos Santos Aveiro,Pass,100.3,24.1,25.32,38.91,Destro (Direito),0,0.0,Complete,1
+61,Portugal,Vitor Machado Ferreira,Pass,94.0,29.0,28.23,22.93,Destro (Direito),0,0.0,Incomplete,0
+61,South Korea,Moon-Hwan Kim,Pass,12.3,48.1,108.0,-4.3,Cabeça,0,0.0,Complete,1
+61,Portugal,João Pedro Cavaco Cancelo,Pass,79.7,4.2,53.9,41.62,Destro (Direito),0,0.0,Complete,1
+61,Portugal,Vitor Machado Ferreira,Pass,92.0,19.6,34.64,36.08,Destro (Direito),0,0.0,Incomplete,0
+61,South Korea,Kyung-Won Kwon,Pass,7.0,76.7,118.81,-17.99,Destro (Direito),0,0.0,Incomplete,0
+61,Portugal,João Pedro Cavaco Cancelo,Pass,89.4,1.2,49.41,51.74,Destro (Direito),0,0.0,Complete,1
+62,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,65.4,2.7,66.12,34.34,Destro (Direito),0,0.0,Complete,1
+62,Portugal,Rúben Diogo Da Silva Neves,Pass,76.0,30.5,45.01,12.18,Destro (Direito),0,0.0,Complete,1
+62,Portugal,João Mário Naval da Costa Eduardo,Pass,96.4,13.1,35.79,48.74,Destro (Direito),0,0.0,Complete,1
+63,South Korea,Moon-Hwan Kim,Pass,39.1,80.0,90.25,-26.31,nan,0,0.0,Complete,1
+63,South Korea,Gue-Sung Cho,Pass,62.9,75.1,67.03,-31.58,Cabeça,0,0.0,Incomplete,0
+63,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,49.4,7.7,77.64,24.58,Cabeça,0,0.0,Complete,1
+63,Portugal,João Pedro Cavaco Cancelo,Pass,52.9,1.5,77.36,29.85,Destro (Direito),0,0.0,Complete,1
+63,Portugal,Rúben Diogo Da Silva Neves,Pass,52.1,9.4,74.48,24.26,Destro (Direito),1,0.0,Complete,1
+63,Portugal,José Diogo Dalot Teixeira,Pass,39.8,35.3,80.34,3.35,Destro (Direito),0,0.0,Complete,1
+63,Portugal,Matheus Luiz Nunes,Pass,47.0,33.3,73.31,5.24,Destro (Direito),1,0.0,Complete,1
+63,Portugal,José Diogo Dalot Teixeira,Pass,57.6,61.0,65.84,-18.6,Destro (Direito),0,0.0,Complete,1
+63,Portugal,Rúben Diogo Da Silva Neves,Pass,68.1,34.7,52.17,5.83,Destro (Direito),0,0.0,Complete,1
+63,Portugal,João Mário Naval da Costa Eduardo,Pass,88.7,20.3,36.98,32.19,Destro (Direito),0,0.0,Complete,1
+63,Portugal,Cristiano Ronaldo dos Santos Aveiro,Pass,97.1,21.1,29.69,39.53,Destro (Direito),0,0.0,Complete,1
+63,Portugal,João Pedro Cavaco Cancelo,Pass,108.4,5.7,36.21,71.31,Canhoto (Esquerdo),0,0.0,Complete,1
+63,Portugal,Matheus Luiz Nunes,Pass,109.5,58.6,21.36,-60.55,Cabeça,0,0.0,Incomplete,0
+63,Portugal,José Diogo Dalot Teixeira,Pass,83.5,50.7,38.04,-16.34,Canhoto (Esquerdo),0,0.0,Complete,1
+63,Portugal,Ricardo Jorge Luz Horta,Pass,94.4,69.9,39.36,-49.43,Destro (Direito),0,0.0,Complete,1
+63,Portugal,Matheus Luiz Nunes,Pass,93.0,62.3,35.02,-39.55,Destro (Direito),0,0.0,Complete,1
+63,Portugal,Ricardo Jorge Luz Horta,Pass,92.7,73.5,43.22,-50.82,Destro (Direito),0,0.0,Complete,1
+63,Portugal,José Diogo Dalot Teixeira,Pass,85.9,66.0,42.88,-37.32,Destro (Direito),0,0.0,Out,0
+65,South Korea,Seung-Gyu Kim,Pass,7.0,36.1,113.07,1.98,Destro (Direito),0,0.0,Incomplete,0
+65,South Korea,Hee-Chan Hwang,Pass,98.3,33.9,22.54,15.7,Destro (Direito),0,0.0,Complete,1
+65,Portugal,Diogo Meireles Costa,Pass,11.5,35.0,108.62,2.64,Keeper Arm,0,0.0,Complete,1
+65,Portugal,João Pedro Cavaco Cancelo,Pass,22.4,18.3,99.98,12.54,Destro (Direito),0,0.0,Complete,1
+65,Portugal,Rafael Alexandre Conceição Leão,Pass,40.1,1.6,88.65,25.67,Destro (Direito),0,0.0,Complete,1
+65,Portugal,João Pedro Cavaco Cancelo,Pass,32.3,11.6,92.18,17.94,Destro (Direito),0,0.0,Complete,1
+65,Portugal,Rafael Alexandre Conceição Leão,Pass,58.9,7.1,69.39,28.3,Destro (Direito),0,0.0,Complete,1
+65,Portugal,João Mário Naval da Costa Eduardo,Pass,51.7,29.0,69.18,9.15,Destro (Direito),0,0.0,Complete,1
+65,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,33.3,30.3,87.24,6.38,Destro (Direito),0,0.0,Complete,1
+66,Portugal,João Maria Lobo Alves Palhinha Gonçalves,Pass,46.7,28.2,74.24,9.15,Destro (Direito),0,0.0,Complete,1
+66,Portugal,Kléper Laveran Lima Ferreira,Pass,52.1,51.1,68.8,-9.28,Destro (Direito),0,0.0,Complete,1
+66,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,46.0,22.3,76.09,13.45,Destro (Direito),0,0.0,Complete,1
+66,Portugal,João Pedro Cavaco Cancelo,Pass,53.2,13.3,71.94,21.79,Destro (Direito),0,0.0,Complete,1
+66,Portugal,Vitor Machado Ferreira,Pass,57.9,8.8,69.5,26.68,Destro (Direito),1,0.0,Complete,1
+66,Portugal,João Pedro Cavaco Cancelo,Pass,31.7,14.3,91.96,16.23,Destro (Direito),0,0.0,Complete,1
+66,Portugal,Diogo Meireles Costa,Pass,8.0,41.5,112.01,-0.77,Destro (Direito),1,0.0,Complete,1
+66,Portugal,José Diogo Dalot Teixeira,Pass,25.1,67.5,98.8,-16.16,Canhoto (Esquerdo),1,0.0,Incomplete,0
+66,South Korea,Woo-Young Jung,Pass,79.6,22.1,44.19,23.9,Destro (Direito),0,0.0,Complete,1
+66,South Korea,Moon-Hwan Kim,Pass,83.0,77.7,52.82,-45.54,nan,1,0.0,Incomplete,0
+66,Portugal,João Pedro Cavaco Cancelo,Pass,22.8,17.0,99.88,13.31,Destro (Direito),0,0.0,Complete,1
+66,Portugal,João Mário Naval da Costa Eduardo,Pass,44.5,29.7,76.2,7.77,Canhoto (Esquerdo),1,0.0,Complete,1
+66,Portugal,João Maria Lobo Alves Palhinha Gonçalves,Pass,38.2,35.3,81.93,3.29,Destro (Direito),0,0.0,Complete,1
+66,Portugal,José Diogo Dalot Teixeira,Pass,37.1,57.6,84.75,-11.99,Destro (Direito),0,0.0,Complete,1
+66,Portugal,André Miguel Valente Silva,Pass,100.9,64.8,31.3,-52.4,Destro (Direito),0,0.0,Complete,1
+67,Portugal,João Mário Naval da Costa Eduardo,Pass,104.0,67.2,31.56,-59.53,Destro (Direito),0,0.0,Complete,1
+67,Portugal,José Diogo Dalot Teixeira,Pass,82.9,69.9,47.65,-38.87,Destro (Direito),0,0.0,Complete,1
+67,Portugal,João Maria Lobo Alves Palhinha Gonçalves,Pass,81.0,59.0,43.38,-25.97,Destro (Direito),0,0.0,Complete,1
+67,Portugal,João Mário Naval da Costa Eduardo,Pass,84.9,57.3,39.13,-26.24,Destro (Direito),0,0.0,Pass Offside,0
+68,South Korea,Seung-Gyu Kim,Pass,16.2,45.8,103.96,-3.2,Destro (Direito),0,0.0,Incomplete,0
+68,Portugal,João Maria Lobo Alves Palhinha Gonçalves,Pass,36.3,21.8,85.66,12.27,Cabeça,0,0.0,Complete,1
+68,Portugal,André Miguel Valente Silva,Pass,62.1,21.5,60.78,17.72,nan,1,0.0,Complete,1
+68,Portugal,Rafael Alexandre Conceição Leão,Pass,70.3,25.2,51.86,16.58,Destro (Direito),0,0.0,Complete,1
+68,Portugal,André Miguel Valente Silva,Pass,77.4,20.8,46.73,24.26,Canhoto (Esquerdo),0,0.0,Complete,1
+69,South Korea,Seung-Gyu Kim,Pass,23.0,33.9,97.19,3.6,Destro (Direito),0,0.0,Complete,1
+69,South Korea,Young-Gwon Kim,Pass,28.1,9.2,96.92,18.53,Canhoto (Esquerdo),0,0.0,Complete,1
+69,South Korea,Seung-Gyu Kim,Pass,14.3,37.9,105.72,1.14,Destro (Direito),0,0.0,Complete,1
+69,South Korea,Kyung-Won Kwon,Pass,17.9,61.3,104.3,-11.78,Canhoto (Esquerdo),0,0.0,Complete,1
+69,South Korea,Moon-Hwan Kim,Pass,26.3,78.6,101.34,-22.39,Canhoto (Esquerdo),0,0.0,Complete,1
+69,South Korea,In-Beom Hwang,Pass,27.4,70.0,97.34,-17.95,Destro (Direito),0,0.0,Complete,1
+69,South Korea,Moon-Hwan Kim,Pass,21.7,76.2,104.75,-20.22,Canhoto (Esquerdo),0,0.0,Complete,1
+69,South Korea,Heung-Min Son,Pass,40.1,68.5,84.83,-19.63,Canhoto (Esquerdo),0,0.0,Complete,1
+69,South Korea,Young-Gwon Kim,Pass,37.9,22.2,84.01,12.23,Canhoto (Esquerdo),0,0.0,Complete,1
+69,South Korea,Woo-Young Jung,Pass,83.3,37.2,36.81,4.36,Destro (Direito),0,0.0,Complete,1
+69,South Korea,Jin-Su Kim,Pass,104.5,10.3,33.5,62.44,Canhoto (Esquerdo),0,0.0,Complete,1
+71,South Korea,Heung-Min Son,Pass,120.0,80.0,40.0,-90.0,Destro (Direito),0,0.0,Incomplete,0
+71,Portugal,João Maria Lobo Alves Palhinha Gonçalves,Pass,31.3,36.4,88.77,2.32,Destro (Direito),0,0.0,Complete,1
+71,Portugal,André Miguel Valente Silva,Pass,66.5,38.7,53.52,1.39,Destro (Direito),0,0.0,Complete,1
+72,South Korea,Seung-Gyu Kim,Pass,7.0,44.1,113.07,-2.08,Destro (Direito),0,0.0,Complete,1
+72,South Korea,Gue-Sung Cho,Pass,76.9,60.8,47.86,-25.76,nan,1,0.0,Incomplete,0
+72,Portugal,João Pedro Cavaco Cancelo,Pass,26.6,17.0,96.19,13.83,Destro (Direito),0,0.0,Unknown,0
+73,Portugal,Diogo Meireles Costa,Pass,6.0,36.0,114.07,2.01,Destro (Direito),0,0.0,Incomplete,0
+73,South Korea,Jin-Su Kim,Pass,37.6,22.1,84.32,12.26,nan,1,0.0,Complete,1
+74,South Korea,Gue-Sung Cho,Pass,54.3,11.6,71.58,23.38,Destro (Direito),0,0.0,Complete,1
+74,South Korea,Jin-Su Kim,Pass,50.6,0.1,80.05,29.9,nan,0,0.0,Unknown,0
+74,Portugal,Kléper Laveran Lima Ferreira,Pass,34.8,75.4,92.26,-22.56,Destro (Direito),0,0.0,Complete,1
+74,Portugal,João Maria Lobo Alves Palhinha Gonçalves,Pass,40.8,69.8,84.62,-20.62,Destro (Direito),0,0.0,Complete,1
+74,Portugal,Kléper Laveran Lima Ferreira,Pass,37.2,76.7,90.57,-23.9,Destro (Direito),0,0.0,Complete,1
+75,Portugal,João Mário Naval da Costa Eduardo,Pass,99.9,69.5,35.7,-55.73,Destro (Direito),0,0.0,Complete,1
+75,Portugal,José Diogo Dalot Teixeira,Pass,93.1,70.5,40.67,-48.59,Destro (Direito),0,0.0,Complete,1
+75,Portugal,Vitor Machado Ferreira,Pass,95.4,62.3,33.2,-42.19,Destro (Direito),0,0.0,Complete,1
+75,Portugal,João Mário Naval da Costa Eduardo,Pass,94.1,73.2,42.11,-52.04,Destro (Direito),0,0.0,Complete,1
+75,Portugal,João Maria Lobo Alves Palhinha Gonçalves,Pass,82.5,69.1,47.47,-37.81,Destro (Direito),1,0.0,Complete,1
+75,Portugal,Kléper Laveran Lima Ferreira,Pass,58.2,60.0,64.96,-17.93,Destro (Direito),0,0.0,Complete,1
+75,Portugal,José Diogo Dalot Teixeira,Pass,97.4,70.8,38.2,-53.73,nan,1,0.0,Out,0
+75,South Korea,Seung-Gyu Kim,Pass,7.0,36.1,113.07,1.98,Destro (Direito),0,0.0,Complete,1
+75,South Korea,Young-Gwon Kim,Pass,6.9,24.3,114.18,7.9,Canhoto (Esquerdo),0,0.0,Complete,1
+75,South Korea,Seung-Gyu Kim,Pass,6.1,43.4,113.95,-1.71,Destro (Direito),0,0.0,Complete,1
+75,South Korea,Young-Gwon Kim,Pass,10.7,20.2,111.08,10.27,Canhoto (Esquerdo),0,0.0,Complete,1
+75,South Korea,Jin-Su Kim,Pass,17.5,4.1,108.61,19.3,Canhoto (Esquerdo),0,0.0,Complete,1
+75,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,31.3,60.6,91.06,-13.07,Destro (Direito),0,0.0,Complete,1
+75,Portugal,Diogo Meireles Costa,Pass,8.4,50.1,112.06,-5.17,Destro (Direito),1,0.0,Complete,1
+75,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,22.8,50.8,97.8,-6.34,Destro (Direito),0,0.0,Complete,1
+75,Portugal,João Maria Lobo Alves Palhinha Gonçalves,Pass,35.0,48.4,85.41,-5.64,Destro (Direito),0,0.0,Complete,1
+76,Portugal,João Pedro Cavaco Cancelo,Pass,27.9,13.6,95.81,15.99,Destro (Direito),0,0.0,Complete,1
+76,Portugal,Diogo Meireles Costa,Pass,3.0,32.7,117.23,3.57,Destro (Direito),1,0.0,Complete,1
+76,Portugal,José Diogo Dalot Teixeira,Pass,46.3,64.0,77.51,-18.04,Cabeça,0,0.0,Complete,1
+76,Portugal,Ricardo Jorge Luz Horta,Pass,93.0,63.6,35.86,-41.16,Canhoto (Esquerdo),0,0.0,Complete,1
+76,Portugal,José Diogo Dalot Teixeira,Pass,113.2,58.9,20.09,-70.21,Destro (Direito),0,0.0,Incomplete,0
+76,South Korea,Jin-Su Kim,Pass,9.0,25.0,112.01,7.7,Destro (Direito),0,0.0,Unknown,0
+76,South Korea,Woo-Young Jung,Pass,42.4,41.7,77.62,-1.25,Destro (Direito),0,0.0,Complete,1
+76,South Korea,Jin-Su Kim,Pass,44.5,6.1,82.76,24.18,Canhoto (Esquerdo),0,0.0,Complete,1
+76,South Korea,Young-Gwon Kim,Pass,33.5,7.4,92.44,20.65,Canhoto (Esquerdo),0,0.0,Incomplete,0
+77,Portugal,Kléper Laveran Lima Ferreira,Pass,31.7,72.5,94.09,-20.21,Destro (Direito),0,0.0,Complete,1
+77,Portugal,João Maria Lobo Alves Palhinha Gonçalves,Pass,39.5,59.3,82.78,-13.48,Destro (Direito),0,0.0,Complete,1
+77,Portugal,João Mário Naval da Costa Eduardo,Pass,52.7,69.8,73.6,-23.88,Destro (Direito),0,0.0,Complete,1
+77,Portugal,André Miguel Valente Silva,Pass,70.5,63.6,54.84,-25.49,Destro (Direito),0,0.0,Complete,1
+77,Portugal,Vitor Machado Ferreira,Pass,71.3,51.1,49.95,-12.84,Destro (Direito),1,0.0,Complete,1
+77,South Korea,Seung-Gyu Kim,Pass,11.3,44.0,108.77,-2.11,Keeper Arm,0,0.0,Complete,1
+79,South Korea,Kyung-Won Kwon,Pass,28.1,22.8,93.5,10.6,Canhoto (Esquerdo),0,0.0,Complete,1
+79,South Korea,Seung-Gyu Kim,Pass,13.8,45.1,106.32,-2.75,Canhoto (Esquerdo),0,0.0,Complete,1
+79,South Korea,Woo-Young Jung,Pass,23.2,63.8,99.68,-13.81,Destro (Direito),0,0.0,Incomplete,0
+79,Portugal,João Pedro Cavaco Cancelo,Pass,35.3,10.8,89.59,19.02,Cabeça,0,0.0,Complete,1
+79,Portugal,João Pedro Cavaco Cancelo,Pass,56.9,0.1,74.66,32.31,nan,0,0.0,Complete,1
+79,Portugal,Rafael Alexandre Conceição Leão,Pass,68.2,11.1,59.32,29.16,Destro (Direito),0,0.0,Complete,1
+79,Portugal,João Pedro Cavaco Cancelo,Pass,57.2,1.9,73.45,31.24,Destro (Direito),0,0.0,Complete,1
+79,Portugal,Rafael Alexandre Conceição Leão,Pass,88.2,2.4,49.24,49.78,Destro (Direito),0,0.0,Complete,1
+79,South Korea,Kang-In Lee,Pass,35.6,77.7,92.44,-24.07,Canhoto (Esquerdo),0,0.0,Complete,1
+79,South Korea,Seung-Gyu Kim,Pass,11.0,50.6,109.51,-5.55,Destro (Direito),0,0.0,Incomplete,0
+79,Portugal,Vitor Machado Ferreira,Pass,70.5,17.6,54.33,24.35,Destro (Direito),0,0.0,Complete,1
+80,Portugal,André Miguel Valente Silva,Pass,118.3,9.1,30.95,86.85,Destro (Direito),0,0.0,Complete,1
+80,Portugal,Rafael Alexandre Conceição Leão,Pass,103.9,14.9,29.82,57.32,Destro (Direito),0,0.0,Incomplete,0
+81,South Korea,Jin-Su Kim,Pass,69.4,0.1,64.44,38.26,nan,0,0.0,Incomplete,0
+81,Portugal,José Diogo Dalot Teixeira,Pass,26.6,74.5,99.57,-20.27,Cabeça,0,0.0,Incomplete,0
+81,South Korea,In-Beom Hwang,Pass,69.7,13.3,56.95,27.96,Other,0,0.0,Complete,1
+81,South Korea,Jin-Su Kim,Pass,74.4,6.4,56.64,36.38,Canhoto (Esquerdo),0,0.0,Incomplete,0
+81,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,19.4,47.6,100.89,-4.32,nan,1,0.0,Complete,1
+81,Portugal,Kléper Laveran Lima Ferreira,Pass,23.5,48.4,96.86,-4.97,Destro (Direito),0,0.0,Complete,1
+82,Portugal,João Pedro Cavaco Cancelo,Pass,98.6,20.0,29.29,43.06,Destro (Direito),1,0.0,Incomplete,0
+82,South Korea,Woo-Young Jung,Pass,20.2,56.7,101.19,-9.5,Destro (Direito),1,0.0,Complete,1
+82,South Korea,Hee-Chan Hwang,Pass,42.7,36.2,77.39,2.81,Destro (Direito),0,0.0,Complete,1
+82,South Korea,Gue-Sung Cho,Pass,49.0,30.0,71.7,8.02,Destro (Direito),0,0.0,Incomplete,0
+82,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,35.0,42.6,85.04,-1.75,Destro (Direito),1,0.0,Complete,1
+82,Portugal,Diogo Meireles Costa,Pass,11.2,41.2,108.81,-0.63,Destro (Direito),1,0.0,Incomplete,0
+82,South Korea,Kyung-Won Kwon,Pass,57.3,29.4,63.59,9.6,nan,1,0.0,Complete,1
+82,South Korea,In-Beom Hwang,Pass,55.7,11.3,70.41,24.05,Destro (Direito),0,0.0,Complete,1
+82,South Korea,Kyung-Won Kwon,Pass,43.4,35.9,76.71,3.06,Destro (Direito),0,0.0,Complete,1
+82,South Korea,Jun-Ho Son,Pass,53.0,44.8,67.17,-4.1,Destro (Direito),0,0.0,Complete,1
+82,South Korea,Heung-Min Son,Pass,64.5,64.8,60.79,-24.08,Canhoto (Esquerdo),0,0.0,Complete,1
+82,South Korea,Jun-Ho Son,Pass,52.3,43.7,67.8,-3.13,Destro (Direito),0,0.0,Complete,1
+82,South Korea,In-Beom Hwang,Pass,58.5,27.0,62.86,11.94,Destro (Direito),0,0.0,Complete,1
+82,South Korea,Kyung-Won Kwon,Pass,38.9,7.9,87.22,21.59,Canhoto (Esquerdo),0,0.0,Complete,1
+82,South Korea,In-Beom Hwang,Pass,43.4,19.4,79.32,15.05,Destro (Direito),0,0.0,Complete,1
+82,South Korea,Woo-Young Jung,Pass,39.3,60.3,83.21,-14.12,Canhoto (Esquerdo),0,0.0,Complete,1
+83,South Korea,Moon-Hwan Kim,Pass,48.1,61.8,75.13,-16.87,Destro (Direito),0,0.0,Complete,1
+83,South Korea,Woo-Young Jung,Pass,34.9,57.3,86.84,-11.49,Destro (Direito),0,0.0,Complete,1
+83,South Korea,Kyung-Won Kwon,Pass,51.6,13.0,73.54,21.54,Destro (Direito),0,0.0,Complete,1
+83,South Korea,Hee-Chan Hwang,Pass,68.2,9.9,59.91,30.16,Destro (Direito),0,0.0,Complete,1
+83,South Korea,Kyung-Won Kwon,Pass,40.6,19.4,82.03,14.54,Canhoto (Esquerdo),0,0.0,Complete,1
+83,South Korea,Woo-Young Jung,Pass,29.1,36.9,90.95,1.95,Canhoto (Esquerdo),0,0.0,Complete,1
+83,South Korea,Seung-Gyu Kim,Pass,25.4,69.0,98.95,-17.04,Destro (Direito),0,0.0,Incomplete,0
+83,South Korea,Jun-Ho Son,Pass,74.1,76.9,58.89,-38.8,Destro (Direito),0,0.0,Incomplete,0
+83,Portugal,Kléper Laveran Lima Ferreira,Pass,20.7,24.2,100.55,9.04,nan,1,0.0,Complete,1
+83,Portugal,José Diogo Dalot Teixeira,Pass,17.9,35.3,102.21,2.64,Canhoto (Esquerdo),0,0.0,Complete,1
+83,Portugal,Rafael Alexandre Conceição Leão,Pass,46.4,3.9,81.98,26.13,Cabeça,0,0.0,Incomplete,0
+83,South Korea,Woo-Young Jung,Pass,56.5,67.0,69.0,-23.04,Destro (Direito),0,0.0,Complete,1
+83,South Korea,Jun-Ho Son,Pass,66.9,65.8,59.04,-25.91,Destro (Direito),0,0.0,Complete,1
+83,South Korea,In-Beom Hwang,Pass,63.5,57.6,59.18,-17.3,Destro (Direito),0,0.0,Complete,1
+83,South Korea,Moon-Hwan Kim,Pass,57.5,60.3,65.71,-17.99,Destro (Direito),0,0.0,Complete,1
+83,South Korea,Jun-Ho Son,Pass,61.9,52.9,59.51,-12.52,Destro (Direito),0,0.0,Complete,1
+83,South Korea,Kyung-Won Kwon,Pass,38.6,38.2,81.42,1.27,Canhoto (Esquerdo),0,0.0,Complete,1
+84,South Korea,Woo-Young Jung,Pass,45.8,62.5,77.54,-16.87,Destro (Direito),0,0.0,Complete,1
+84,South Korea,In-Beom Hwang,Pass,57.7,55.6,64.22,-14.06,Canhoto (Esquerdo),0,0.0,Incomplete,0
+84,Portugal,Diogo Meireles Costa,Pass,7.0,35.0,113.11,2.53,Keeper Arm,0,0.0,Complete,1
+84,Portugal,Kléper Laveran Lima Ferreira,Pass,14.6,54.5,106.39,-7.83,Destro (Direito),0,0.0,Incomplete,0
+84,South Korea,In-Beom Hwang,Pass,76.1,60.3,48.37,-24.82,Cabeça,0,0.0,Incomplete,0
+84,Portugal,João Pedro Cavaco Cancelo,Pass,29.0,7.1,96.76,19.88,Destro (Direito),1,0.0,Incomplete,0
+84,South Korea,Jun-Ho Son,Pass,81.0,68.7,48.42,-36.35,Destro (Direito),0,0.0,Complete,1
+84,South Korea,In-Beom Hwang,Pass,79.9,62.8,46.13,-29.62,Canhoto (Esquerdo),0,0.0,Complete,1
+84,South Korea,Heung-Min Son,Pass,93.0,53.3,30.1,-26.22,Destro (Direito),1,0.0,Complete,1
+84,Portugal,João Pedro Cavaco Cancelo,Pass,18.1,22.1,103.46,9.96,Destro (Direito),0,0.0,Complete,1
+84,Portugal,João Maria Lobo Alves Palhinha Gonçalves,Pass,20.8,29.7,99.73,5.93,Destro (Direito),0,0.0,Complete,1
+84,Portugal,William Silva de Carvalho,Pass,25.4,23.4,96.05,9.95,Destro (Direito),1,0.0,Incomplete,0
+84,South Korea,Moon-Hwan Kim,Pass,110.2,66.5,28.25,-69.71,Destro (Direito),0,0.0,Incomplete,0
+85,South Korea,Heung-Min Son,Pass,120.0,80.0,40.0,-90.0,Destro (Direito),0,0.0,Complete,1
+85,Portugal,João Pedro Cavaco Cancelo,Pass,17.2,76.3,109.02,-19.45,Destro (Direito),0,0.0,Complete,1
+85,Portugal,André Miguel Valente Silva,Pass,61.9,34.7,58.34,5.21,Cabeça,0,0.0,Complete,1
+85,Portugal,Ricardo Jorge Luz Horta,Pass,80.2,25.5,42.36,20.02,Destro (Direito),0,0.0,Incomplete,0
+85,Portugal,Ricardo Jorge Luz Horta,Pass,120.0,0.1,39.9,90.0,Destro (Direito),0,0.0,Incomplete,0
+86,South Korea,Hee-Chan Hwang,Pass,22.7,35.8,97.39,2.47,Destro (Direito),0,0.0,Out,0
+86,Portugal,José Diogo Dalot Teixeira,Pass,39.1,80.0,90.25,-26.31,nan,0,0.0,Complete,1
+86,Portugal,Diogo Meireles Costa,Pass,10.2,54.8,110.79,-7.68,Destro (Direito),1,0.0,Complete,1
+86,Portugal,João Pedro Cavaco Cancelo,Pass,56.5,20.0,66.58,17.48,Other,0,0.0,Complete,1
+86,Portugal,William Silva de Carvalho,Pass,52.4,27.2,68.8,10.72,Destro (Direito),0,0.0,Complete,1
+86,Portugal,João Pedro Cavaco Cancelo,Pass,57.3,1.6,73.52,31.48,Canhoto (Esquerdo),0,0.0,Incomplete,0
+86,South Korea,Moon-Hwan Kim,Pass,16.8,72.3,108.14,-17.38,Destro (Direito),0,0.0,Complete,1
+86,South Korea,In-Beom Hwang,Pass,25.0,78.6,102.54,-22.11,Destro (Direito),0,0.0,Complete,1
+86,South Korea,Moon-Hwan Kim,Pass,19.2,72.7,105.97,-17.97,Destro (Direito),0,0.0,Complete,1
+86,South Korea,In-Beom Hwang,Pass,19.5,77.4,107.23,-20.41,Destro (Direito),0,0.0,Incomplete,0
+86,Portugal,Kléper Laveran Lima Ferreira,Pass,54.9,28.8,66.06,9.76,Cabeça,0,0.0,Complete,1
+86,Portugal,João Maria Lobo Alves Palhinha Gonçalves,Pass,65.1,26.8,56.46,13.52,Destro (Direito),0,0.0,Complete,1
+86,Portugal,João Pedro Cavaco Cancelo,Pass,68.5,3.2,63.3,35.55,Destro (Direito),0,0.0,Complete,1
+86,Portugal,Rafael Alexandre Conceição Leão,Pass,88.7,6.0,46.21,47.37,Canhoto (Esquerdo),0,0.0,Complete,1
+87,Portugal,William Silva de Carvalho,Pass,82.2,7.8,49.66,40.43,Destro (Direito),0,0.0,Complete,1
+87,Portugal,João Pedro Cavaco Cancelo,Pass,100.6,7.1,38.19,59.47,Destro (Direito),0,0.0,Complete,1
+87,Portugal,William Silva de Carvalho,Pass,89.4,20.8,36.12,32.11,Destro (Direito),0,0.0,Complete,1
+87,Portugal,Bernardo Mota Veiga de Carvalho e Silva,Pass,88.4,25.5,34.77,24.65,Canhoto (Esquerdo),0,0.0,Complete,1
+87,Portugal,William Silva de Carvalho,Pass,80.2,19.3,44.86,27.48,Destro (Direito),1,0.0,Complete,1
+87,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,51.9,42.6,68.15,-2.19,Destro (Direito),0,0.0,Complete,1
+87,Portugal,José Diogo Dalot Teixeira,Pass,52.4,75.2,76.22,-27.51,Destro (Direito),0,0.0,Incomplete,0
+87,South Korea,Jin-Su Kim,Pass,16.8,4.7,109.07,18.88,Canhoto (Esquerdo),0,0.0,Complete,1
+87,South Korea,Jun-Ho Son,Pass,35.9,3.8,91.56,23.29,Destro (Direito),0,0.0,Complete,1
+87,South Korea,Kyung-Won Kwon,Pass,39.1,14.6,84.79,17.43,Canhoto (Esquerdo),0,0.0,Complete,1
+87,South Korea,Woo-Young Jung,Pass,27.4,45.8,92.78,-3.58,Destro (Direito),0,0.0,Complete,1
+87,South Korea,Seung-Gyu Kim,Pass,16.1,37.6,103.93,1.32,Destro (Direito),1,0.0,Complete,1
+87,South Korea,Kyung-Won Kwon,Pass,27.1,4.4,99.49,20.97,Canhoto (Esquerdo),0,0.0,Complete,1
+87,South Korea,Jin-Su Kim,Pass,37.9,3.8,89.73,23.79,Destro (Direito),0,0.0,Complete,1
+87,South Korea,Jun-Ho Son,Pass,40.6,13.0,83.87,18.78,Destro (Direito),0,0.0,Complete,1
+87,South Korea,In-Beom Hwang,Pass,45.5,29.7,75.21,7.87,Canhoto (Esquerdo),0,0.0,Complete,1
+87,South Korea,Gue-Sung Cho,Pass,64.9,47.8,55.65,-8.06,Destro (Direito),1,0.0,Complete,1
+87,Portugal,William Silva de Carvalho,Pass,27.1,38.4,92.91,0.99,Canhoto (Esquerdo),0,0.0,Complete,1
+88,Portugal,Rafael Alexandre Conceição Leão,Pass,40.2,26.2,80.98,9.81,Canhoto (Esquerdo),1,0.0,Complete,1
+88,Portugal,João Pedro Cavaco Cancelo,Pass,46.0,29.7,74.71,7.92,Destro (Direito),0,0.0,Complete,1
+88,Portugal,William Silva de Carvalho,Pass,57.2,43.2,62.88,-2.92,Destro (Direito),0,0.0,Complete,1
+88,Portugal,Bernardo Mota Veiga de Carvalho e Silva,Pass,81.0,74.0,51.74,-41.08,Destro (Direito),0,0.0,Complete,1
+88,Portugal,William Silva de Carvalho,Pass,75.3,66.3,51.86,-30.47,Canhoto (Esquerdo),0,0.0,Complete,1
+88,Portugal,Bernardo Mota Veiga de Carvalho e Silva,Pass,77.0,71.9,53.54,-36.57,Canhoto (Esquerdo),0,0.0,Complete,1
+88,Portugal,André Miguel Valente Silva,Pass,78.7,53.1,43.33,-17.6,Destro (Direito),1,0.0,Complete,1
+88,Portugal,João Maria Lobo Alves Palhinha Gonçalves,Pass,65.4,49.8,55.47,-10.18,Destro (Direito),0,0.0,Complete,1
+88,Portugal,Kléper Laveran Lima Ferreira,Pass,52.4,47.4,68.0,-6.25,Destro (Direito),0,0.0,Complete,1
+88,Portugal,Rafael Alexandre Conceição Leão,Pass,117.3,23.8,16.42,80.54,Canhoto (Esquerdo),1,0.0,Incomplete,0
+88,Portugal,João Pedro Cavaco Cancelo,Pass,101.2,2.4,42.04,63.43,Destro (Direito),0,0.0,Complete,1
+88,Portugal,João Maria Lobo Alves Palhinha Gonçalves,Pass,88.4,19.0,37.94,33.61,Destro (Direito),0,0.0,Complete,1
+88,Portugal,Bernardo Mota Veiga de Carvalho e Silva,Pass,92.1,32.0,29.02,16.0,Canhoto (Esquerdo),1,0.0,Complete,1
+88,Portugal,William Silva de Carvalho,Pass,88.2,53.1,34.39,-22.39,Destro (Direito),0,0.0,Complete,1
+89,Portugal,José Diogo Dalot Teixeira,Pass,98.4,65.8,33.65,-50.06,Destro (Direito),0,0.0,Complete,1
+89,Portugal,William Silva de Carvalho,Pass,86.9,61.0,39.2,-32.39,Destro (Direito),0,0.0,Complete,1
+89,Portugal,Bernardo Mota Veiga de Carvalho e Silva,Pass,81.2,70.9,49.6,-38.53,Canhoto (Esquerdo),0,0.0,Complete,1
+89,Portugal,William Silva de Carvalho,Pass,74.6,70.8,54.86,-34.15,Destro (Direito),0,0.0,Complete,1
+89,Portugal,João Maria Lobo Alves Palhinha Gonçalves,Pass,75.7,58.9,48.16,-23.1,Destro (Direito),0,0.0,Complete,1
+89,Portugal,Kléper Laveran Lima Ferreira,Pass,56.5,70.2,70.32,-25.44,Canhoto (Esquerdo),0,0.0,Complete,1
+89,Portugal,William Silva de Carvalho,Pass,68.8,75.7,62.42,-34.89,Destro (Direito),1,0.0,Complete,1
+89,Portugal,José Diogo Dalot Teixeira,Pass,76.6,72.9,54.46,-37.16,Destro (Direito),0,0.0,Incomplete,0
+89,South Korea,Jin-Su Kim,Pass,38.9,3.7,88.85,24.11,Canhoto (Esquerdo),1,0.0,Complete,1
+89,Portugal,José Diogo Dalot Teixeira,Pass,90.0,80.0,50.0,-53.13,nan,0,0.0,Complete,1
+89,Portugal,André Miguel Valente Silva,Pass,85.5,53.4,37.01,-21.23,Canhoto (Esquerdo),0,0.0,Complete,1
+90,Portugal,Ricardo Jorge Luz Horta,Pass,120.0,0.1,39.9,90.0,Destro (Direito),0,0.0,Incomplete,0
+90,South Korea,Heung-Min Son,Pass,98.3,52.3,24.94,-29.55,Destro (Direito),0,0.0,Complete,1
+92,Portugal,André Miguel Valente Silva,Pass,60.0,40.0,60.0,0.0,Destro (Direito),0,0.0,Complete,1
+92,Portugal,Kléper Laveran Lima Ferreira,Pass,36.5,46.4,83.74,-4.38,Destro (Direito),0,0.0,Incomplete,0
+92,Portugal,José Diogo Dalot Teixeira,Pass,75.3,80.0,59.98,-41.82,nan,0,0.0,Complete,1
+92,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,54.4,38.2,65.62,1.57,Canhoto (Esquerdo),0,0.0,Complete,1
+92,Portugal,João Pedro Cavaco Cancelo,Pass,68.2,34.7,52.07,5.84,Canhoto (Esquerdo),0,0.0,Complete,1
+92,Portugal,João Maria Lobo Alves Palhinha Gonçalves,Pass,63.1,46.9,57.32,-6.91,Destro (Direito),0,0.0,Complete,1
+93,Portugal,Bernardo Mota Veiga de Carvalho e Silva,Pass,79.5,22.1,44.28,23.84,Canhoto (Esquerdo),0,0.0,Complete,1
+93,Portugal,João Pedro Cavaco Cancelo,Pass,76.3,18.6,48.66,26.09,Destro (Direito),0,0.0,Incomplete,0
+93,Portugal,João Pedro Cavaco Cancelo,Pass,85.6,16.9,41.44,33.88,Destro (Direito),0,0.0,Complete,1
+93,Portugal,André Miguel Valente Silva,Pass,101.2,26.9,22.91,34.87,Destro (Direito),1,0.0,Incomplete,0
+93,Portugal,Kléper Laveran Lima Ferreira,Pass,69.8,50.7,51.33,-12.03,Destro (Direito),0,0.0,Complete,1
+93,Portugal,William Silva de Carvalho,Pass,75.7,53.8,46.4,-17.3,Destro (Direito),0,0.0,Complete,1
+93,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,67.4,35.4,52.8,5.0,Destro (Direito),0,0.0,Complete,1
+93,Portugal,João Pedro Cavaco Cancelo,Pass,86.5,1.6,50.96,48.9,Canhoto (Esquerdo),0,0.0,Complete,1
+93,Portugal,Bernardo Mota Veiga de Carvalho e Silva,Pass,97.1,1.9,44.45,58.99,Destro (Direito),1,0.0,Complete,1
+93,Portugal,João Pedro Cavaco Cancelo,Pass,79.7,8.4,51.21,38.1,Destro (Direito),0,0.0,Complete,1
+93,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,62.6,31.0,58.1,8.91,Destro (Direito),0,0.0,Complete,1
+93,Portugal,Kléper Laveran Lima Ferreira,Pass,73.3,52.1,48.24,-14.53,Destro (Direito),0,0.0,Incomplete,0
+93,Portugal,Kléper Laveran Lima Ferreira,Pass,80.0,49.1,41.02,-12.82,Cabeça,0,0.0,Complete,1
+93,Portugal,William Silva de Carvalho,Pass,82.5,40.2,37.5,-0.31,Destro (Direito),0,0.0,Complete,1
+93,Portugal,João Maria Lobo Alves Palhinha Gonçalves,Pass,72.0,42.2,48.05,-2.62,Destro (Direito),0,0.0,Out,0
+94,South Korea,Seung-Gyu Kim,Pass,7.0,36.1,113.07,1.98,Destro (Direito),0,0.0,Incomplete,0
+94,Portugal,António João Pereira Albuquerque Tavares Silva,Pass,30.3,38.4,89.71,1.02,Canhoto (Esquerdo),0,0.0,Incomplete,0
+94,South Korea,Seung-Gyu Kim,Pass,16.2,45.7,103.96,-3.14,Drop Kick,0,0.0,Incomplete,0
+95,Portugal,João Pedro Cavaco Cancelo,Pass,42.2,12.4,82.55,19.53,nan,1,0.0,Complete,1
+95,Portugal,João Maria Lobo Alves Palhinha Gonçalves,Pass,44.7,27.5,76.33,9.43,Destro (Direito),0,0.0,Complete,1
+95,South Korea,Jin-Su Kim,Pass,38.1,0.1,91.1,25.97,nan,0,0.0,Incomplete,0
+96,South Korea,Jin-Su Kim,Pass,26.4,0.1,101.75,23.09,nan,0,0.0,Complete,1
+96,South Korea,Ui-Jo Hwang,Pass,56.3,3.7,73.32,29.68,nan,1,0.0,Complete,1
+96,Portugal,João Pedro Cavaco Cancelo,Pass,55.2,46.4,65.12,-5.64,Destro (Direito),0,0.0,Complete,1
+96,Portugal,Ricardo Jorge Luz Horta,Pass,70.8,67.2,56.22,-28.94,Destro (Direito),0,0.0,Incomplete,0
+96,Portugal,Ricardo Jorge Luz Horta,Pass,74.7,54.5,47.56,-17.75,Destro (Direito),0,0.0,Incomplete,0
+96,South Korea,Moon-Hwan Kim,Pass,77.2,80.0,58.58,-43.06,nan,0,0.0,Complete,1
+96,South Korea,Ui-Jo Hwang,Pass,94.3,76.4,44.56,-54.78,Other,0,0.0,Complete,1
+96,South Korea,Heung-Min Son,Pass,88.1,78.2,49.77,-50.14,Canhoto (Esquerdo),0,0.0,Complete,1
+96,South Korea,Moon-Hwan Kim,Pass,79.3,75.4,53.94,-41.02,Canhoto (Esquerdo),0,0.0,Incomplete,0
+96,Portugal,Bernardo Mota Veiga de Carvalho e Silva,Pass,38.2,7.8,87.91,21.49,Canhoto (Esquerdo),0,0.0,Incomplete,0
+96,Portugal,João Pedro Cavaco Cancelo,Pass,58.9,0.1,72.97,33.15,nan,0,0.0,Complete,1
+4,Portugal,Ricardo Jorge Luz Horta,Shot,113.6,47.0,9.48,-47.56,Destro (Direito),0,0.2916,Goal,1
+14,Portugal,João Pedro Cavaco Cancelo,Shot,117.5,20.6,19.56,82.66,Destro (Direito),0,0.0105,Saved,0
+15,South Korea,Heung-Min Son,Shot,108.5,21.6,21.7,57.99,Destro (Direito),0,0.011,Blocked,0
+16,South Korea,Gue-Sung Cho,Shot,111.1,32.0,11.97,41.95,Cabeça,0,0.0405,Saved,0
+26,South Korea,Young-Gwon Kim,Shot,116.7,38.0,3.86,31.22,Canhoto (Esquerdo),0,0.6243,Goal,1
+30,South Korea,In-Beom Hwang,Shot,98.2,31.4,23.44,21.53,Canhoto (Esquerdo),0,0.0207,Blocked,0
+33,Portugal,José Diogo Dalot Teixeira,Shot,92.8,40.0,27.2,0.0,Canhoto (Esquerdo),0,0.0364,Saved,0
+34,Portugal,Vitor Machado Ferreira,Shot,91.6,45.7,28.97,-11.35,Destro (Direito),0,0.0171,Saved,0
+36,Portugal,Cristiano Ronaldo dos Santos Aveiro,Shot,110.6,56.3,18.82,-60.03,Destro (Direito),0,0.0224,Blocked,0
+39,South Korea,Heung-Min Son,Shot,94.6,44.2,25.74,-9.39,Canhoto (Esquerdo),0,0.0247,Saved,0
+40,Portugal,Matheus Luiz Nunes,Shot,92.6,58.9,33.29,-34.6,Destro (Direito),0,0.0078,Off T,0
+41,Portugal,Vitor Machado Ferreira,Shot,97.8,46.9,23.25,-17.27,Destro (Direito),0,0.0368,Saved,0
+41,Portugal,Cristiano Ronaldo dos Santos Aveiro,Shot,112.7,35.0,8.85,34.41,Cabeça,0,0.2887,Off T,0
+43,Portugal,Ricardo Jorge Luz Horta,Shot,104.3,43.4,16.06,-12.22,Canhoto (Esquerdo),0,0.1147,Saved,0
+46,Portugal,Ricardo Jorge Luz Horta,Shot,101.8,45.2,18.93,-15.95,Destro (Direito),0,0.0525,Blocked,0
+55,South Korea,Heung-Min Son,Shot,104.5,54.7,21.36,-43.48,Destro (Direito),0,0.0238,Blocked,0
+56,South Korea,Jae-Sung Lee,Shot,97.9,50.9,24.64,-26.25,Canhoto (Esquerdo),0,0.0214,Off T,0
+65,South Korea,Heung-Min Son,Shot,98.1,47.1,23.02,-17.96,Canhoto (Esquerdo),0,0.0399,Saved,0
+66,South Korea,In-Beom Hwang,Shot,98.4,35.1,22.15,12.78,Canhoto (Esquerdo),0,0.1007,Saved,0
+69,South Korea,Heung-Min Son,Shot,111.1,52.8,15.59,-55.19,Destro (Direito),0,0.0462,Blocked,0
+71,Portugal,Rafael Alexandre Conceição Leão,Shot,94.1,55.0,29.93,-30.08,Destro (Direito),0,0.0298,Off T,0
+73,South Korea,Kang-In Lee,Shot,88.0,49.4,33.35,-16.37,Canhoto (Esquerdo),0,0.0237,Off T,0
+80,Portugal,João Maria Lobo Alves Palhinha Gonçalves,Shot,88.8,40.2,31.2,-0.37,Destro (Direito),0,0.021,Blocked,0
+89,Portugal,João Pedro Cavaco Cancelo,Shot,112.1,25.0,16.95,62.23,Canhoto (Esquerdo),0,0.0443,Blocked,0
+90,South Korea,Hee-Chan Hwang,Shot,108.3,44.6,12.57,-21.46,Destro (Direito),0,0.422,Goal,1

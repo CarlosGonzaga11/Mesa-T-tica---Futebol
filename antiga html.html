@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Segunda Tela ESPN - Ao Vivo</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #090d16;
+      color: #f8fafc;
+      padding: 14px;
+      min-height: 100vh;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+      background: #111827;
+      border: 1px solid #1f2937;
+      border-radius: 14px;
+      padding: 12px 16px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-size: 18px;
+      font-weight: 800;
+      color: #22c55e;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .live-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #ef4444;
+      box-shadow: 0 0 10px #ef4444;
+      animation: pulse 1.4s infinite;
+    }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+
+    .controls {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    #leagues {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      margin-bottom: 10px;
+    }
+
+    button {
+      background: #1e293b;
+      color: #e2e8f0;
+      border: 1px solid #334155;
+      font-weight: 700;
+      font-size: 13px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    button.active {
+      background: #22c55e;
+      color: #052e16;
+      border-color: #22c55e;
+    }
+
+    #status {
+      font-size: 12px;
+      color: #94a3b8;
+      margin-bottom: 12px;
+    }
+
+    #matches-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 12px;
+    }
+
+    .card {
+      background: #111827;
+      border: 1px solid #1f2937;
+      border-radius: 14px;
+      padding: 14px;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .card.live {
+      border-color: #22c55e88;
+      box-shadow: 0 0 14px rgba(34, 197, 94, 0.12);
+    }
+
+    .card.goal-flash {
+      animation: goalFlash 1.2s ease-in-out 3;
+    }
+    @keyframes goalFlash {
+      0%, 100% { border-color: #facc15; box-shadow: 0 0 22px rgba(250, 204, 21, 0.65); }
+      50% { border-color: #1f2937; box-shadow: none; }
+    }
+
+    .meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      color: #94a3b8;
+      margin-bottom: 10px;
+    }
+
+    .badge {
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-size: 11px;
+    }
+    .badge.in { background: rgba(239, 68, 68, 0.2); color: #f87171; }
+    .badge.pre { background: rgba(148, 163, 184, 0.15); color: #cbd5e1; }
+    .badge.post { background: rgba(34, 197, 94, 0.15); color: #4ade80; }
+
+    .team-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin: 8px 0;
+    }
+
+    .team-info {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .team-info img {
+      width: 26px;
+      height: 26px;
+      object-fit: contain;
+    }
+
+    .score {
+      font-size: 24px;
+      font-weight: 900;
+      min-width: 28px;
+      text-align: right;
+    }
+
+    .empty {
+      color: #64748b;
+      font-size: 14px;
+      padding: 32px;
+      text-align: center;
+      background: #111827;
+      border-radius: 14px;
+      border: 1px dashed #334155;
+      grid-column: 1 / -1;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1><span class="live-dot"></span> Segunda Tela • ESPN Ao Vivo</h1>
+    <div class="controls">
+      <button id="btn-sound" class="active">Som de Gol: ON</button>
+      <button id="btn-refresh">Atualizar Agora</button>
+    </div>
+  </header>
+
+  <div id="leagues">
+    <button class="active" data-league="bra.1">Brasileirão</button>
+    <button data-league="conmebol.libertadores">Libertadores</button>
+    <button data-league="uefa.champions">Champions</button>
+    <button data-league="eng.1">Premier League</button>
+    <button data-league="esp.1">La Liga</button>
+  </div>
+
+  <div id="status">Carregando jogos...</div>
+  <div id="matches-grid"></div>
+
+  <script>
+    const grid = document.getElementById('matches-grid');
+    const statusEl = document.getElementById('status');
+    const btnSound = document.getElementById('btn-sound');
+
+    let currentLeague = 'bra.1';
+    let soundEnabled = true;
+    let lastScores = {}; // guarda placares anteriores para detectar gol
+    let timer = null;
+
+    function playGoalBeep() {
+      if (!soundEnabled) return;
+      try {
+        const ctx = new (window.AudioContext || window.webkitAudioContext)();
+        const o = ctx.createOscillator();
+        const g = ctx.createGain();
+        o.type = 'triangle';
+        o.frequency.setValueAtTime(520, ctx.currentTime);
+        o.frequency.exponentialRampToValueAtTime(980, ctx.currentTime + 0.25);
+        g.gain.setValueAtTime(0.16, ctx.currentTime);
+        g.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.4);
+        o.connect(g);
+        g.connect(ctx.destination);
+        o.start();
+        o.stop(ctx.currentTime + 0.4);
+      } catch (e) {}
+    }
+
+    document.querySelectorAll('#leagues button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#leagues button').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentLeague = btn.dataset.league;
+        lastScores = {};
+        fetchScores();
+      });
+    });
+
+    btnSound.addEventListener('click', () => {
+      soundEnabled = !soundEnabled;
+      btnSound.textContent = soundEnabled ? 'Som de Gol: ON' : 'Som de Gol: OFF';
+      btnSound.classList.toggle('active', soundEnabled);
+    });
+
+    document.getElementById('btn-refresh').addEventListener('click', fetchScores);
+
+    async function fetchScores() {
+      const url = `https://site.api.espn.com/apis/site/v2/sports/soccer/${currentLeague}/scoreboard`;
+      try {
+        const res = await fetch(url);
+        const data = await res.json();
+        const events = data.events || [];
+        render(events);
+        const now = new Date().toLocaleTimeString('pt-BR');
+        statusEl.textContent = `${events.length} jogos encontrados • Atualizado às ${now} (auto a cada 10s)`;
+      } catch (err) {
+        statusEl.textContent = 'Erro ao buscar dados da ESPN. Verifique sua conexão.';
+      }
+    }
+
+    function render(events) {
+      if (events.length === 0) {
+        grid.innerHTML = '<div class="empty">Nenhum jogo listado para esta liga hoje. Tente outra aba acima.</div>';
+        return;
+      }
+
+      // Ordena: jogos ao vivo primeiro
+      events.sort((a, b) => {
+        const rank = s => s === 'in' ? 0 : s === 'pre' ? 1 : 2;
+        return rank(a.status.type.state) - rank(b.status.type.state);
+      });
+
+      grid.innerHTML = '';
+
+      events.forEach(ev => {
+        const comp = ev.competitions[0];
+        const home = comp.competitors.find(c => c.homeAway === 'home');
+        const away = comp.competitors.find(c => c.homeAway === 'away');
+
+        const state = ev.status.type.state; // 'in', 'pre', 'post'
+        const statusText = state === 'in'
+          ? `${ev.status.displayClock || 'AO VIVO'}`
+          : ev.status.type.shortDetail;
+
+        const homeScore = home.score ?? '0';
+        const awayScore = away.score ?? '0';
+        const scoreKey = `${homeScore}-${awayScore}`;
+        const prev = lastScores[ev.id];
+        let isGoal = false;
+
+        if (prev && prev !== scoreKey && state === 'in') {
+          isGoal = true;
+          playGoalBeep();
+        }
+        lastScores[ev.id] = scoreKey;
+
+        const card = document.createElement('div');
+        card.className = `card ${state === 'in' ? 'live' : ''} ${isGoal ? 'goal-flash' : ''}`;
+        card.innerHTML = `
+          <div class="meta">
+            <span>${ev.date ? new Date(ev.date).toLocaleDateString('pt-BR') : ''}</span>
+            <span class="badge ${state}">${statusText}</span>
+          </div>
+          <div class="team-row">
+            <div class="team-info">
+              ${home.team.logo ? `<img src="${home.team.logo}" alt="">` : ''}
+              <span>${home.team.shortDisplayName || home.team.name}</span>
+            </div>
+            <div class="score">${state === 'pre' ? '-' : homeScore}</div>
+          </div>
+          <div class="team-row">
+            <div class="team-info">
+              ${away.team.logo ? `<img src="${away.team.logo}" alt="">` : ''}
+              <span>${away.team.shortDisplayName || away.team.name}</span>
+            </div>
+            <div class="score">${state === 'pre' ? '-' : awayScore}</div>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    fetchScores();
+    timer = setInterval(fetchScores, 10000);
+  </script>
+</body>
+</html>
